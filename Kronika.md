@@ -158,7 +158,7 @@ Theatrum Europaeum, wielka kronika wojen, o zdobyciu „miasteczka Friedland”
 
 ### Kielich z prośbą
 
-Luteranie modlili się na piętrze ratusza „spokojnie i bezpiecznie”. [18](https://www.digitale-sammlungen.de/de/view/bsb10013932?page=393) Mieli kielich z 1623 roku z łacińskim napisem: Friedland daje Ci, Chryste, ten kielich, a Ty chroń wieczerzę i słowo. [17](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=3)
+Luteranie modlili się na piętrze ratusza „spokojnie i bezpiecznie”. [18](https://www.digitale-sammlungen.de/de/view/bsb10013932?page=393) Mieli kielich z 1623 roku z łacińskim napisem: Friedland daje Ci, Chryste, ten kielich, a Ty chroń wieczerzę i słowo. [17](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=3) Od 1730 do 1768 roku przychodzili tu także luteranie z Wielkopolski, bo tam niszczono im kościoły. [27](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n270)
 
 Katolicki kościół stał obok. Miasto płaciło jego proboszczowi sto florenów rocznie. W 1653 roku wizytator zapisał dlaczego: „bo całe miasto jest luterańskie”. [17](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=3)
 
