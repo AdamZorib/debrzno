@@ -414,7 +414,7 @@ W 1872 roku burmistrz dostawał czterysta talarów rocznie, dwaj policjanci st
 
 W 1877 roku katoliccy chłopcy z miejskiej szkoły przestali przychodzić na poranną modlitwę. Śpiewano na niej ze szkolnego śpiewnika, a teksty czytano z książki do nabożeństwa. Nauczyciel Hayn napisał, że „strajkowali”. Popierał ich proboszcz Konitzer. [90](https://www.digitale-sammlungen.de/de/view/bsb11350203?page=371) Państwo pruskie walczyło wtedy z Kościołem katolickim. Znamy tylko relację Hayna, a on stał po drugiej stronie sporu.
 
-Dziesięć lat później w miejskiej szkole uczyło się 465 dzieci. Uczyło ich pięciu mężczyzn, jedna kobieta, Marie Bonin, i rektor. Rektor Max Droysen był z nich najmłodszy. Gdy się rodził, Heinrich Eggert był już od siedemnastu lat po seminarium. [189](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n89/mode/1up)
+Dziesięć lat później w miejskiej szkole uczyło się 465 dzieci. Uczyło ich pięciu mężczyzn, jedna kobieta, Marie Bonin, i rektor. Rektor Max Droysen był z nich najmłodszy. Gdy się rodził, Heinrich Eggert był już od siedemnastu lat po seminarium. [189](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n89/mode/1up) Eggert odszedł na emeryturę 1 października 1894 roku. Przepracował w tej szkole pięćdziesiąt jeden lat bez przerwy. [223](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_232_247771/page/n5)
 
 ### Najmniejszy pierwszoklasista
 
@@ -460,13 +460,31 @@ Według wykazu z 1891 roku mieszczanie z Debrzna mieli prawo łowić na wędk
 
 Do miejskiego jeziora spływały ścieki z garbarni i farbiarni. Pływały w nim okonie, szczupaki i liny. Woda spadała potem z trzech metrów na koło młyna i płynęła do Jeziora Dolnego, w którym żyły jeszcze raki. [199](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132)
 
+### Koniem na stół bilardowy
+
+Pod koniec 1890 roku mówiono w Debrznie, że właściciel dużego majątku w okolicy ciężko zachorował. W styczniu gazeta podała, od czego. Chciał wskoczyć na koniu na stół bilardowy w gospodzie. W której, nie napisano. Już w drzwiach koń trochę podskoczył i jeździec uderzył głową w górną belkę. Mimo rany objechał stół dookoła i wyjechał na dwór. Potem zachorował na mózg. [227](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_010_245421/page/n4) Jego nazwiska gazeta nie podała. Najpewniej był to Hans Wilckens z [Bińcza](https://adamzorib.github.io/bincze/). Umarł w maju 1891 roku. Inna gazeta napisała wtedy, że to skutki zakładu: miał wjechać konno do pokoju. Uderzył się przy tym tak mocno w głowę, że od tamtej pory chorował. [228](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_120_155452/page/n1)
+
+### Lampa za 28 marek
+
+12 lutego 1891 roku kupiec David Burchardt z Debrzna jechał pociągiem z Mokrego pod Toruniem do Kwidzyna. Wiózł lampę, którą kupił w Toruniu za 28 marek. Opowiadał potem, że poprosił kierownika pociągu, żeby nie trzaskał drzwiami. Ten trzasnął nimi tak mocno, że lampa spadła i się roztłukła. Na stacji Burchardt wpisał do księgi skarg, że kierownik traktuje ludzi „w najpodlejszy sposób”. [236](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_182_245752/page/n2)
+
+Przed sądem stanął jednak on sam. Kierownik zeznał, że nic o tym nie wie. Sąd uznał, że Burchardt go obraził. Karano go już kiedyś za obrazę kolejarza. Dostał 60 marek kary, ponad dwa razy tyle, ile kosztowała lampa. [236](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_182_245752/page/n2)
+
+### Nie ten nabój
+
+We wrześniu 1891 roku w Debrznie stały dwa bataliony piechoty. Jedzenie zdrożało, bo wojsko kupowało tu wielkie zapasy dla ludzi i koni. [234](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_204_245775/page/n2) Za to na rynku grała orkiestra i były tańce. 11 września za [Uniechowem](https://adamzorib.github.io/uniechow/) ćwiczyły piechota, artyleria i ułani. Zwłaszcza młodzież w Debrznie dostała od tego gorączki, żartowała gazeta. [235](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_214_245786/page/n1)
+
+Pewien uczeń seminarium poprosił żołnierza, żeby pokazał mu nowy karabin. Żołnierz pomylił naboje. Zamiast ćwiczebnego włożył ślepy, z prochem, i pociągnął za spust. Na lufie była jeszcze zatyczka. Rozleciała się na kawałki i uderzyła w ścianę. Po drodze rozdarła uczniowi surdut na ramieniu i zraniła w rękę jednego z żołnierzy. [235](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_214_245786/page/n1)
+
 ### Drugi nowy kościół
 
-Katolicy mieli kościół z drewna i gliny, z malowanym sufitem z desek. W 1883 roku jego stan był zły. W wieży tkwił kawałek średniowiecznego muru. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34961_300.67914581/page/n160/mode/1up) Parafia podaje, że stary kościół rozebrano w 1890 roku i modlono się w tymczasowej kaplicy, tam gdzie dziś stoi poczta. [188](https://debrzno-salezjanie.pl/historia-dziela/) W sierpniu 1894 roku szukano już szklarza do okien nowej świątyni. [44](https://www.digitale-sammlungen.de/de/view/bsb11452385?page=1014) 17 czerwca 1897 roku poświęcił ją biskup Leon Redner. [188](https://debrzno-salezjanie.pl/historia-dziela/) Ten kościół stoi do dziś. [132](https://pl.wikipedia.org/wiki/Debrzno)
+Katolicy mieli kościół z drewna i gliny, z malowanym sufitem z desek. W 1883 roku jego stan był zły. W wieży tkwił kawałek średniowiecznego muru. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34961_300.67914581/page/n160/mode/1up) Parafia podaje, że stary kościół rozebrano w 1890 roku i modlono się w tymczasowej kaplicy, tam gdzie dziś stoi poczta. [188](https://debrzno-salezjanie.pl/historia-dziela/) Gazeta z maja 1894 roku pisze, że trzy lata wcześniej kościół zamknęła policja. [224](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_121_246893/page/n4)
+
+O nowy parafia długo się spierała. Chciała dużego, a rząd się nie zgadzał. W kwietniu 1894 roku postanowił budować według własnego planu, bez oglądania się na protesty. [225](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_091_246863/page/n4) W maju, na trzeci dzień Zielonych Świąt, wikariusz generalny Lüdtke poświęcił kamień węgielny. Procesja szła z kaplicy na miejsce, gdzie stał stary kościół. Przyszli wierni z miasta i z pięciu wsi z kościołami filialnymi, a także urzędnicy i szkoły. [224](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_121_246893/page/n4) W sierpniu szukano już szklarza do okien. [44](https://www.digitale-sammlungen.de/de/view/bsb11452385?page=1014) 17 czerwca 1897 roku nowy kościół poświęcił biskup Leon Redner. [188](https://debrzno-salezjanie.pl/historia-dziela/) Ten kościół stoi do dziś. [132](https://pl.wikipedia.org/wiki/Debrzno)
 
 ### Słowo o nafcie
 
-29 czerwca 1895 roku w ogrodzie w Debrznie przemawiał przyjezdny z Berlina, niejaki v. Mosch. Mówił o „biedzie naszych czasów”. Powiedział, że naftę podrażają ludzie, którzy bez trudu zarabiają na niej miliony. W tym miejscu burmistrz rozwiązał zebranie. Słuchacze wyszli z ogrodu dopiero po trzecim wezwaniu. Uważali, że burmistrz nie miał powodu. [217](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_152_257415/page/n4)
+29 czerwca 1895 roku w ogrodzie w Debrznie przemawiał przyjezdny z Berlina, niejaki v. Mosch. Mówił o „biedzie naszych czasów”. Powiedział, że naftę podrażają ludzie, którzy bez trudu zarabiają na niej miliony. W tym miejscu burmistrz rozwiązał zebranie. Słuchacze wyszli z ogrodu dopiero po trzecim wezwaniu. Uważali, że burmistrz nie miał powodu. [217](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_152_257415/page/n4) Najpewniej był to ten sam v. Mosch, który rok wcześniej kandydował w tej okolicy do Reichstagu jako antysemita. Zebranie z jego udziałem, zwołane w Debrznie na 30 kwietnia 1894 roku, trzeba było przełożyć. Nie zgłoszono go według przepisów. [226](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_101_246873/page/n2)
 
 Gazeta nazwała mówcę socjalistą. Najpewniej się pomyliła. Kilka miesięcy wcześniej v. Mosch przemawiał w Berlinie na zebraniu antysemitów, tak burzliwym, że trzeba było je na chwilę przerwać. [218](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_042_257272/page/n1)
 
@@ -487,6 +505,22 @@ Około 1898 roku magistrat chciał rozebrać ostatnie resztki średniowiecznego
 ![Mur, którego nie rozebrano](assets/mury1898.webp)
 
 Około 1898 roku miasto chciało rozebrać jego resztki. Za murem widać wieżę kościoła na rynku. [193](https://commons.wikimedia.org/wiki/File:Preussisch_Friedland._1898_(117651952).jpg)
+
+### Browar bez wody
+
+Latem 1898 roku staw młyński w Debrznie zamienił się w bagno. Woda w studni browaru tak się od tego zepsuła, że nie nadawała się już do piwa. Pan Petschaft, który prowadził browar, musiał przerwać pracę. Młynarz Prange już wcześniej wygrał w tej sprawie proces. Gazeta sądziła więc, że miasto będzie musiało oczyścić strumień. [230](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_190_259248/page/n1)
+
+### Na dwóch kołach
+
+W maju 1895 roku rowerzyści z Debrzna zaprosili kolegów z sąsiednich miast. Chcieli założyć wspólny związek. Była brzydka pogoda i przyjechało mało ludzi. Wybrano więc tylko tymczasowy zarząd i umówiono się na czerwiec w Człuchowie. [233](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_124_257354/page/n4) Pod koniec sierpnia 1898 roku Debrzno miało już własne towarzystwo rowerzystów. Należało do niego piętnaście osób. Na czele stał doktor Swietlik, a kasy pilnował cukiernik Radtke. Przyjmowano też kobiety. [232](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_205_259263/page/n1)
+
+### Urna pod pługiem
+
+W październiku 1898 roku mieszczanin Behrendt orał swoje pole i trafił na urnę. Były w niej kości i popiół. Pękła, kiedy wyjmował ją z ziemi. [231](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) Z jakich czasów pochodziła, gazeta nie napisała.
+
+### Koniec z prezentami
+
+Tej samej jesieni kupcy z Debrzna postanowili, że nie będą już dawać prezentów na Boże Narodzenie. Kto złamie słowo, zapłaci trzysta marek. W stowarzyszeniu kupców zobowiązali się do tego wszyscy oprócz jednego. [229](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_242_259303/page/n1) Kim był ten jeden, gazeta nie napisała. Najpewniej chodziło o prezenty dla klientów.
 
 ### Wybuch u fryzjera
 
@@ -798,7 +832,7 @@ Miejska biblioteka dostała po żołnierzach dwadzieścia dwa tysiące książek
 
 ### Dwanaście milionów i dwanaście milionów
 
-Od 1992 roku Debrzno przyjaźni się z niemieckim Weinbach. Zaczął to mieszkaniec tamtej gminy, który pochodził z [Uniechowa](https://adamzorib.github.io/uniechow/). [70](https://de.wikipedia.org/wiki/Debrzno) [157](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67440) W 2003 roku reporter, który pojechał tam z delegacją z Debrzna, porównał budżety obu gmin. Oba wynosiły dwanaście milionów. Tylko że jeden w euro, a drugi w złotych. [158](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74545)
+Od 1992 roku Debrzno przyjaźni się z niemieckim Weinbach. Zaczął to mieszkaniec tamtej gminy, który pochodził z Uniechowa. [70](https://de.wikipedia.org/wiki/Debrzno) [157](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67440) W 2003 roku reporter, który pojechał tam z delegacją z Debrzna, porównał budżety obu gmin. Oba wynosiły dwanaście milionów. Tylko że jeden w euro, a drugi w złotych. [158](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74545)
 
 ### Rzeczka
 
@@ -910,6 +944,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **23 XI 1887** — Nowy kościół na rynku. [42](https://www.digitale-sammlungen.de/de/view/bsb11452377?page=229)
 
+**koniec 1890** — Właściciel ziemski próbuje wskoczyć koniem na stół bilardowy. [227](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_010_245421/page/n4)
+
+**12 II 1891** — Kupiec Burchardt skarży się na kierownika pociągu i staje przed sądem. [236](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_182_245752/page/n2)
+
+**IX 1891** — Dwa bataliony w mieście. Wypadek z karabinem. [235](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_214_245786/page/n1)
+
 **29 VI 1895** — Burmistrz rozwiązuje zebranie po słowie o nafcie. [217](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_152_257415/page/n4)
 
 **X 1895** — Gazeta gubi słowo „nie” przy wyniku egzaminu. [221](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_249_257555/page/n5)
@@ -919,6 +959,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **17 VI 1897** — Poświęcenie nowego kościoła katolickiego. [188](https://debrzno-salezjanie.pl/historia-dziela/)
 
 **ok. 1898** — Władze nie pozwalają rozebrać murów. [54](https://www.digitale-sammlungen.de/de/view/bsb12021498?page=346)
+
+**VIII 1898** — Zepsuta woda zatrzymuje browar. [230](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_190_259248/page/n1)
+
+**31 VIII 1898** — Towarzystwo rowerzystów ma piętnastu członków. [232](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_205_259263/page/n1)
+
+**X 1898** — Kupcy postanawiają nie dawać prezentów. [229](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_242_259303/page/n1)
 
 **30 III 1900** — Wybuch gazu u fryzjera. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_078_260177)
 
@@ -1866,6 +1912,48 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 222. [„Der Gesellige”, Grudziądz, nr 63, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_063_264065/page/n4) · DE  
    Wiadomość z Debrzna z 13 marca: grypa w seminarium — Odczyt ze skanu · XII 2026
+
+223. [„Der Gesellige”, Grudziądz, nr 232, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_232_247771/page/n5) · DE  
+   Wiadomość z Debrzna z 2 października: nauczyciel Eggert odchodzi — Odczyt ze skanu · XII 2026
+
+224. [„Der Gesellige”, Grudziądz, nr 121, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_121_246893/page/n4) · DE  
+   Wiadomość z Debrzna z 25 maja: kamień węgielny kościoła katolickiego — Odczyt ze skanu · XII 2026
+
+225. [„Der Gesellige”, Grudziądz, nr 91, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_091_246863/page/n4) · DE  
+   Wiadomość z Debrzna z 16 kwietnia: spór o wielkość nowego kościoła — Odczyt ze skanu · XII 2026
+
+226. [„Der Gesellige”, Grudziądz, nr 101, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_101_246873/page/n2) · DE  
+   Wiadomość z Debrzna z 30 kwietnia: niedoszłe zebranie antysemitów — Odczyt ze skanu · XII 2026
+
+227. [„Der Gesellige”, Grudziądz, nr 10, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_010_245421/page/n4) · DE  
+   Wiadomość z Debrzna z 9 stycznia: jeździec i stół bilardowy — Odczyt ze skanu · XII 2026
+
+228. [„Thorner Presse”, Toruń, nr 120, 1891](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_120_155452/page/n1) · DE  
+   Wiadomość ze Złotowa z 24 maja: śmierć Hansa Wilckensa z Bińcza — Odczyt ze skanu · XII 2026
+
+229. [„Der Gesellige”, Grudziądz, nr 242, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_242_259303/page/n1) · DE  
+   Wiadomość z Debrzna z 13 października: kupcy i prezenty na Boże Narodzenie — Odczyt ze skanu · XII 2026
+
+230. [„Der Gesellige”, Grudziądz, nr 190, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_190_259248/page/n1) · DE  
+   Wiadomość z Debrzna z 14 sierpnia: woda w studni browaru — Odczyt ze skanu · XII 2026
+
+231. [„Der Gesellige”, Grudziądz, nr 241, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) · DE  
+   Wiadomość z Debrzna z 11 października: urna na polu — Odczyt ze skanu · XII 2026
+
+232. [„Der Gesellige”, Grudziądz, nr 205, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_205_259263/page/n1) · DE  
+   Wiadomość z Debrzna z 31 sierpnia: towarzystwo rowerzystów — Odczyt ze skanu · XII 2026
+
+233. [„Der Gesellige”, Grudziądz, nr 124, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_124_257354/page/n4) · DE  
+   Wiadomość z Debrzna z 27 maja: zjazd rowerzystów — Odczyt ze skanu · XII 2026
+
+234. [„Der Gesellige”, Grudziądz, nr 204, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_204_245775/page/n2) · DE  
+   Wiadomość z Debrzna z 31 sierpnia: wojsko w mieście i drożyzna — Odczyt ze skanu · XII 2026
+
+235. [„Der Gesellige”, Grudziądz, nr 214, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_214_245786/page/n1) · DE  
+   Wiadomość z Debrzna z 11 września: koncerty, manewry i wypadek z karabinem — Odczyt ze skanu · XII 2026
+
+236. [„Der Gesellige”, Grudziądz, nr 182, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_182_245752/page/n2) · DE  
+   Sprawozdanie z sądu: kupiec Burchardt i konduktor — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
