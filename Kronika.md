@@ -396,7 +396,7 @@ Uczniowie z daleka mieszkali na stancjach. Co tydzień nauczyciele sprawdzali, 
 
 ![Progimnazjum](assets/progimnazjum1908.webp)
 
-Pocztówka. Przy płocie stoją chłopcy. [192](https://commons.wikimedia.org/wiki/File:Preu%C3%9Fisch_Friedland,_Westpreu%C3%9Fen_-_Kgl._Progymnasium_(Zeno_Ansichtskarten).jpg)
+Pocztówka. Przy płocie stoją chłopcy. [193](https://commons.wikimedia.org/wiki/File:Preu%C3%9Fisch_Friedland,_Westpreu%C3%9Fen_-_Kgl._Progymnasium_(Zeno_Ansichtskarten).jpg)
 
 ### Kantor droższy od burmistrza
 
@@ -405,6 +405,8 @@ W 1872 roku burmistrz dostawał czterysta talarów rocznie, dwaj policjanci st
 ### Strajk na porannej modlitwie
 
 W 1877 roku katoliccy chłopcy z miejskiej szkoły przestali przychodzić na poranną modlitwę. Śpiewano na niej ze szkolnego śpiewnika, a teksty czytano z książki do nabożeństwa. Nauczyciel Hayn napisał, że „strajkowali”. Popierał ich proboszcz Konitzer. [90](https://www.digitale-sammlungen.de/de/view/bsb11350203?page=371) Państwo pruskie walczyło wtedy z Kościołem katolickim. Znamy tylko relację Hayna, a on stał po drugiej stronie sporu.
+
+Dziesięć lat później w miejskiej szkole uczyło się 465 dzieci. Uczyło ich pięciu mężczyzn, jedna kobieta, Marie Bonin, i rektor. Rektor Max Droysen był z nich najmłodszy. Gdy się rodził, Heinrich Eggert był już od siedemnastu lat po seminarium. [191](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n89/mode/1up)
 
 ### Najmniejszy pierwszoklasista
 
@@ -420,7 +422,7 @@ W grudniu 1891 roku szkołę zamknięto z powodu grypy. Zachorowało dziewię
 
 ![Preparanda](assets/preparanda1909.webp)
 
-Szkoła, która przygotowywała chłopców do seminarium. „Pozdrowienia także od moich rodziców”, dopisał nadawca. [193](https://commons.wikimedia.org/wiki/File:Preu%C3%9Fisch_Friedland,_Westpreu%C3%9Fen_-_Ev._Pr%C3%A4parandenanstalt_(Zeno_Ansichtskarten).jpg)
+Szkoła, która przygotowywała chłopców do seminarium. „Pozdrowienia także od moich rodziców”, dopisał nadawca. [194](https://commons.wikimedia.org/wiki/File:Preu%C3%9Fisch_Friedland,_Westpreu%C3%9Fen_-_Ev._Pr%C3%A4parandenanstalt_(Zeno_Ansichtskarten).jpg)
 
 ### Kościół na miejscu ratusza
 
@@ -448,7 +450,7 @@ Około 1898 roku magistrat chciał rozebrać ostatnie resztki średniowiecznego
 
 ![Mur, którego nie rozebrano](assets/mury1898.webp)
 
-Około 1898 roku miasto chciało rozebrać jego resztki. Za murem widać wieżę kościoła na rynku. [194](https://commons.wikimedia.org/wiki/File:Preussisch_Friedland._1898_(117651952).jpg)
+Około 1898 roku miasto chciało rozebrać jego resztki. Za murem widać wieżę kościoła na rynku. [195](https://commons.wikimedia.org/wiki/File:Preussisch_Friedland._1898_(117651952).jpg)
 
 ### Wybuch u fryzjera
 
@@ -474,7 +476,7 @@ Katolicki proboszcz Konitzer uczył w szkole religii od jej pierwszego dnia. D�
 
 ### „Kochana panna Quinta”
 
-W sierpniu 1914 roku zaczęła się wojna. Trzej nauczyciele poszli na front. Ludwig Degener zginął 16 listopada pod Płockiem. Arthur Wenzel i Eugen Schmitt, ten od wędrówek, zaginęli. [67](https://archive.org/details/kpbc.umk.pl.1787_Konigliches_Progymnasium_zu_1915_001_237043) W niemieckich listach strat jest około 260 osób, przy których wpisano Debrzno. Przy pięćdziesięciu ośmiu stoi słowo „tot”, czyli „nie żyje”. [197](https://doi.org/10.5281/zenodo.18330751)
+W sierpniu 1914 roku zaczęła się wojna. Trzej nauczyciele poszli na front. Ludwig Degener zginął 16 listopada pod Płockiem. Arthur Wenzel i Eugen Schmitt, ten od wędrówek, zaginęli. [67](https://archive.org/details/kpbc.umk.pl.1787_Konigliches_Progymnasium_zu_1915_001_237043) W niemieckich listach strat jest około 260 osób, przy których wpisano Debrzno. Przy pięćdziesięciu ośmiu stoi słowo „tot”, czyli „nie żyje”. [198](https://doi.org/10.5281/zenodo.18330751)
 
 W sali gimnastycznej seminarium urządzono lazaret. Na Boże Narodzenie 1914 roku szkoła wysłała na front pięćdziesiąt paczek. Do każdej włożono kartkę z adresem ucznia albo całej klasy. Klasy miały łacińskie nazwy: Quinta, Quarta. Niejeden kanonier wziął to za imię i wzruszony podziękował „kochanej pannie Quincie”. [67](https://archive.org/details/kpbc.umk.pl.1787_Konigliches_Progymnasium_zu_1915_001_237043)
 
@@ -484,11 +486,11 @@ W szkole brakowało nauczycieli. Łacinę i historię w Quarcie wziął katol
 
 Szkolne sprawozdanie z pierwszej wojennej zimy. [67](https://archive.org/details/kpbc.umk.pl.1787_Konigliches_Progymnasium_zu_1915_001_237043)
 
-Na pocztówce z 1917 roku miasto leży w śniegu, a jezioro zamarzło. Nad dachami widać obie wieże: katolicką i wyższą, ewangelicką. [195](https://commons.wikimedia.org/wiki/File:Friedland_postcard_1917.jpg)
+Na pocztówce z 1917 roku miasto leży w śniegu, a jezioro zamarzło. Nad dachami widać obie wieże: katolicką i wyższą, ewangelicką. [196](https://commons.wikimedia.org/wiki/File:Friedland_postcard_1917.jpg)
 
 ![Miasto w śniegu](assets/zima1917.webp)
 
-Pocztówka z 1917 roku. [195](https://commons.wikimedia.org/wiki/File:Friedland_postcard_1917.jpg)
+Pocztówka z 1917 roku. [196](https://commons.wikimedia.org/wiki/File:Friedland_postcard_1917.jpg)
 
 ## 1772–1940 · Za wodą
 
@@ -756,7 +758,7 @@ Pieniądze się znalazły, w większości z Unii Europejskiej, z programu „
 
 ![Baszta Czarownic](assets/baszta2025.webp)
 
-Dawna baszta przy Bramie Młyńskiej. Przeszkloną koronę dobudowano w czasie remontu w latach 2013–2014. [196](https://commons.wikimedia.org/wiki/File:Debrzno,_mury_miejskie_2025_08_24_030.jpg) [183](https://stowdeb.pl/renowacja/)
+Dawna baszta przy Bramie Młyńskiej. Przeszkloną koronę dobudowano w czasie remontu w latach 2013–2014. [197](https://commons.wikimedia.org/wiki/File:Debrzno,_mury_miejskie_2025_08_24_030.jpg) [183](https://stowdeb.pl/renowacja/)
 
 ### Dwa miecze
 
@@ -979,6 +981,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Rudolf Petersdorff** — rektor szkoły, 1879 rok
 
+**Max Droysen, Heinrich Eggert, Marie Bonin** — rektor i nauczyciele szkoły miejskiej, 1887 rok
+
 **Dorothea Blankenfeld** — córka mieszczanina, zamordowana w 1809 roku
 
 **Thamm** — proboszcz usunięty z plebanii
@@ -1031,7 +1035,7 @@ Szukaj nazwy *Preußisch Friedland*, w skrócie *Pr. Friedland*, a w starszyc
 
 Miasto miało parafię katolicką i ewangelicką. Starsze księgi spłonęły w 1697 roku. [17](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=3) W tych samych źródłach obok miasta jest wieś *Dobrin*, dziś Debrzno-Wieś. Po 1945 roku obie nazwy się zbliżyły, więc sprawdzaj, o którą miejscowość chodzi.
 
-Wspólne pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik niemieckich słów](https://adamzorib.github.io/czarne/slownik.html) z metryk i map. [198](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik niemieckich słów](https://adamzorib.github.io/czarne/slownik.html) z metryk i map. [199](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -1097,11 +1101,11 @@ Latem 1911 roku uczniowie mogli codziennie kąpać się w jeziorze. Ścigali s
 
 ### Jezioro Miejskie (Stadt-See)
 
-Granica miasta szła środkiem wody. [191](https://igrek.amzp.pl/TK25_2469)
+Granica miasta szła środkiem wody. [192](https://igrek.amzp.pl/TK25_2469)
 
 ### Dwór w Dobrinie (Schloss Dobrin)
 
-Za wodą zaczynała się już wieś. [191](https://igrek.amzp.pl/TK25_2469)
+Za wodą zaczynała się już wieś. [192](https://igrek.amzp.pl/TK25_2469)
 
 ## Preußisch Friedland, die Stadt hinter der Mauer
 
@@ -1689,28 +1693,31 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 190. [Parafia Wniebowzięcia Najświętszej Maryi Panny w Debrznie, „Historia w zarysie”, bez daty](https://debrzno-salezjanie.pl/historia-dziela/) · PL  
    Rozbiórka starego kościoła w 1890, kaplica w miejscu dzisiejszej poczty, poświęcenie nowego 17 VI 1897, ks. Jan Schulz w 1945 roku. Strona turystyczna gminy podaje 17 VII 1897. — Opracowanie wtórne · odczyt XII 2026
 
-191. [Meßtischblatt 1∶25 000, arkusz 2469 Pr. Friedland, 1938](https://igrek.amzp.pl/TK25_2469) · MAPA  
+191. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n89/mode/1up) · DE  
+   S. 82, nr 11: miejska szkoła wspólna dla wyznań, 7 klas, 6 nauczycieli i nauczycielka, 465 uczniów. Rektor Max Droysen, ur. 17 IX 1860; Heinrich Eggert, seminarium w 1843 roku. — Odczyt ze skanu · XII 2026
+
+192. [Meßtischblatt 1∶25 000, arkusz 2469 Pr. Friedland, 1938](https://igrek.amzp.pl/TK25_2469) · MAPA  
    Miasto, jezioro, Dobrin, lasy miejskie. Mapa okolicy jest złożona z tego arkusza i z sąsiednich. Skany w serwisie Mapster. — Odczyt ze skanu · XII 2026
 
-192. [Pocztówka, G. L. Ehrlich, Pr. Friedland, 1908](https://commons.wikimedia.org/wiki/File:Preu%C3%9Fisch_Friedland,_Westpreu%C3%9Fen_-_Kgl._Progymnasium_(Zeno_Ansichtskarten).jpg) · FOTO  
+193. [Pocztówka, G. L. Ehrlich, Pr. Friedland, 1908](https://commons.wikimedia.org/wiki/File:Preu%C3%9Fisch_Friedland,_Westpreu%C3%9Fen_-_Kgl._Progymnasium_(Zeno_Ansichtskarten).jpg) · FOTO  
    Progimnazjum. Wikimedia Commons, domena publiczna. — Obejrzano obraz · XII 2026
 
-193. [Pocztówka, C. Koslowski, Pr. Friedland, 1909](https://commons.wikimedia.org/wiki/File:Preu%C3%9Fisch_Friedland,_Westpreu%C3%9Fen_-_Ev._Pr%C3%A4parandenanstalt_(Zeno_Ansichtskarten).jpg) · FOTO  
+194. [Pocztówka, C. Koslowski, Pr. Friedland, 1909](https://commons.wikimedia.org/wiki/File:Preu%C3%9Fisch_Friedland,_Westpreu%C3%9Fen_-_Ev._Pr%C3%A4parandenanstalt_(Zeno_Ansichtskarten).jpg) · FOTO  
    Preparanda ewangelicka. Wikimedia Commons, domena publiczna. — Obejrzano obraz · XII 2026
 
-194. [Fotografia z podpisem „Pr. Friedland, Stadtmauer, 1898”](https://commons.wikimedia.org/wiki/File:Preussisch_Friedland._1898_(117651952).jpg) · FOTO  
+195. [Fotografia z podpisem „Pr. Friedland, Stadtmauer, 1898”](https://commons.wikimedia.org/wiki/File:Preussisch_Friedland._1898_(117651952).jpg) · FOTO  
    Mur miejski od strony ogrodów. Wikimedia Commons, domena publiczna. — Obejrzano obraz · XII 2026
 
-195. [Pocztówka „Pr. Friedland”, 1917](https://commons.wikimedia.org/wiki/File:Friedland_postcard_1917.jpg) · FOTO  
+196. [Pocztówka „Pr. Friedland”, 1917](https://commons.wikimedia.org/wiki/File:Friedland_postcard_1917.jpg) · FOTO  
    Zimowa panorama od strony jeziora. Wikimedia Commons, domena publiczna. — Obejrzano obraz · XII 2026
 
-196. [Baszta w Debrznie, zdjęcie: Pko, 24 VIII 2025](https://commons.wikimedia.org/wiki/File:Debrzno,_mury_miejskie_2025_08_24_030.jpg) · FOTO  
+197. [Baszta w Debrznie, zdjęcie: Pko, 24 VIII 2025](https://commons.wikimedia.org/wiki/File:Debrzno,_mury_miejskie_2025_08_24_030.jpg) · FOTO  
    Wikimedia Commons, CC BY-SA 4.0. — Obejrzano obraz · XII 2026
 
-197. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+198. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks pruskich list strat: 308 wpisów z miejscem Pr. Friedland w powiecie Schlochau, 262 różne imiona z nazwiskiem, 58 ze słowem „tot”. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
-198. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+199. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich miejscowości z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
