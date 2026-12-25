@@ -302,7 +302,7 @@ Małych gorzelni było w mieście dużo. Ojciec musiał być przy każdym zacie
 
 ### Oczy lwa
 
-W marcu 1794 roku ojciec i syn wracali nocą z workiem ziemniaków. Zabłądzili. Ojciec niósł chłopca na plecach po zamarzniętej drodze. Lód się załamał, a ziemniaki potoczyły się po lodzie. Daleko wyły wilki. Potem w lesie zabłysło światło. Chłopiec słyszał kiedyś, że lwom świecą oczy, i umierał ze strachu. Była to owczarnia. Owczarz wpuścił ich do ciepłej izby. [78](https://www.digitale-sammlungen.de/de/view/bsb11182382?page=76)
+W marcu 1794 roku ojciec i syn wracali nocą z workiem ziemniaków. Zabłądzili. Przez zamarzniętą drogę ojciec niósł chłopca na plecach. Lód się załamał, a ziemniaki potoczyły się po lodzie. Daleko wyły wilki. Potem w lesie zabłysło światło. Chłopiec słyszał kiedyś, że lwom świecą oczy, i umierał ze strachu. Była to owczarnia. Owczarz wpuścił ich do ciepłej izby. [78](https://www.digitale-sammlungen.de/de/view/bsb11182382?page=76)
 
 ### Dwa tygodnie głodu
 
@@ -538,15 +538,15 @@ W maju 1919 roku pokazano Niemcom projekt pokoju. Nowa granica miała biec na 
 
 28 czerwca podpisano traktat z inną granicą, dalej na wschód. [98](https://www.digitale-sammlungen.de/de/view/bsb00042820?page=162) Debrzno zostało w Niemczech. Śladu głosowania w mieście nie znaleźliśmy. Co ludzie tu o tym wiedzieli i co myśleli, też nie wiemy.
 
+### Obraza burmistrza
+
+Wiosną 1923 roku sąd w Pile skazał miejscowego lekarza na 60 tysięcy marek grzywny. Obraził burmistrza. Lekarz tłumaczył, że burmistrz dręczył go przy przydziale mieszkania. [109](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71101672) Pieniądz tracił wtedy w Niemczech wartość z dnia na dzień, więc nie wiemy, ile to było naprawdę.
+
 ### Dziewięcioro dzieci
 
 1 maja 1927 roku do miejskiej szkoły chodziło 369 dzieci: 276 ewangelickich, 84 katolickie i dziewięcioro żydowskich. Uczyły się razem. [107](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up) Jedenaście lat później w mieście nie było już synagogi. [73](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen) Co się stało z tą dziewiątką, nie wiemy.
 
 Seminarium dla nauczycieli zamknięto w 1924 roku. Zastąpiła je szkoła średnia dla dziewcząt. [71](https://www.schlochau.de/kreis-schlochau/staedte/pr-friedland) [114](https://stowdeb.pl/historia-debrzna/) W 1931 roku miała wspólnego dyrektora z gimnazjum dla chłopców. [104](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/169/)
-
-### Obraza burmistrza
-
-Wiosną 1923 roku sąd w Pile skazał miejscowego lekarza na 60 tysięcy marek grzywny. Obraził burmistrza. Lekarz tłumaczył, że burmistrz dręczył go przy przydziale mieszkania. [109](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71101672) Pieniądz tracił wtedy w Niemczech wartość z dnia na dzień, więc nie wiemy, ile to było naprawdę.
 
 ### Jaskółki nad jeziorem
 
