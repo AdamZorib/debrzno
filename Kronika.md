@@ -432,7 +432,7 @@ Szkoła zbierała też stare rzeczy. Rolnik Rieck przyniósł jej kulę armatni�
 
 W kwietniu 1885 roku, najpewniej trzynastego, o siódmej rano zapaliło się seminarium nauczycielskie. Szkodę oceniono na 45 tysięcy marek. Ucierpiało też wielu uczniów. [40](https://www.digitale-sammlungen.de/de/view/bsb11463860?page=136) Spłonął dach i piętro z sypialniami. Przy odbudowie drewniane schody na strych zastąpiono murowanymi. Dach znów pokryto łupkiem. [41](https://www.digitale-sammlungen.de/de/view/bsb11452612?page=182)
 
-W grudniu 1891 roku szkołę zamknięto z powodu grypy. Zachorowało dziewięćdziesięciu uczniów i dyrektor. [95](https://www.digitale-sammlungen.de/de/view/bsb11785365?page=467) W czerwcu 1895 roku zaproszono nauczycieli z okolicy na zjazd. Po obiedzie uczniowie seminarium mieli pokazać, jak pływają, i ścigać się łodziami. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_141_257384/page/n1/mode/1up)
+W grudniu 1891 roku szkołę zamknięto z powodu grypy. Zachorowało dziewięćdziesięciu uczniów i dyrektor. [95](https://www.digitale-sammlungen.de/de/view/bsb11785365?page=467) W czerwcu 1895 roku zaproszono nauczycieli z okolicy na zjazd. Po obiedzie uczniowie seminarium mieli pokazać, jak pływają, i ścigać się łodziami. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_141_257384/page/n1/mode/1up) Chłopców do seminarium przygotowywała osobna szkoła, preparanda. [192](https://commons.wikimedia.org/wiki/File:Preu%C3%9Fisch_Friedland,_Westpreu%C3%9Fen_-_Ev._Pr%C3%A4parandenanstalt_(Zeno_Ansichtskarten).jpg) Na początku maja 1906 roku gazeta podała, że radni postanowili zbudować dla niej nowy dom za 57 000 marek. [215](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592159/page/n1) Najpewniej to ten budynek z pocztówki z 1909 roku. Wygląda na nowy, a ziemia przed nim jest jeszcze goła. [192](https://commons.wikimedia.org/wiki/File:Preu%C3%9Fisch_Friedland,_Westpreu%C3%9Fen_-_Ev._Pr%C3%A4parandenanstalt_(Zeno_Ansichtskarten).jpg)
 
 ![Preparanda](assets/preparanda1909.webp)
 
@@ -544,7 +544,7 @@ W nocy z 11 na 12 czerwca 1900 roku ktoś wybił kamieniami wiele szyb w syn
 
 ### Klucz do nowych drzwi
 
-Trzy miesiące później, 20 września 1900 roku, poświęcono nową synagogę. Najpierw pożegnano starą. Śpiewał chór kobiet, a przemawiał rabin Walter z Bydgoszczy. Potem w uroczystym pochodzie przeszli do nowej. Podano klucz burmistrzowi Berndtowi i to on otworzył drzwi. Na koniec spotkano się w hotelu Schliewego. [47](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513873)
+20 września 1900 roku poświęcono nową synagogę. Najpierw pożegnano starą. Śpiewał chór kobiet, a przemawiał rabin Walter z Bydgoszczy. Potem w uroczystym pochodzie przeszli do nowej. Podano klucz burmistrzowi Berndtowi i to on otworzył drzwi. Na koniec spotkano się w hotelu Schliewego. [47](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513873) Pod koniec października 1905 roku landrat uroczyście wprowadził Berndta na drugą kadencję. Potem mieszczanie i urzędnicy świętowali w hotelu Oloffa. [214](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549659/page/n1)
 
 ![Czerwiec i wrzesień](assets/synagoga1900.webp)
 
@@ -902,6 +902,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **20 IX 1900** — Nowa synagoga. [47](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513873)
 
+**V 1906** — Radni uchwalają budowę preparandy. [215](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592159/page/n1)
+
 **23 V 1912** — Dwudziestu trzech uczniów rusza na Kaszuby. [65](https://archive.org/details/kpbc.umk.pl.1785_Konigliches_Progymnasium_zu_1913_001_237041)
 
 **V–VI 1919** — Projekt pokoju oddaje miasto Polsce, traktat zostawia je Niemcom. [98](https://www.digitale-sammlungen.de/de/view/bsb00042820?page=162)
@@ -1051,7 +1053,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Ernst Zieroth** — fryzjer i technik dentystyczny
 
-**Berndt** — burmistrz, 1900 rok
+**Berndt** — burmistrz w 1900 i 1905 roku
 
 **Walter** — rabin z Bydgoszczy
 
@@ -1813,6 +1815,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 213. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=29) · DE  
    S. XXIII: Preuß. Friedland: protokolant Bornemann i szkoła miejska. — Odczyt ze skanu · XII 2026
+
+214. [Thorner Zeitung, 28 X 1905](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549659/page/n1) · DE  
+   Burmistrz Berndt zaczyna drugą kadencję. — Odczyt ze skanu · XII 2026
+
+215. [Thorner Zeitung, 3 V 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592159/page/n1) · DE  
+   Radni Debrzna postanowili zbudować nowy dom dla preparandy za 57 000 marek. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
