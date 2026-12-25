@@ -464,6 +464,10 @@ Do miejskiego jeziora spływały ścieki z garbarni i farbiarni. Pływały w 
 
 Pod koniec 1890 roku mówiono w Debrznie, że właściciel dużego majątku w okolicy ciężko zachorował. W styczniu gazeta podała, od czego. Chciał wskoczyć na koniu na stół bilardowy w gospodzie. W której, nie napisano. Już w drzwiach koń trochę podskoczył i jeździec uderzył głową w górną belkę. Mimo rany objechał stół dookoła i wyjechał na dwór. Potem zachorował na mózg. [227](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_010_245421/page/n4) Jego nazwiska gazeta nie podała. Najpewniej był to Hans Wilckens z [Bińcza](https://adamzorib.github.io/bincze/). Umarł w maju 1891 roku. Inna gazeta napisała wtedy, że to skutki zakładu: miał wjechać konno do pokoju. Uderzył się przy tym tak mocno w głowę, że od tamtej pory chorował. [228](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_120_155452/page/n1)
 
+### Jajka drogie jak nigdy
+
+W styczniu 1891 roku śnieg zasypał drogi. Do Debrzna trudno było dojechać, więc jedzenie ze wsi drożało coraz bardziej. 23 stycznia za jajka płacono 1,20 marki. Takiej ceny nikt tu nie pamiętał. Za ile sztuk, gazeta nie napisała. Dzień wcześniej była za to rozrywka: koncert orkiestry, która latem grała w kurorcie w Kołobrzegu. [237](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_021_245432/page/n1)
+
 ### Lampa za 28 marek
 
 12 lutego 1891 roku kupiec David Burchardt z Debrzna jechał pociągiem z Mokrego pod Toruniem do Kwidzyna. Wiózł lampę, którą kupił w Toruniu za 28 marek. Opowiadał potem, że poprosił kierownika pociągu, żeby nie trzaskał drzwiami. Ten trzasnął nimi tak mocno, że lampa spadła i się roztłukła. Na stacji Burchardt wpisał do księgi skarg, że kierownik traktuje ludzi „w najpodlejszy sposób”. [236](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_182_245752/page/n2)
@@ -478,7 +482,7 @@ Pewien uczeń seminarium poprosił żołnierza, żeby pokazał mu nowy karabin. 
 
 ### Drugi nowy kościół
 
-Katolicy mieli kościół z drewna i gliny, z malowanym sufitem z desek. W 1883 roku jego stan był zły. W wieży tkwił kawałek średniowiecznego muru. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34961_300.67914581/page/n160/mode/1up) Parafia podaje, że stary kościół rozebrano w 1890 roku i modlono się w tymczasowej kaplicy, tam gdzie dziś stoi poczta. [188](https://debrzno-salezjanie.pl/historia-dziela/) Gazeta z maja 1894 roku pisze, że trzy lata wcześniej kościół zamknęła policja. [224](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_121_246893/page/n4)
+Katolicy mieli kościół z drewna i gliny, z malowanym sufitem z desek. W 1883 roku jego stan był zły. W wieży tkwił kawałek średniowiecznego muru. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34961_300.67914581/page/n160/mode/1up) Parafia podaje, że stary kościół rozebrano w 1890 roku i modlono się w tymczasowej kaplicy, tam gdzie dziś stoi poczta. [188](https://debrzno-salezjanie.pl/historia-dziela/) Gazeta mówi co innego. W kwietniu 1891 roku budowniczy powiatowy obejrzał stary kościół. W piątek 24 kwietnia władze go zamknęły, a w niedzielę katolicy z Debrzna mieli mszę w [Strzeczonie](https://adamzorib.github.io/strzeczona/). [238](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_097_245541/page/n2) Rozebrano go więc najpewniej dopiero potem.
 
 O nowy parafia długo się spierała. Chciała dużego, a rząd się nie zgadzał. W kwietniu 1894 roku postanowił budować według własnego planu, bez oglądania się na protesty. [225](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_091_246863/page/n4) W maju, na trzeci dzień Zielonych Świąt, wikariusz generalny Lüdtke poświęcił kamień węgielny. Procesja szła z kaplicy na miejsce, gdzie stał stary kościół. Przyszli wierni z miasta i z pięciu wsi z kościołami filialnymi, a także urzędnicy i szkoły. [224](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_121_246893/page/n4) W sierpniu szukano już szklarza do okien. [44](https://www.digitale-sammlungen.de/de/view/bsb11452385?page=1014) 17 czerwca 1897 roku nowy kościół poświęcił biskup Leon Redner. [188](https://debrzno-salezjanie.pl/historia-dziela/) Ten kościół stoi do dziś. [132](https://pl.wikipedia.org/wiki/Debrzno)
 
@@ -946,7 +950,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **koniec 1890** — Właściciel ziemski próbuje wskoczyć koniem na stół bilardowy. [227](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_010_245421/page/n4)
 
+**23 I 1891** — Śnieg utrudnia dojazd. Jajka drogie jak nigdy. [237](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_021_245432/page/n1)
+
 **12 II 1891** — Kupiec Burchardt skarży się na kierownika pociągu i staje przed sądem. [236](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_182_245752/page/n2)
+
+**24 IV 1891** — Władze zamykają stary kościół katolicki. [238](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_097_245541/page/n2)
 
 **IX 1891** — Dwa bataliony w mieście. Wypadek z karabinem. [235](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_214_245786/page/n1)
 
@@ -1954,6 +1962,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 236. [„Der Gesellige”, Grudziądz, nr 182, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_182_245752/page/n2) · DE  
    Sprawozdanie z sądu: kupiec Burchardt i konduktor — Odczyt ze skanu · XII 2026
+
+237. [„Der Gesellige”, Grudziądz, nr 21, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_021_245432/page/n1) · DE  
+   Wiadomość z Debrzna z 23 stycznia: koncert i ceny jajek — Odczyt ze skanu · XII 2026
+
+238. [„Der Gesellige”, Grudziądz, nr 97, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_097_245541/page/n2) · DE  
+   Wiadomość z Debrzna z 26 kwietnia: kościół katolicki zamknięty — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
