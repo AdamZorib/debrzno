@@ -430,9 +430,9 @@ Szkoła zbierała też stare rzeczy. Rolnik Rieck przyniósł jej kulę armatni�
 
 ### Ogień o siódmej rano
 
-W kwietniu 1885 roku, najpewniej trzynastego, o siódmej rano zapaliło się seminarium nauczycielskie. Szkodę oceniono na 45 tysięcy marek. Ucierpiało też wielu uczniów. [40](https://www.digitale-sammlungen.de/de/view/bsb11463860?page=136) Spłonął dach i piętro z sypialniami. Przy odbudowie drewniane schody na strych zastąpiono murowanymi. Dach znów pokryto łupkiem. [41](https://www.digitale-sammlungen.de/de/view/bsb11452612?page=182)
+W kwietniu 1885 roku, najpewniej trzynastego, o siódmej rano zapaliło się seminarium nauczycielskie. Szkodę oceniono na 45 tysięcy marek. Ucierpiało też wielu uczniów. [40](https://www.digitale-sammlungen.de/de/view/bsb11463860?page=136) Spłonął dach, a najwyższe piętro z sypialniami wypaliło się w środku. Przy odbudowie drewniane schody na strych zastąpiono murowanymi. Dach znów pokryto łupkiem. [41](https://www.digitale-sammlungen.de/de/view/bsb11452612?page=182)
 
-W grudniu 1891 roku szkołę zamknięto z powodu grypy. Zachorowało dziewięćdziesięciu uczniów i dyrektor. [95](https://www.digitale-sammlungen.de/de/view/bsb11785365?page=467) W czerwcu 1895 roku zaproszono nauczycieli z okolicy na zjazd. Po obiedzie uczniowie seminarium mieli pokazać, jak pływają, i ścigać się łodziami. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_141_257384/page/n1/mode/1up) Chłopców do seminarium przygotowywała osobna szkoła, preparanda. [192](https://commons.wikimedia.org/wiki/File:Preu%C3%9Fisch_Friedland,_Westpreu%C3%9Fen_-_Ev._Pr%C3%A4parandenanstalt_(Zeno_Ansichtskarten).jpg) Na początku maja 1906 roku gazeta podała, że radni postanowili zbudować dla niej nowy dom za 57 000 marek. [215](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592159/page/n1) Najpewniej to ten budynek z pocztówki z 1909 roku. Wygląda na nowy, a ziemia przed nim jest jeszcze goła. [192](https://commons.wikimedia.org/wiki/File:Preu%C3%9Fisch_Friedland,_Westpreu%C3%9Fen_-_Ev._Pr%C3%A4parandenanstalt_(Zeno_Ansichtskarten).jpg)
+W grudniu 1891 roku szkołę zamknięto z powodu grypy. Zachorowało dziewięćdziesięciu uczniów i dyrektor. [95](https://www.digitale-sammlungen.de/de/view/bsb11785365?page=467) W czerwcu 1895 roku zaproszono nauczycieli z okolicy na zjazd. Po obiedzie uczniowie seminarium mieli pokazać, jak pływają, i ścigać się łodziami. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_141_257384/page/n1/mode/1up) W marcu 1897 roku znowu zamknięto szkołę z powodu grypy. Chorowało około pięćdziesięciu uczniów. [222](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_063_264065/page/n4) Chłopców do seminarium przygotowywała osobna szkoła, preparanda. [192](https://commons.wikimedia.org/wiki/File:Preu%C3%9Fisch_Friedland,_Westpreu%C3%9Fen_-_Ev._Pr%C3%A4parandenanstalt_(Zeno_Ansichtskarten).jpg) Na początku maja 1906 roku gazeta podała, że radni postanowili zbudować dla niej nowy dom za 57 000 marek. [215](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592159/page/n1) Najpewniej to ten budynek z pocztówki z 1909 roku. Wygląda na nowy, a ziemia przed nim jest jeszcze goła. [192](https://commons.wikimedia.org/wiki/File:Preu%C3%9Fisch_Friedland,_Westpreu%C3%9Fen_-_Ev._Pr%C3%A4parandenanstalt_(Zeno_Ansichtskarten).jpg)
 
 ![Preparanda](assets/preparanda1909.webp)
 
@@ -463,6 +463,22 @@ Do miejskiego jeziora spływały ścieki z garbarni i farbiarni. Pływały w 
 ### Drugi nowy kościół
 
 Katolicy mieli kościół z drewna i gliny, z malowanym sufitem z desek. W 1883 roku jego stan był zły. W wieży tkwił kawałek średniowiecznego muru. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34961_300.67914581/page/n160/mode/1up) Parafia podaje, że stary kościół rozebrano w 1890 roku i modlono się w tymczasowej kaplicy, tam gdzie dziś stoi poczta. [188](https://debrzno-salezjanie.pl/historia-dziela/) W sierpniu 1894 roku szukano już szklarza do okien nowej świątyni. [44](https://www.digitale-sammlungen.de/de/view/bsb11452385?page=1014) 17 czerwca 1897 roku poświęcił ją biskup Leon Redner. [188](https://debrzno-salezjanie.pl/historia-dziela/) Ten kościół stoi do dziś. [132](https://pl.wikipedia.org/wiki/Debrzno)
+
+### Słowo o nafcie
+
+29 czerwca 1895 roku w ogrodzie w Debrznie przemawiał przyjezdny z Berlina, niejaki v. Mosch. Mówił o „biedzie naszych czasów”. Powiedział, że naftę podrażają ludzie, którzy bez trudu zarabiają na niej miliony. W tym miejscu burmistrz rozwiązał zebranie. Słuchacze wyszli z ogrodu dopiero po trzecim wezwaniu. Uważali, że burmistrz nie miał powodu. [217](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_152_257415/page/n4)
+
+Gazeta nazwała mówcę socjalistą. Najpewniej się pomyliła. Kilka miesięcy wcześniej v. Mosch przemawiał w Berlinie na zebraniu antysemitów, tak burzliwym, że trzeba było je na chwilę przerwać. [218](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_042_257272/page/n1)
+
+### Zgubione słowo
+
+W październiku 1895 roku w seminarium w Debrznie zdawało egzamin dwudziestu dziewięciu przyszłych nauczycieli. „Zdało tylko dwóch”, napisała gazeta z Grudziądza. [220](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_246_257552/page/n2)
+
+Kilka dni później musiała to odwołać. Dwóch nie zdało. Pozostałych dwudziestu siedmiu zdało. Przy druku „przez pomyłkę techniczną” wypadło jedno słowo: „nie”. [221](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_249_257555/page/n5)
+
+### Ogród farbiarza
+
+Przez kilka lat naradzano się w Debrznie, gdzie postawić rzeźnię. W grudniu 1895 roku wybrano ogród farbiarza Gehrkego. Miasto miało za niego zapłacić pięć tysięcy marek, a budowa miała ruszyć wiosną. [219](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_300_257640/page/n5)
 
 ### Mur, którego nie wolno było rozebrać
 
@@ -893,6 +909,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **23 IV 1887** — Szkołę przejmuje państwo. [58](https://archive.org/details/kpbc.umk.pl.1761_Programm_des_vollberechtiger_1888_001_242966)
 
 **23 XI 1887** — Nowy kościół na rynku. [42](https://www.digitale-sammlungen.de/de/view/bsb11452377?page=229)
+
+**29 VI 1895** — Burmistrz rozwiązuje zebranie po słowie o nafcie. [217](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_152_257415/page/n4)
+
+**X 1895** — Gazeta gubi słowo „nie” przy wyniku egzaminu. [221](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_249_257555/page/n5)
+
+**XII 1895** — Wybrano miejsce pod rzeźnię. [219](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_300_257640/page/n5)
 
 **17 VI 1897** — Poświęcenie nowego kościoła katolickiego. [188](https://debrzno-salezjanie.pl/historia-dziela/)
 
@@ -1826,6 +1848,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 216. [Thorner Zeitung, 11 X 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592420/page/n1) · DE  
    Radni Debrzna chcą dać grunt pod kolej z Lipki do Biskupnicy. — Odczyt ze skanu · XII 2026
+
+217. [„Der Gesellige”, Grudziądz, nr 152, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_152_257415/page/n4) · DE  
+   Wiadomość z Debrzna z 30 czerwca: burmistrz rozwiązuje zebranie — Odczyt ze skanu · XII 2026
+
+218. [„Der Gesellige”, Grudziądz, nr 42, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_042_257272/page/n1) · DE  
+   Zebranie antysemitów w Berlinie, wśród mówców v. Mosch — Odczyt ze skanu · XII 2026
+
+219. [„Der Gesellige”, Grudziądz, nr 300, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_300_257640/page/n5) · DE  
+   Wiadomość z Debrzna z 20 grudnia: miejsce pod rzeźnię — Odczyt ze skanu · XII 2026
+
+220. [„Der Gesellige”, Grudziądz, nr 246, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_246_257552/page/n2) · DE  
+   Wiadomość z Debrzna z 17 października: wynik egzaminu w seminarium, z błędem — Odczyt ze skanu · XII 2026
+
+221. [„Der Gesellige”, Grudziądz, nr 249, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_249_257555/page/n5) · DE  
+   Wiadomość z Debrzna z 20 października: sprostowanie, zgubione słowo „nie” — Odczyt ze skanu · XII 2026
+
+222. [„Der Gesellige”, Grudziądz, nr 63, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_063_264065/page/n4) · DE  
+   Wiadomość z Debrzna z 13 marca: grypa w seminarium — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
