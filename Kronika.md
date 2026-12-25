@@ -478,7 +478,7 @@ We wrześniu 1899 roku firma z Królewca dopiero starała się o zgodę na ga
 
 ### Kolej, której nie było
 
-Od grudnia 1861 roku codzienny dyliżans z Człuchowa jeździł nową szosą. [86](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=318) Pociągi miasto ominęły. Najbliższa stacja była w Lipce, wtedy Linde. [71](https://www.schlochau.de/kreis-schlochau/staedte/pr-friedland) W samym Debrznie działał tylko jej punkt towarowy, bez torów. Zamknięto go 15 maja 1896 roku, bo miał za mały ruch. [50](https://www.digitale-sammlungen.de/de/view/bsb11788168?page=171) W 1900 roku miasto poprosiło sejm o linię z Człuchowa przez Debrzno do Lipki. Sejm przekazał prośbę rządowi „jako materiał”. [49](https://archive.org/details/pbc.gda.pl.X_533_2_1900_nr97) Miasto próbowało jeszcze przez trzydzieści lat.
+Od grudnia 1861 roku codzienny dyliżans z Człuchowa jeździł nową szosą. [86](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=318) Pociągi miasto ominęły. Najbliższa stacja była w Lipce, wtedy Linde. [71](https://www.schlochau.de/kreis-schlochau/staedte/pr-friedland) W samym Debrznie działał tylko jej punkt towarowy, bez torów. Zamknięto go 15 maja 1896 roku, bo miał za mały ruch. [50](https://www.digitale-sammlungen.de/de/view/bsb11788168?page=171) W 1900 roku miasto poprosiło sejm o linię z Człuchowa przez Debrzno do Lipki. Sejm przekazał prośbę rządowi „jako materiał”. [49](https://archive.org/details/pbc.gda.pl.X_533_2_1900_nr97) Miasto próbowało jeszcze przez trzydzieści lat. W październiku 1906 roku radni złożyli obietnicę. Jeżeli powstanie kolej z Lipki przez Debrzno do Biskupnicy, miasto odda za darmo potrzebną ziemię w swoich granicach. Kupi też akcje, najwyżej za 60 000 marek. [216](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592420/page/n1)
 
 ### Tytuł od rządu Brazylii
 
@@ -903,6 +903,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **20 IX 1900** — Nowa synagoga. [47](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513873)
 
 **V 1906** — Radni uchwalają budowę preparandy. [215](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592159/page/n1)
+
+**X 1906** — Radni chcą dać grunt pod kolej. [216](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592420/page/n1)
 
 **23 V 1912** — Dwudziestu trzech uczniów rusza na Kaszuby. [65](https://archive.org/details/kpbc.umk.pl.1785_Konigliches_Progymnasium_zu_1913_001_237041)
 
@@ -1821,6 +1823,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 215. [Thorner Zeitung, 3 V 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592159/page/n1) · DE  
    Radni Debrzna postanowili zbudować nowy dom dla preparandy za 57 000 marek. — Odczyt ze skanu · XII 2026
+
+216. [Thorner Zeitung, 11 X 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592420/page/n1) · DE  
+   Radni Debrzna chcą dać grunt pod kolej z Lipki do Biskupnicy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
