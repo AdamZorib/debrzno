@@ -440,6 +440,12 @@ Drzeworyt O. Ebla z berlińskiego pisma budowlanego. Tego kościoła już nie m
 
 Szkolny woźny Friedrich Nitz był z zawodu murarzem. Budował ten gmach i okaleczył sobie przy tym rękę. Dostał więc posadę woźnego. Służył dwadzieścia dwa lata pod pięcioma dyrektorami. Umarł 2 września 1899 roku. [60](https://archive.org/details/kpbc.umk.pl.1773_Preusich_Friedland_Konigliches_Progymnasium_zu_1900_001_243524)
 
+### Wędka dla każdego mieszczanina
+
+Według wykazu z 1891 roku mieszczanie z Debrzna mieli prawo łowić na wędkę w dwóch jeziorach. Miejskie miało dwadzieścia hektarów i do jedenastu metrów głębokości. Drugie, Suckausee, było ponad dwa razy większe. O jego głębokości zapisano tylko, że „ma być bardzo głębokie”. [199](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132)
+
+Do miejskiego jeziora spływały ścieki z garbarni i farbiarni. Pływały w nim okonie, szczupaki i liny. Woda spadała potem z trzech metrów na koło młyna i płynęła do Jeziora Dolnego, w którym żyły jeszcze raki. [199](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132)
+
 ### Drugi nowy kościół
 
 Katolicy mieli kościół z drewna i gliny, z malowanym sufitem z desek. W 1883 roku jego stan był zły. W wieży tkwił kawałek średniowiecznego muru. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34961_300.67914581/page/n160/mode/1up) Parafia podaje, że stary kościół rozebrano w 1890 roku i modlono się w tymczasowej kaplicy, tam gdzie dziś stoi poczta. [188](https://debrzno-salezjanie.pl/historia-dziela/) W sierpniu 1894 roku szukano już szklarza do okien nowej świątyni. [44](https://www.digitale-sammlungen.de/de/view/bsb11452385?page=1014) 17 czerwca 1897 roku poświęcił ją biskup Leon Redner. [188](https://debrzno-salezjanie.pl/historia-dziela/) Ten kościół stoi do dziś. [132](https://pl.wikipedia.org/wiki/Debrzno)
@@ -574,6 +580,16 @@ Druk niemieckiego parlamentu o kolei Lipka–Debrzno–Biskupnica. [99](https:/
 
 21 kwietnia 1929 roku w nowej strzelnicy zebrał się Deutscher Ostbund. Był to związek, który chciał cofnąć nową granicę z Polską. Nauczyciel mówił o Gdańsku i „korytarzu”, czyli o polskim Pomorzu. Zebrani uchwalili też protest przeciw polskim szkołom w Niemczech. [108](https://archive.org/details/dlibra.bibliotekaelblaska.pl.19.14449605) Jak miasto głosowało w wyborach, nie wiemy. Nie znaleźliśmy też nazwiska burmistrza z lat 1933–1945. Ostatni, którego znamy, to doktor Stangneth z kalendarza na 1932 rok. [106](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/141/)
 
+### Dom z czarną kuchnią
+
+W 1938 roku wydano książkę o starych domach w regionie. Jest w niej plan domu mieszczanina z Debrzna. Miał prawie dziewięć metrów szerokości i prawie czternaście długości. Wejście ze schodkami było na węższym boku. Za nim była sień ze schodami na górę, obok duża izba, a w głębi mniejsze pomieszczenia. [200](https://polona.pl/preview/d8f149d5-cb39-4520-860b-a1205d5c8030)
+
+![Dom mieszczanina](assets/dom1938.webp)
+
+Plan domu z Debrzna. Na dole wejście. Pomieszczenie pośrodku, z zaznaczonym paleniskiem i kominem, to najpewniej czarna kuchnia. [200](https://polona.pl/preview/d8f149d5-cb39-4520-860b-a1205d5c8030)
+
+Autor wybrał ten dom ze względu na „czarną kuchnię”. Tak nazywano małe, murowane pomieszczenie z otwartym paleniskiem, nad którym wznosił się komin tak szeroki, że można było do niego wejść. [200](https://polona.pl/preview/d8f149d5-cb39-4520-860b-a1205d5c8030) Przy której ulicy stał ten dom i ile miał lat, książka nie podaje.
+
 ### Ostatnia kwatera przed wojną
 
 W sierpniu 1939 roku generał Heinz Guderian, dowódca korpusu z czołgami, mieszkał w Dobrinie u rodziny von Wilkens. Po latach wspominał, że bardzo go tam rozpieszczano. W nocy z 25 na 26 sierpnia odwołano atak na Polskę. Część wojska stała już na pozycjach i zawrócono ją w ostatniej chwili. 31 sierpnia znów ogłoszono alarm. Tym razem na poważnie. [118](https://archive.org/details/heinz-guderian-erinnerungen-eines-soldaten-1960) Rano Niemcy napadły na Polskę.
@@ -589,6 +605,8 @@ We wrześniu 1944 roku w okręgu Debrzna było 92 francuskich jeńców. [112](
 ### Na własną rękę
 
 Na początku 1945 roku mieszkańcy uciekali na zachód „na łeb, na szyję” i „na własną rękę”. [71](https://www.schlochau.de/kreis-schlochau/staedte/pr-friedland) Rozkazu ewakuacji nie znaleźliśmy. Nie znaleźliśmy też relacji nikogo, kto wtedy stąd uciekał.
+
+Niemiecki Czerwony Krzyż wydał po wojnie listę zaginionych. Są na niej trzej mężczyźni z Debrzna, którzy służyli w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny. Dwaj uczyli w szkole średniej: Walter Dreger, 52 lata, i Carl Stappen, rocznik 1890. Ślad po obu urywa się w marcu 1945 roku w Szczecinku. Trzeci to szewc Hermann Krumrey, 58 lat. Zaginął w styczniu w Połczynie. [201](https://archive.org/details/vc-vermiss/page/n4)
 
 ### Czterdzieści minut
 
@@ -1722,6 +1740,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 198. [Lista produktów tradycyjnych, „Wianek debrzneński”, Ministerstwo Rolnictwa i Rozwoju Wsi](https://www.gov.pl/web/rolnictwo/wianek-debrznenski) · PL  
    Wpis z 18 V 2007. Opis ciasta i dzieje rodzinnej cukierni. — Sprawdzono ze źródłem · XII 2026
+
+199. [Mittheilungen des Westpreußischen Fischerei-Vereins, t. 3, nr 7–9, luty 1891](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132) · DE  
+   S. 119: jeziora przy Debrznie, prawo do wędki i ścieki z garbarni. — Odczyt ze skanu · XII 2026
+
+200. [Das Bauernhaus der nördlichen Grenzmark, 1938](https://polona.pl/preview/d8f149d5-cb39-4520-860b-a1205d5c8030) · DE  
+   S. 16–18: czarna kuchnia, także w domu mieszczańskim z Pr. Friedland. Tablica 6: plan domu. — Odczyt ze skanu · XII 2026
+
+201. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n4) · DE  
+   Volkssturm powiatu Schlochau: Hermann Krumrey, ur. 27 IV 1886 (n4), Walter Dreger, ur. 22 VI 1892 (n3), Carl Stappen, rocznik 1890 (n5). — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
