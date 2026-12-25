@@ -356,6 +356,10 @@ W nocy z 26 na 27 listopada zabili ją na poczcie pod Augsburgiem ludzie, z k
 
 Około 1819 roku w mieście wciąż tkano sukno i płótno. [82](https://www.digitale-sammlungen.de/de/view/bsb10429262?page=619) W 1835 roku pisano, że miasto dalej żyje z tkania, ale sprzedaż sukna bardzo spadła. [36](https://www.digitale-sammlungen.de/de/view/bsb10013868?page=406) W 1839 i 1858 roku tkanie wciąż wymieniano w opisach. [83](https://www.digitale-sammlungen.de/de/view/bsb10778574?page=665) [38](https://www.digitale-sammlungen.de/de/view/bsb10014359?page=956) W spisie telefonów z 1914 roku nie ma ani jednej fabryki sukna. [97](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n231/mode/1up) Kiedy stanął ostatni warsztat, nie wiemy.
 
+### Dwa zamówienia z Debrzna
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki są nazwiska tych, którzy ją zamówili. Z Debrzna zrobiły to dwie strony: szkoła miejska i protokolant Bornemann. [213](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=29) Zamówiły ją też szkoły w [czterdziestu trzech wsiach](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) z naszego portalu.
+
 ### Godzina
 
 2 czerwca 1830 roku o wpół do pierwszej w nocy wybuchł pożar. Po godzinie nie było sześciu domów, pięćdziesięciu czterech stodół, trzydziestu sześciu stajni i ośmiu szop. Ludzie stracili chleb, ziarno na siew i bydło. [39](https://www.digitale-sammlungen.de/de/view/bsb10502749?page=816)
@@ -1806,6 +1810,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 212. [P. F. Haub, Plantarum, quae circa Conicium sponte crescunt (dzikie rośliny okolic Chojnic), 1847](https://archive.org/details/kpbc.umk.pl.543_konitz_jahresberichtuber_1847_001_212420/page/n56) · DE  
    Nr 396: rojnik murowy, „in tectis oppidi Friedland”, na dachach miasta Debrzna, kwitnie w lipcu i sierpniu. — Odczyt ze skanu · XII 2026
+
+213. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=29) · DE  
+   S. XXIII: Preuß. Friedland: protokolant Bornemann i szkoła miejska. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
