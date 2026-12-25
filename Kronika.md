@@ -1101,11 +1101,11 @@ Latem 1911 roku uczniowie mogli codziennie kąpać się w jeziorze. Ścigali s
 
 ### Jezioro Miejskie (Stadt-See)
 
-Granica miasta szła środkiem wody. [192](https://igrek.amzp.pl/TK25_2469)
+Granica miasta szła środkiem wody. [192](http://igrek.amzp.pl/TK25_2469)
 
 ### Dwór w Dobrinie (Schloss Dobrin)
 
-Za wodą zaczynała się już wieś. [192](https://igrek.amzp.pl/TK25_2469)
+Za wodą zaczynała się już wieś. [192](http://igrek.amzp.pl/TK25_2469)
 
 ## Preußisch Friedland, die Stadt hinter der Mauer
 
@@ -1696,7 +1696,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 191. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n89/mode/1up) · DE  
    S. 82, nr 11: miejska szkoła wspólna dla wyznań, 7 klas, 6 nauczycieli i nauczycielka, 465 uczniów. Rektor Max Droysen, ur. 17 IX 1860; Heinrich Eggert, seminarium w 1843 roku. — Odczyt ze skanu · XII 2026
 
-192. [Meßtischblatt 1∶25 000, arkusz 2469 Pr. Friedland, 1938](https://igrek.amzp.pl/TK25_2469) · MAPA  
+192. [Meßtischblatt 1∶25 000, arkusz 2469 Pr. Friedland, 1938](http://igrek.amzp.pl/TK25_2469) · MAPA  
    Miasto, jezioro, Dobrin, lasy miejskie. Mapa okolicy jest złożona z tego arkusza i z sąsiednich. Skany w serwisie Mapster. — Odczyt ze skanu · XII 2026
 
 193. [Pocztówka, G. L. Ehrlich, Pr. Friedland, 1908](https://commons.wikimedia.org/wiki/File:Preu%C3%9Fisch_Friedland,_Westpreu%C3%9Fen_-_Kgl._Progymnasium_(Zeno_Ansichtskarten).jpg) · FOTO  
