@@ -374,6 +374,10 @@ Ksiądz Thamm został katolickim proboszczem w 1842 roku. [85](https://www.dig
 
 Pisał do Rzymu, do ministra i do pruskiej Izby Panów. Komisja Izby uznała, że to nie jej sprawa. [84](https://www.digitale-sammlungen.de/de/view/bsb10517895?page=268) Z tego samego druku wiadomo, że w 1854 roku biskup zawiesił go na pięć lat za obelgi. [84](https://www.digitale-sammlungen.de/de/view/bsb10517895?page=268) Znamy tylko wersję Thamma, bo biskup nie zabiera tam głosu. W 1855 roku Thamm mieszkał w [wynajętej wnęce w Człuchowie](https://adamzorib.github.io/czluchow/#alkowa1854).
 
+### Kwiaty na dachach
+
+W 1847 roku nauczyciel z Chojnic wydał po łacinie spis dzikich roślin z okolicy. Przy rojniku napisał: na dachach miasta Debrzna. Kwitł w lipcu i sierpniu. [212](https://archive.org/details/kpbc.umk.pl.543_konitz_jahresberichtuber_1847_001_212420/page/n56) Dawniej w Niemczech sadzono rojnik na dachach, bo wierzono, że chroni dom przed piorunem. [211](https://de.wikipedia.org/wiki/Dach-Hauswurz) Czy w Debrznie też dlatego, spis nie mówi.
+
 ### Sędzia we Frankfurcie
 
 W 1848 roku okolica wybrała do wspólnego niemieckiego parlamentu sędziego Martiny’ego z Debrzna. [87](https://www.digitale-sammlungen.de/de/view/bsb10487144?page=768) Rok później jego nazwisko wydrukowano pod konstytucją, którą ten parlament uchwalił. [88](https://www.digitale-sammlungen.de/de/view/bsb10518663?page=33) Konstytucja nie weszła w życie. A część wyborców już wcześniej żądała, żeby [poseł ustąpił](https://adamzorib.github.io/czluchow/#wyborcy1848).
@@ -413,6 +417,12 @@ Dziesięć lat później w miejskiej szkole uczyło się 465 dzieci. Uczyło ic
 10 września 1881 roku cała szkoła pojechała pociągiem z Lipki zobaczyć następcę tronu. Grała szkolna orkiestra. Książę podniósł wysoko najmniejszego z najmłodszych uczniów, a reszta wiwatowała. Obiecał, że opowie o tym cesarzowi. [56](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929) Był to przyszły cesarz Fryderyk III. Imienia chłopca program szkolny nie podał.
 
 Tej samej jesieni trzydziestu uczniów zagrało sztukę o generale Gneisenau. Bilety przyniosły 245 marek. [56](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929) Przedstawienie z lutego 1883 roku dało 214 marek. Czterdzieści z nich posłano powodzianom znad Renu. [57](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941)
+
+### Wozy za darmo
+
+W czerwcu 1882 roku cała szkoła pojechała wozami do [Czarnego](https://adamzorib.github.io/czarne/miasto/). Wozy dali za darmo ludzie z miasta i z [Barkowa](https://adamzorib.github.io/barkowo/). Pod koniec sierpnia było święto pływania. Początkujący ćwiczyli ruchy uwiązani na linie, a najlepsi płynęli na wyścigi. [202](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n2)
+
+Szkoła zbierała też stare rzeczy. Rolnik Rieck przyniósł jej kulę armatnią, a uczeń Rübsamen 136 monet. Kotlarz Voss oddał papiery swojego cechu. [203](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929/page/n21)
 
 ### Ogień o siódmej rano
 
@@ -465,6 +475,18 @@ We wrześniu 1899 roku firma z Królewca dopiero starała się o zgodę na ga
 ### Kolej, której nie było
 
 Od grudnia 1861 roku codzienny dyliżans z Człuchowa jeździł nową szosą. [86](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=318) Pociągi miasto ominęły. Najbliższa stacja była w Lipce, wtedy Linde. [71](https://www.schlochau.de/kreis-schlochau/staedte/pr-friedland) W samym Debrznie działał tylko jej punkt towarowy, bez torów. Zamknięto go 15 maja 1896 roku, bo miał za mały ruch. [50](https://www.digitale-sammlungen.de/de/view/bsb11788168?page=171) W 1900 roku miasto poprosiło sejm o linię z Człuchowa przez Debrzno do Lipki. Sejm przekazał prośbę rządowi „jako materiał”. [49](https://archive.org/details/pbc.gda.pl.X_533_2_1900_nr97) Miasto próbowało jeszcze przez trzydzieści lat.
+
+### Tytuł od rządu Brazylii
+
+Reinhold Nickse, syn lekarza, urodził się w Debrznie 18 lipca 1846 roku. Zdał maturę w Szczecinku, został inżynierem i wyjechał do Brazylii. Tamtejszy rząd dał mu tytuł doktora. Umarł 4 września 1903 roku w Maceió. [204](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n42) Co tam budował, nie wiemy.
+
+### Syn krawca i syn zegarmistrza
+
+Zanim miasto otworzyło własną szkołę, trzeba było jechać do Chojnic albo do Szczecinka. Franz Musolff zdał maturę w Chojnicach w 1870 roku. Szesnaście lat później był inspektorem szkolnym w Babimoście. [205](https://archive.org/details/kpbc.umk.pl.563_konitz_jahresbericht_1870_210134/page/n40) [206](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n44)
+
+Do progimnazjum na miejscu chodzili potem nie tylko synowie urzędników. W tabelach zapisywano, kim jest ojciec i co chłopak chce robić. Karl Krowke, syn krawca, wybrał bank. Wilhelm i Fritz Teschke, synowie kowala, woleli pocztę. Erich Gerth, syn zegarmistrza, chciał zostać aptekarzem. [207](https://archive.org/details/kpbc.umk.pl.1775_Preusich_Friedland_Konigliches_Progymnasium_zu_1902_001_243526/page/n11) [208](https://archive.org/details/kpbc.umk.pl.1776_Preusich_Friedland_Konigliches_Progymnasium_zu_1904_001_243527/page/n11) [209](https://archive.org/details/kpbc.umk.pl.1777_Preusich_Friedland_Konigliches_Progymnasium_zu_1905_001_243528/page/n12)
+
+Profesor Henneke posłał do tej szkoły własnych synów. Joseph zdał egzamin końcowy w 1900 roku, a Werner w 1904, gdy miał piętnaście lat. [210](https://archive.org/details/kpbc.umk.pl.1773_Preusich_Friedland_Konigliches_Progymnasium_zu_1900_001_243524/page/n11) [208](https://archive.org/details/kpbc.umk.pl.1776_Preusich_Friedland_Konigliches_Progymnasium_zu_1904_001_243527/page/n11)
 
 ### Telefon numer dwa jest na stacji
 
@@ -1020,6 +1042,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Friedrich Nitz** — murarz, potem szkolny woźny
 
 **Barkowski** — pastor
+
+**Reinhold Nickse** — inżynier w Brazylii, urodzony w Debrznie w 1846 roku
 
 **Ernst Zieroth** — fryzjer i technik dentystyczny
 
@@ -1749,6 +1773,39 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 201. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n4) · DE  
    Volkssturm powiatu Schlochau: Hermann Krumrey, ur. 27 IV 1886 (n4), Walter Dreger, ur. 22 VI 1892 (n3), Carl Stappen, rocznik 1890 (n5). — Odczyt ze skanu · XII 2026
+
+202. [Program progimnazjum w Debrznie (Pr. Friedland), 1883](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n2) · DE  
+   S. 3: kronika szkoły: wyprawa do Czarnego 20 czerwca i święto pływania 30 sierpnia 1882. — Odczyt ze skanu · XII 2026
+
+203. [Program progimnazjum w Debrznie (Pr. Friedland), 1882](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929/page/n21) · DE  
+   S. 20: dary do zbioru starożytności. — Odczyt ze skanu · XII 2026
+
+204. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n42) · DE  
+   S. 41: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+205. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1870](https://archive.org/details/kpbc.umk.pl.563_konitz_jahresbericht_1870_210134/page/n40) · DE  
+   S. 41: maturzyści, 4 kwietnia i 25 lipca 1870. — Odczyt ze skanu · XII 2026
+
+206. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1886](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n44) · DE  
+   S. 50: spis dawnych maturzystów z zawodami, stan na 1886 rok. — Odczyt ze skanu · XII 2026
+
+207. [Program progimnazjum w Debrznie (Pr. Friedland), 1902](https://archive.org/details/kpbc.umk.pl.1775_Preusich_Friedland_Konigliches_Progymnasium_zu_1902_001_243526/page/n11) · DE  
+   S. 12: absolwenci ze świadectwem dojrzałości do obersekundy, rok szkolny 1901/02. — Odczyt ze skanu · XII 2026
+
+208. [Program progimnazjum w Debrznie (Pr. Friedland), 1904](https://archive.org/details/kpbc.umk.pl.1776_Preusich_Friedland_Konigliches_Progymnasium_zu_1904_001_243527/page/n11) · DE  
+   S. 12: absolwenci ze świadectwem dojrzałości do obersekundy, rok szkolny 1903/04. — Odczyt ze skanu · XII 2026
+
+209. [Program progimnazjum w Debrznie (Pr. Friedland), 1905](https://archive.org/details/kpbc.umk.pl.1777_Preusich_Friedland_Konigliches_Progymnasium_zu_1905_001_243528/page/n12) · DE  
+   S. 13: absolwenci ze świadectwem dojrzałości do obersekundy, rok szkolny 1904/05. — Odczyt ze skanu · XII 2026
+
+210. [Program progimnazjum w Debrznie (Pr. Friedland), 1900](https://archive.org/details/kpbc.umk.pl.1773_Preusich_Friedland_Konigliches_Progymnasium_zu_1900_001_243524/page/n11) · DE  
+   S. 12: dalszy ciąg tabeli absolwentów z roku szkolnego 1899/1900. — Odczyt ze skanu · XII 2026
+
+211. [Wikipedia, „Dach-Hauswurz”](https://de.wikipedia.org/wiki/Dach-Hauswurz) · DE  
+   Rojnik na dachach i wiara, że chroni dom przed piorunem. — Sprawdzono ze źródłem · XII 2026
+
+212. [P. F. Haub, Plantarum, quae circa Conicium sponte crescunt (dzikie rośliny okolic Chojnic), 1847](https://archive.org/details/kpbc.umk.pl.543_konitz_jahresberichtuber_1847_001_212420/page/n56) · DE  
+   Nr 396: rojnik murowy, „in tectis oppidi Friedland”, na dachach miasta Debrzna, kwitnie w lipcu i sierpniu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
