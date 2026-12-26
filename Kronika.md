@@ -528,7 +528,7 @@ Tej samej jesieni kupcy z Debrzna postanowili, że nie będą już dawać preze
 
 ### Ogień w stolarni
 
-16 grudnia 1899 roku wieczorem zapalił się dom stolarza Penninga przy Töpferstraße, czyli ulicy Garncarskiej. Spłonął razem ze stolarnią parową i z zabudowaniami obu sąsiadów. [241](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_298_259543/page/n4)
+16 grudnia 1899 roku wieczorem zapalił się dom stolarza Penninga przy Töpferstraße, czyli ulicy Garncarskiej. Spłonął razem ze stolarnią parową i z zabudowaniami obu sąsiadów. [241](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_298_259543/page/n4) W kwietniu 1900 roku stolarz Philipp Vallentin ustawił u siebie silnik na benzynę. Gazeta nazwała to drugą „stolarnią parową” w mieście. [245](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_087_260186/page/n4)
 
 ### Ciemne święta
 
@@ -538,13 +538,23 @@ Zabrakło karbidu, z którego robi się ten gaz. Do domów światło wróciło 
 
 ### Wybuch u fryzjera
 
-Rury z gazem szły pod ulicami. Pewien robotnik zostawił otwarty odpływ wody na rurze pod ziemią. Gaz zebrał się pod podłogą u Ernsta Zierotha, fryzjera i technika dentystycznego. 30 marca 1900 roku rano weszła tam z lampą jego żona. Wybuch rozbił cały zakład. Podrzucił ją do góry. Straciła przytomność, ale nic jej się nie stało. Męża wyrzuciło z łóżka w sąsiednim pokoju. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_078_260177)
+30 marca 1900 roku rano żona Ernsta Zierotha weszła z lampą do jego zakładu. Zieroth był fryzjerem i technikiem dentystycznym. Wybuch rozbił cały zakład. Podrzucił ją do góry. Straciła przytomność, ale nic jej się nie stało. Męża wyrzuciło z łóżka w sąsiednim pokoju. Winą obarczono gaz z nowego oświetlenia. Robotnik miał zostawić otwarty odpływ wody na rurze pod ziemią, a gaz miał zebrać się pod podłogą. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_078_260177)
+
+Niecałe dwa tygodnie później gazeta z Grudziądza napisała co innego. Badanie nie potwierdziło, że to był gaz. Ani w mieszkaniu, ani pod nim nie znaleziono niczego, co mogło wybuchnąć. Uznano to za „bardzo dziwne zjawisko natury”. Szkody wyniosły 450 marek, a nie trzy tysiące, jak najpierw myślano. [245](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_087_260186/page/n4) Co wtedy wybuchło, nie wiemy.
+
+### Człowiek bez tytułu
+
+Debrzno miało dostać park miejski. Plan zrobił Georg Schnibbe z Gdańska. Ktoś nazwał go w wiadomości dyrektorem ogrodnictwa. W kwietniu 1900 roku Schnibbe poprosił o sprostowanie. Takiego tytułu nie ma. Ma też nadzieję, że jego pracom nie zaszkodzi, że robi je „człowiek bez tytułu”. [245](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_087_260186/page/n4) Czy park powstał według tego planu, nie wiemy.
+
+### Dzwony bez głosu
+
+W maju 1900 roku parafia ewangelicka postanowiła kupić nowe dzwony. Stare były częściowo uszkodzone i źle brzmiały. Nowe miały kosztować od 2500 do 3000 marek. [246](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_117_260224/page/n8) Wilckens, właściciel majątku Dobrin, dał pięćset marek, a ktoś inny tysiąc. Dużo zebrano też w składkach. [247](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_255_260934/page/n5) Co się stało ze starym dzwonem, na którym zapisano trzy ocalałe domy, nie wiemy.
 
 ### Zegar w progimnazjum
 
 17 września 1900 roku półtora kilometra od Debrzna ćwiczyło wojsko. Świeciło słońce, grzmiały armaty, a ludzie tłumnie szli patrzeć. Takiego widowiska nie było tu od lat. Seminarium, szkoła ćwiczeń i szkoła dla dziewcząt odwołały lekcje. Wolne miały też dzieci ze [Słupi](https://adamzorib.github.io/slupia/) i [Strzeczony](https://adamzorib.github.io/strzeczona/). [242](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_220_260897/page/n4)
 
-Tylko w progimnazjum uczono jak co dzień, rano i po południu. Zegar tykał tam spokojnie dalej, zakpił ktoś w liście do gazety. Uczniowie siedzieli „przykuci do ławek”, a myślami byli przy armatach. Rodzice byli oburzeni, napisał. [242](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_220_260897/page/n4)
+Tylko w progimnazjum uczono jak co dzień, rano i po południu. Zegar tykał tam spokojnie dalej, zakpił ktoś w liście do gazety. Uczniowie siedzieli „przykuci do ławek”, a myślami byli przy armatach. Rodzice byli oburzeni, pisał autor listu. [242](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_220_260897/page/n4)
 
 ### Kolej, której nie było
 
@@ -998,7 +1008,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **ok. 19 I 1900** — Po dwudziestu pięciu dniach znowu świecą latarnie. [244](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513407/page/n0)
 
-**30 III 1900** — Wybuch gazu u fryzjera. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_078_260177)
+**30 III 1900** — Wybuch w zakładzie fryzjera. Przyczyny nie znaleziono. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_078_260177) [245](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_087_260186/page/n4)
+
+**IV 1900** — Autor planu parku prostuje, że nie jest dyrektorem. [245](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_087_260186/page/n4)
+
+**V 1900** — Parafia ewangelicka postanawia kupić nowe dzwony. [246](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_117_260224/page/n8)
 
 **17 IX 1900** — Manewry pod miastem, szkoły mają wolne. [242](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_220_260897/page/n4)
 
@@ -1423,7 +1437,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Korespondencja z 21 IX: przebieg poświęcenia nowej synagogi. — Odczyt ze skanu · XII 2026
 
 48. [Der Gesellige nr 78, 3 IV 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_078_260177) · DE  
-   Wybuch gazu u fryzjera, miejska kasa oszczędności, złote wesele. — Tekst rozpoznany maszynowo · XII 2026
+   Wybuch u fryzjera, który najpierw przypisano gazowi, miejska kasa oszczędności, złote wesele. — Tekst rozpoznany maszynowo · XII 2026
 
 49. [Danziger Neueste Nachrichten nr 97, 26 IV 1900](https://archive.org/details/pbc.gda.pl.X_533_2_1900_nr97) · DE  
    Petycja miasta o kolej Schlochau–Pr. Friedland–Linde przekazana rządowi jako materiał. — Tekst rozpoznany maszynowo · XII 2026
@@ -2012,6 +2026,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 244. [„Thorner Zeitung”, 23 stycznia 1900](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513407/page/n0) · DE  
    Wiadomość z Debrzna z 19 stycznia: ulice znowu oświetlone — Odczyt ze skanu · XII 2026
+
+245. [„Der Gesellige”, Grudziądz, nr 87, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_087_260186/page/n4) · DE  
+   Wiadomości z Debrzna z 10 i 11 kwietnia: silnik Vallentina, wynik badania po wybuchu, sprostowanie Schnibbego — Odczyt ze skanu · XII 2026
+
+246. [„Der Gesellige”, Grudziądz, nr 117, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_117_260224/page/n8) · DE  
+   Wiadomość z Debrzna z 17 maja: uchwała o nowych dzwonach — Odczyt ze skanu · XII 2026
+
+247. [„Der Gesellige”, Grudziądz, nr 255, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_255_260934/page/n5) · DE  
+   Wiadomość z Debrzna z 29 października: dary na dzwony — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
