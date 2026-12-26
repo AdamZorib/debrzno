@@ -1250,15 +1250,19 @@ W 1947 roku przymusowo przesiedlono w te strony Ukraińców i Łemków z po
 
 Od 1952 roku parafię prowadzą salezjanie, zakon, który zajmuje się młodzieżą. [162](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67386) Pierwszy przyjechał ksiądz Jan Woś. Przeżył obozy Auschwitz i Dachau. W parafii było osiem szkół. On i jego pomocnicy uczyli w nich religii 860 dzieci. Bryczkę zamienił na samochód. [173](https://czasopisma.uksw.edu.pl/index.php/s/article/download/12376/10695/23338)
 
-### Pięćset lat po królu
-
-W 1961 roku naprawiono mury i wmurowano w nie tablicę. Przypomina, że w 1461 roku zdobył miasto Kazimierz Jagiellończyk. [186](https://stowdeb.pl/historia-debrzna/) Większość mieszkańców miasta żyła tu wtedy najwyżej szesnaście lat.
-
 ### Lotnisko za miastem
 
 W 1952 roku dwa, trzy kilometry na południe od miasta zaczęto budować lotnisko wojskowe. Pierwsze samoloty przyleciały w październiku 1954 roku. [137](https://dlapilota.pl/wiadomosci/dlapilota/lotniska-ga-warte-odwiedzenia-debrzno) [177](https://turystyka.debrzno.pl/plac-lotnikow/) Leżało już za granicą miasta, w dzisiejszej Wielkopolsce, ale to ono dawało Debrznu pracę. [139](https://pl.wikipedia.org/wiki/Debrzno) Od początku latały tu odrzutowce. W 1963 roku przyleciały pierwsze MiG-i-21, a w 1968 dwanaście nowszych. [137](https://dlapilota.pl/wiadomosci/dlapilota/lotniska-ga-warte-odwiedzenia-debrzno)
 
 Na wieży kościoła wojsko założyło lampy ostrzegawcze, żeby żaden samolot w nią nie wleciał. [171](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67623) Jeden z pilotów opowiadał po latach, że nad jeziorem w Charzykowach latali czasem niżej, niż sięgają maszty żaglówek. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67600) Ten sam pilot sprawdzał kiedyś, jak szybko poleci MiG. Kiedy wrócił, rozdzwoniły się telefony. Pytano, kto powybijał szyby w komendzie w Toruniu. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67600)
+
+### Pięćset lat po królu
+
+W 1961 roku naprawiono mury i wmurowano w nie tablicę. Przypomina, że w 1461 roku zdobył miasto Kazimierz Jagiellończyk. [186](https://stowdeb.pl/historia-debrzna/) Większość mieszkańców miasta żyła tu wtedy najwyżej szesnaście lat.
+
+### Króliki dla Belgii
+
+W 1964 roku otwarto w Debrznie ubojnię królików dla całego województwa. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65745) Mięso wysyłano do Belgii, Szwajcarii, Włoch i Anglii. W 1971 roku było go 120 ton. Mleczarnia robiła 240 ton goudy rocznie. [186](https://stowdeb.pl/historia-debrzna/)
 
 ### „Dajcie pracę kobietom”
 
@@ -1277,10 +1281,6 @@ W 1965 roku opowiadano w Debrznie taki żart. Przewodniczący rady jest jak z
 ![Z czterech tysięcy hektarów](assets/rocznik1970.webp)
 
 Debrzno w liczbach, 1966–1970. W 1968 roku nagle maleje powierzchnia. [156](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
-
-### Króliki dla Belgii
-
-W 1964 roku otwarto w Debrznie ubojnię królików dla całego województwa. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65745) Mięso wysyłano do Belgii, Szwajcarii, Włoch i Anglii. W 1971 roku było go 120 ton. Mleczarnia robiła 240 ton goudy rocznie. [186](https://stowdeb.pl/historia-debrzna/)
 
 ### Mistrz gospodarności
 
