@@ -494,7 +494,7 @@ O nowy parafia długo się spierała. Chciała dużego, a rząd się nie zgadz
 
 29 czerwca 1895 roku w ogrodzie w Debrznie przemawiał przyjezdny z Berlina, niejaki v. Mosch. Mówił o „biedzie naszych czasów”. Powiedział, że naftę podrażają ludzie, którzy bez trudu zarabiają na niej miliony. W tym miejscu burmistrz rozwiązał zebranie. Słuchacze wyszli z ogrodu dopiero po trzecim wezwaniu. Uważali, że burmistrz nie miał powodu. [218](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_152_257415/page/n4) Najpewniej był to ten sam v. Mosch, który rok wcześniej kandydował w tej okolicy do Reichstagu jako antysemita. Zebranie z jego udziałem, zwołane w Debrznie na 30 kwietnia 1894 roku, trzeba było przełożyć. Nie zgłoszono go według przepisów. [227](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_101_246873/page/n2)
 
-Gazeta nazwała mówcę socjalistą. Najpewniej się pomyliła. Kilka miesięcy wcześniej v. Mosch przemawiał w Berlinie na zebraniu antysemitów, tak burzliwym, że trzeba było je na chwilę przerwać. [219](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_042_257272/page/n1)
+Po zebraniu w ogrodzie gazeta nazwała mówcę socjalistą. Najpewniej się pomyliła. Kilka miesięcy przed tym zebraniem v. Mosch przemawiał w Berlinie na zebraniu antysemitów, tak burzliwym, że trzeba było je na chwilę przerwać. [219](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_042_257272/page/n1)
 
 ### Zgubione słowo
 
@@ -550,7 +550,7 @@ Po polsku: kilka dobrze zachowanych urn. Pr. Friedland to dawna nazwa Debrzna. [
 
 ### Koniec z prezentami
 
-Tej samej jesieni kupcy z Debrzna postanowili, że nie będą już dawać prezentów na Boże Narodzenie. Kto złamie słowo, zapłaci trzysta marek. W stowarzyszeniu kupców zobowiązali się do tego wszyscy oprócz jednego. [230](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_242_259303/page/n1) Kim był ten jeden, gazeta nie napisała. Najpewniej chodziło o prezenty dla klientów.
+Jesienią 1898 roku kupcy z Debrzna postanowili, że nie będą już dawać prezentów na Boże Narodzenie. Kto złamie słowo, zapłaci trzysta marek. W stowarzyszeniu kupców zobowiązali się do tego wszyscy oprócz jednego. [230](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_242_259303/page/n1) Kim był ten jeden, gazeta nie napisała. Najpewniej chodziło o prezenty dla klientów.
 
 ### Ogień w stolarni
 
