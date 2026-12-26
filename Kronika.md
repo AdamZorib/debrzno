@@ -862,7 +862,7 @@ Na początku 1912 roku wikarym w Debrznie był Johannes Paul Aeltermann. [257]
 
 W latach 1911 i 1912 sądy skazały sześciu redaktorów polskich gazet. Dostali razem 4700 marek kary i ponad pięć miesięcy więzienia. [267](https://apcz.umk.pl/TSB/article/download/TSB.2017.001/13163/34981) Wincenty Skrobalski z „Pielgrzyma” w ciągu dwóch tygodni dostał dwa razy po tysiąc marek. [257](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_052_166537/page/n4) [258](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_066_166551/page/n5) Sąd w Lipsku kazał osądzić obie sprawy jeszcze raz. W październiku obniżono tylko jedną karę, do 600 marek. [267](https://apcz.umk.pl/TSB/article/download/TSB.2017.001/13163/34981)
 
-We wrześniu 1912 roku Aeltermann został proboszczem w Mierzeszynie pod Gdańskiem. W maju 1933 roku, kiedy Hitler rządził od kilku miesięcy, ksiądz wydał broszurę „Swastyka czy krzyż Chrystusa?”. Ostrzegał w niej przed nazistami. Po wybuchu wojny aresztowano go. 22 listopada 1939 roku zamordowano go w Nowym Wiecu razem z sześćdziesięcioma Polakami. [267](https://apcz.umk.pl/TSB/article/download/TSB.2017.001/13163/34981)
+We wrześniu 1912 roku Aeltermann został proboszczem w Mierzeszynie pod Gdańskiem. W maju 1933 roku, kiedy Hitler rządził od kilku miesięcy, ksiądz wydał broszurę „Swastyka czy krzyż Chrystusa?”. Ostrzegał w niej przed nazistami. Po wybuchu wojny aresztowano go. 22 listopada 1939 roku Niemcy zamordowali go w Nowym Wiecu razem z sześćdziesięcioma Polakami. [267](https://apcz.umk.pl/TSB/article/download/TSB.2017.001/13163/34981)
 
 ### Róże dla księcia
 
