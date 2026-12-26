@@ -3015,7 +3015,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 2: zarządzenie ministra handlu i jego przyczyna, kara dla ucznia z Debrzna. Gazeta antysemicka, zarządzeniu przeciwna. — Odczyt ze skanu · XII 2026
 
 324. [General-Anzeiger (Bonn), 23 II 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N4SYEHAZAMPHNLIQXLIQR5YP36W3GTCB?issuepage=2) · DE  
-   S. 2: to samo zarządzenie, bez wzmianki o Debrznie. — Tekst rozpoznany maszynowo · XII 2026
+   S. 2: to samo zarządzenie, bez wzmianki o Debrznie. — Odczyt ze skanu · XII 2026
 
 325. [Der Tag, 19 X 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NS43NV4A736IG5MVUWOJ6A6QT3WSVKSS?issuepage=7) · DE  
    S. 7, wiadomość z Torunia z 18 X: rozbiórka pomnika cesarza Wilhelma. — Odczyt ze skanu · XII 2026
