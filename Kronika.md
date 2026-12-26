@@ -436,7 +436,7 @@ Szkoła zbierała też stare rzeczy. Rolnik Rieck przyniósł jej kulę armatni�
 
 W kwietniu 1885 roku, najpewniej trzynastego, o siódmej rano zapaliło się seminarium nauczycielskie. Szkodę oceniono na 45 tysięcy marek. Ucierpiało też wielu uczniów. [40](https://www.digitale-sammlungen.de/de/view/bsb11463860?page=136) Spłonął dach, a najwyższe piętro z sypialniami wypaliło się w środku. Przy odbudowie drewniane schody na strych zastąpiono murowanymi. Dach znów pokryto łupkiem. [41](https://www.digitale-sammlungen.de/de/view/bsb11452612?page=182)
 
-W grudniu 1891 roku szkołę zamknięto z powodu grypy. Zachorowało dziewięćdziesięciu uczniów i dyrektor. [95](https://www.digitale-sammlungen.de/de/view/bsb11785365?page=467) W czerwcu 1895 roku zaproszono nauczycieli z okolicy na zjazd. Po obiedzie uczniowie seminarium mieli pokazać, jak pływają, i ścigać się łodziami. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_141_257384/page/n1/mode/1up) W marcu 1897 roku znowu zamknięto szkołę z powodu grypy. Chorowało około pięćdziesięciu uczniów. [223](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_063_264065/page/n4) Chłopców do seminarium przygotowywała osobna szkoła, preparanda. [192](https://commons.wikimedia.org/wiki/File:Preu%C3%9Fisch_Friedland,_Westpreu%C3%9Fen_-_Ev._Pr%C3%A4parandenanstalt_(Zeno_Ansichtskarten).jpg) Na początku maja 1906 roku gazeta podała, że radni postanowili zbudować dla niej nowy dom za 57 000 marek. [215](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592159/page/n1) Najpewniej to ten budynek z pocztówki z 1909 roku. Wygląda na nowy, a ziemia przed nim jest jeszcze goła. [192](https://commons.wikimedia.org/wiki/File:Preu%C3%9Fisch_Friedland,_Westpreu%C3%9Fen_-_Ev._Pr%C3%A4parandenanstalt_(Zeno_Ansichtskarten).jpg)
+W grudniu 1891 roku szkołę zamknięto z powodu grypy. Zachorowało dziewięćdziesięciu uczniów i dyrektor. [95](https://www.digitale-sammlungen.de/de/view/bsb11785365?page=467) W czerwcu 1895 roku zaproszono nauczycieli z okolicy na zjazd. Po obiedzie uczniowie seminarium mieli pokazać, jak pływają, i ścigać się łodziami. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_141_257384/page/n1/mode/1up) W marcu 1897 roku znowu zamknięto szkołę z powodu grypy. Chorowało około pięćdziesięciu uczniów. [223](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_063_264065/page/n4) Chłopców do seminarium przygotowywała osobna szkoła, preparanda. [192](https://commons.wikimedia.org/wiki/File:Preu%C3%9Fisch_Friedland,_Westpreu%C3%9Fen_-_Ev._Pr%C3%A4parandenanstalt_(Zeno_Ansichtskarten).jpg) Na początku maja 1906 roku gazeta podała, że radni postanowili zbudować dla niej nowy dom za 57 000 marek. [215](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592159/page/n1) Najpewniej to ten budynek z pocztówki z 1909 roku. Wygląda na nowy, a ziemia przed nim jest jeszcze goła. [192](https://commons.wikimedia.org/wiki/File:Preu%C3%9Fisch_Friedland,_Westpreu%C3%9Fen_-_Ev._Pr%C3%A4parandenanstalt_(Zeno_Ansichtskarten).jpg) W październiku 1910 roku do preparandy zgłosiło się 56 chłopców. Po egzaminie przyjęto 35. [296](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_246_165383/page/n1)
 
 ![Preparanda](assets/preparanda1909.webp)
 
@@ -586,6 +586,8 @@ Tylko w progimnazjum uczono jak co dzień, rano i po południu. Zegar tykał t
 
 Od grudnia 1861 roku codzienny dyliżans z Człuchowa jeździł nową szosą. [86](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=318) Pociągi miasto ominęły. Najbliższa stacja była w Lipce, wtedy Linde. [71](https://www.schlochau.de/kreis-schlochau/staedte/pr-friedland) W samym Debrznie działał tylko jej punkt towarowy, bez torów. Zamknięto go 15 maja 1896 roku, bo miał za mały ruch. [50](https://www.digitale-sammlungen.de/de/view/bsb11788168?page=171) W 1900 roku miasto poprosiło sejm o linię z Człuchowa przez Debrzno do Lipki. Sejm przekazał prośbę rządowi „jako materiał”. [49](https://archive.org/details/pbc.gda.pl.X_533_2_1900_nr97) Miasto próbowało jeszcze przez trzydzieści lat. W październiku 1906 roku radni złożyli obietnicę. Jeżeli powstanie kolej z Lipki przez Debrzno do Biskupnicy, miasto odda za darmo potrzebną ziemię w swoich granicach. Kupi też akcje, najwyżej za 60 000 marek. [216](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592420/page/n1)
 
+Pod koniec 1909 roku miasto chciało już kolei elektrycznej do Lipki. Tam była stacja na głównej linii. Komisja radnych i mieszkańców zbierała dane i liczyła, czy to się opłaci. [290](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_002_165027/page/n4)
+
 W grudniu 1911 roku gazeta podała nową uchwałę radnych. Miasto chciało zapłacić za ziemię pod tory do Lipki i kupić akcje za 170 000 marek. To prawie trzy razy więcej niż pięć lat wcześniej. Radni postawili warunek: powiat da 75 000, prowincja 125 000, a państwo 250 000 marek. Cała budowa nie mogła kosztować więcej niż 620 000 marek. [283](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_293_166455/page/n4) Tej kolei nigdy nie zbudowano. [71](https://www.schlochau.de/kreis-schlochau/staedte/pr-friedland)
 
 ### Tytuł od rządu Brazylii
@@ -603,6 +605,22 @@ Profesor Henneke posłał do tej szkoły własnych synów. Joseph zdał egzamin 
 ### Telefon numer dwa jest na stacji
 
 W 1914 roku centrala w Debrznie obsługiwała także stację kolejową w Lipce. Numer drugi miała tam ekspedycja towarowa. Hotelarz Freyer z rynku miał siódemkę, a lekarz Ferchland ósemkę. Magistrat z policją dostał dopiero numer 44. Na liście jest też miejski wodociąg. [97](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n231/mode/1up) Był nowy. Miejskie opracowanie podaje, że wieżę ciśnień postawiono w 1908 roku, a kanalizację otwarto 28 maja 1910 roku. [179](https://stowdeb.pl/historia-debrzna/) Pierwsze kanały kładziono jednak już w 1899 roku, na wielu ulicach. W 1900 roku miała przyjść kolej na północną stronę rynku i ulicę Sądową. [244](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_085_260184/page/n1)
+
+### Cyrkowcy i publiczność
+
+W lipcu 1910 roku w Debrznie pobili się cyrkowcy i widzowie. Gazeta napisała, że cyrkowcy ruszyli na ludzi z młotkami, palami i rewolwerami. Ludzie rzucali w nich kamieniami. Skończyło się dopiero, kiedy przyszła policja. [291](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_166_165293/page/n5) O co poszło i czy ktoś był ranny, gazeta nie napisała. Nazwy cyrku też nie podała.
+
+![„Eine Schlägerei”](assets/u_cyrk1910.webp)
+
+Po polsku: bójka. Wiadomość z Debrzna z 15 lipca. [291](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_166_165293/page/n5)
+
+### Mak w listopadzie
+
+Pod koniec listopada 1910 roku na polu w Debrznie znaleziono polny mak. Był w pełni rozkwitły. Spadł już wtedy śnieg i było zimno, a kwiat dobrze się trzymał. Gazeta nazwała to rzadkością. [297](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_276_165424/page/n4)
+
+![„Naturseltenheit”](assets/u_mak1910.webp)
+
+Po polsku: osobliwość przyrody. Wiadomość z 22 listopada o kwitnącym maku. [297](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_276_165424/page/n4)
 
 ### Zakaz palenia
 
@@ -654,11 +672,13 @@ W marcu 1912 roku ośmiu uczniów progimnazjum zdawało egzamin końcowy. Uda�
 
 ### Dziewięć głosów do ośmiu
 
-Burmistrz Berndt, który w 1900 roku otwierał drzwi nowej synagogi, stracił stanowisko. 22 czerwca 1911 roku sąd dyscyplinarny w Kwidzynie orzekł, że ma odejść bez prawa do emerytury. [249](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_035_166520/page/n8) Gazeta pisała o ciężkich przewinieniach w pracy, ale nie podała, o co chodziło. [251](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_066_166551/page/n5)
+Burmistrz Berndt, który w 1900 roku otwierał drzwi nowej synagogi, stracił stanowisko. Zaczęło się we wrześniu 1910 roku. 5 września rano aresztowano miejskiego policjanta Jeschkego. Podejrzewano, że wziął dla siebie urzędowe pieniądze. [292](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_210_165337/page/n1) W tym samym miesiącu rada zajęła się prośbą burmistrza o emeryturę. Odmówiła, dopóki sprawa Jeschkego się nie skończy. [293](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_223_165354/page/n1) Potem władze rejencji na razie odsunęły Berndta od urzędu. [294](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_227_165358/page/n5) W październiku zastępował go już Hinz, urzędnik z magistratu w Grudziądzu. Wyznaczyły go te same władze. [295](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_246_165383/page/n5)
+
+22 czerwca 1911 roku sąd dyscyplinarny w Kwidzynie orzekł, że ma odejść bez prawa do emerytury. [249](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_035_166520/page/n8) Gazeta pisała o ciężkich przewinieniach w pracy, ale nie podała, o co chodziło. [251](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_066_166551/page/n5)
 
 Posadę stracił też miejski policjant Jeschke. Napisał do rady miejskiej, że burmistrz Berndt dopuszczał się sprzeniewierzeń, czyli brał powierzone mu pieniądze. Część radnych miała o tym wiedzieć i milczeć. Dlatego, twierdził Jeschke, Berndt rządził jeszcze sześć lat. 31 sierpnia 1911 roku stanął za to przed sądem w Debrznie. Prawie wszyscy radni przysięgli, że nic pewnego nie wiedzieli. Jeden przyznał, że o sprzeniewierzeniach wiedział. Sąd ukarał Jeschkego za fałszywe oskarżenie. Miał zapłacić 150 marek albo iść na cztery tygodnie do więzienia. [278](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_207_166305/page/n1)
 
-Obie sprawy o posadę trafiły do wyższego sądu w Berlinie. 6 lutego 1912 roku sąd zdecydował, że burmistrz i policjant tracą pracę na dobre. Berndt nie miał dostać emerytury. [249](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_035_166520/page/n8) Jeschke też nie, ale przez rok należały mu się trzy czwarte tej kwoty. [262](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_036_166521/page/n5) Za co zwolniono policjanta, gazeta nie napisała.
+Obie sprawy o posadę trafiły do wyższego sądu w Berlinie. 6 lutego 1912 roku sąd zdecydował, że burmistrz i policjant tracą pracę na dobre. Berndt nie miał dostać emerytury. [249](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_035_166520/page/n8) Jeschke też nie, ale przez rok należały mu się trzy czwarte tej kwoty. [262](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_036_166521/page/n5) Za co zwolniono policjanta, gazeta nie napisała. Jak skończyła się sprawa pieniędzy z 1910 roku, też nie wiemy.
 
 Pod koniec marca 1912 roku słowami Jeschkego zajął się jeszcze sąd w Chojnicach. Były dwie sprawy o obrazę. W pierwszej chodziło o sekretarza miejskiego Patzwalda. Policjant mówił o nim, że wiele razy przysięgał fałszywie. Sąd uchylił wcześniejszy wyrok z Debrzna i uniewinnił Jeschkego. Czy zarzut był prawdziwy, gazeta nie napisała. Druga sprawa to najpewniej ta z sierpnia. Jeschke twierdził, że Patzwald i siedem innych osób wiedzieli o sprzeniewierzeniu burmistrza, a nie donieśli o tym, choć mieli taki obowiązek. Tu sąd zostawił karę z Debrzna: 150 marek. [270](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_078_166563/page/n4)
 
@@ -1196,6 +1216,14 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 1906** — Radni chcą dać grunt pod kolej. [216](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592420/page/n1)
 
+**XII 1909** — Miasto planuje kolej elektryczną do Lipki. [290](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_002_165027/page/n4)
+
+**VII 1910** — Cyrkowcy biją się z publicznością. [291](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_166_165293/page/n5)
+
+**IX 1910** — Aresztowanie policjanta Jeschkego. Burmistrz Berndt zostaje na razie odsunięty. [292](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_210_165337/page/n1) [294](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_227_165358/page/n5)
+
+**XI 1910** — Na polu kwitnie mak, choć spadł już śnieg. [297](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_276_165424/page/n4)
+
 **IV 1911** — Gazeta drukuje nowy przepis z Debrzna: młodsi niż szesnaście lat nie mogą palić na ulicach. [277](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_087_166183/page/n1)
 
 **V 1911** — Gazeta pisze o urnach, które chłopcy znaleźli nad jeziorem miejskim. [279](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_121_166219/page/n5)
@@ -1303,7 +1331,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1885 | 3472 | 2539 ewangelików, 666 katolików, 262 Żydów. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
 | 1895 | 3713 | 2663 ewangelików, 825 katolików, 221 Żydów. [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=170) |
 | 1905 | 3730 | 2722 ewangelików, 829 katolików, 168 Żydów. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
-| 1910 | 3865 | [34](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) |
+| 1910 | 3865 | Pierwszy wynik, podany w gazecie w grudniu, to 3862. [34](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [298](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_294_165452/page/n1) |
 | 1925 | 3758 | [110](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1933 | 3817 | [110](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 3843 | [70](https://de.wikipedia.org/wiki/Debrzno) |
@@ -2381,6 +2409,33 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 289. [„Der Gesellige”, Grudziądz, nr 239, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_239_257802/page/n4) · DE  
    Wiadomość z Inowrocławia z 8 października: odpowiedź sądu dla osób o nazwisku Kautz — Odczyt ze skanu · XII 2026
+
+290. [„Die Presse”, Toruń, nr 2, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_002_165027/page/n4) · DE  
+   Wiadomość z Debrzna z 28 grudnia 1909: plan kolei elektrycznej do Lipki — Odczyt ze skanu · XII 2026
+
+291. [„Die Presse”, Toruń, nr 166, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_166_165293/page/n5) · DE  
+   Wiadomość z Debrzna z 15 lipca: bójka cyrkowców z publicznością — Odczyt ze skanu · XII 2026
+
+292. [„Die Presse”, Toruń, nr 210, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_210_165337/page/n1) · DE  
+   Wiadomość z Debrzna z 5 września: aresztowanie policjanta Jeschkego — Odczyt ze skanu · XII 2026
+
+293. [„Die Presse”, Toruń, nr 223, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_223_165354/page/n1) · DE  
+   Wiadomość z Debrzna z 21 września: rada odrzuca prośbę burmistrza o emeryturę — Odczyt ze skanu · XII 2026
+
+294. [„Die Presse”, Toruń, nr 227, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_227_165358/page/n5) · DE  
+   Wiadomość z Debrzna z 23 września: burmistrz Berndt odsunięty — Odczyt ze skanu · XII 2026
+
+295. [„Die Presse”, Toruń, nr 246, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_246_165383/page/n5) · DE  
+   Wiadomość z Grudziądza z 16 października: Hinz zastępcą burmistrza Debrzna — Odczyt ze skanu · XII 2026
+
+296. [„Die Presse”, Toruń, nr 246, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_246_165383/page/n1) · DE  
+   Wiadomość z Debrzna z 18 października: egzamin do preparandy — Odczyt ze skanu · XII 2026
+
+297. [„Die Presse”, Toruń, nr 276, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_276_165424/page/n4) · DE  
+   Wiadomość z Debrzna z 22 listopada: kwitnący mak — Odczyt ze skanu · XII 2026
+
+298. [„Die Presse”, Toruń, nr 294, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_294_165452/page/n1) · DE  
+   Wiadomość z Debrzna z 12 grudnia: pierwszy wynik spisu ludności — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
