@@ -580,13 +580,23 @@ W 1914 roku centrala w Debrznie obsługiwała także stację kolejową w Lip
 
 Uczniowie dużo się ruszali. Zimą na niektórych lekcjach gimnastyki była ślizgawka na jeziorze. [61](https://archive.org/details/kpbc.umk.pl.1778_Preusich_Friedland_Konigliches_Progymnasium_zu_1906_001_243529) W 1906 roku szkoła kupiła łódź. [62](https://archive.org/details/kpbc.umk.pl.1780_Preusich_Friedland_Konigliches_Progymnasium_zu_1907_001_243531) Latem 1911 roku chłopcy ścigali się w wodzie na 225 metrów. Najlepszy płynął pięć minut. [64](https://archive.org/details/kpbc.umk.pl.1784_Konigliches_Progymnasium_zu_1912_001_237039)
 
+W marcu 1912 roku ośmiu uczniów progimnazjum zdawało egzamin końcowy. Udało się tylko trzem. [64](https://archive.org/details/kpbc.umk.pl.1784_Konigliches_Progymnasium_zu_1912_001_237039) Gazeta nazwała to „bardzo niekorzystnym wynikiem”. [271](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_078_166563/page/n1)
+
 23 maja 1912 roku dwudziestu trzech uczniów ruszyło na sześć i pół dnia w drogę. Przed wyjazdem poszli na próbę z pełnymi plecakami. Ugotowali zupę z grochu. Była przesolona, ale im smakowała. Potem przeszli pieszo z Kościerzyny przez Kartuzy do Gdańska. Spali w koszarach artylerii. W drodze na Hel dostali choroby morskiej, a jedną noc przespali na sianie nad oborą. Z Krynicy Morskiej popłynęli przez zalew do Kadyn, poszli do Elbląga i wrócili przez Malbork. Jedzenie i noclegi kosztowały każdego około sześciu marek. [65](https://archive.org/details/kpbc.umk.pl.1785_Konigliches_Progymnasium_zu_1913_001_237041)
 
 ### Dziewięć głosów do ośmiu
 
-Burmistrz Berndt, który w 1900 roku otwierał drzwi nowej synagogi, stracił stanowisko. 22 czerwca 1911 roku sąd dyscyplinarny w Kwidzynie orzekł, że ma odejść bez prawa do emerytury. Sprawa trafiła do wyższego sądu w Berlinie. 6 lutego 1912 roku potwierdził on ten wyrok. [249](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_035_166520/page/n8) Gazeta pisała o ciężkich przewinieniach w pracy. [251](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_066_166551/page/n5) Co zrobił Berndt, nie podała.
+Burmistrz Berndt, który w 1900 roku otwierał drzwi nowej synagogi, stracił stanowisko. 22 czerwca 1911 roku sąd dyscyplinarny w Kwidzynie orzekł, że ma odejść bez prawa do emerytury. Sprawa trafiła do wyższego sądu w Berlinie. 6 lutego 1912 roku potwierdził on ten wyrok. [249](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_035_166520/page/n8) Gazeta pisała o ciężkich przewinieniach w pracy. [251](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_066_166551/page/n5) Co zrobił Berndt, wtedy nie podała.
 
 Tego samego dnia ten sam sąd potwierdził wyrok na miejskiego policjanta Jeschkego. On też tracił pracę i emeryturę. Tylko przez rok miał dostawać trzy czwarte emerytury. [262](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_036_166521/page/n5) Za co go ukarano, gazeta nie napisała.
+
+Pod koniec marca 1912 roku Jeschke stał przed sądem w Chojnicach. Były dwie sprawy o obrazę. W pierwszej chodziło o sekretarza miejskiego Patzwalda. Policjant mówił o nim, że wiele razy przysięgał fałszywie. Sąd uchylił wcześniejszy wyrok z Debrzna i go uniewinnił. Czy zarzut był prawdziwy, gazeta nie napisała. W drugiej było inaczej. Jeschke twierdził, że Patzwald i siedem innych osób wiedzieli o sprzeniewierzeniu burmistrza usuniętego z urzędu, a nie donieśli o tym, choć mieli taki obowiązek. Za to dostał 150 marek grzywny. [270](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_078_166563/page/n4) Nazwiska burmistrza w tej wiadomości nie ma, ale to najpewniej Berndt. O sprzeniewierzeniu mówił jednak Jeschke. Czy to za nie Berndt stracił urząd, gazeta nie napisała.
+
+W styczniu 1914 roku sekretarz miejski Patzwald miał zeznawać w sądzie przeciw Kaatzowi, zawieszonemu burmistrzowi [Czarnego](https://adamzorib.github.io/czarne/miasto/#nastepca). [272](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_020_168572/page/n1) Gazeta nie napisała, z którego był miasta, więc nie wiemy, czy to ten sam człowiek.
+
+![„Vor der Strafkammer”](assets/u_obraza1912.webp)
+
+Po polsku: przed izbą karną. „Polizeidiener” to miejski policjant, „Unterschlagung” to sprzeniewierzenie. [270](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_078_166563/page/n4)
 
 Burmistrzem chciało zostać wielu. Do 24 kwietnia zgłosiło się aż 141 kandydatów. [253](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_098_166583/page/n5) 14 czerwca 1912 roku radni wybrali doktora Matza. Dostał dziewięć głosów, a Georg Dauter osiem. [254](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_141_166626/page/n4) 23 lipca landrat von Mach uroczyście wprowadził nowego burmistrza na urząd. [255](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_173_166658/page/n5)
 
@@ -669,6 +679,10 @@ Szkolne sprawozdanie z pierwszej wojennej zimy. [67](https://archive.org/detail
 ### Zgubione garnki
 
 W poniedziałek 7 grudnia 1914 roku wieczorem w mieście nagle zgasły lampy na acetylen. Do wtorku wieczorem awarii nie usunięto. [269](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_293_168852/page/n5) Piętnaście lat wcześniej też było ciemno, ale wtedy zabrakło karbidu. [245](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513407/page/n0) Teraz zawiodła główna rura pod ziemią. W kilku miejscach miała ona tak zwane garnki na wodę i przy jednym z nich miała tkwić przeszkoda. Nie dało się ich jednak szybko znaleźć. Znaki, które pokazywały, gdzie leżą, zniknęły. [269](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_293_168852/page/n5) Kiedy światło wróciło, nie wiemy.
+
+![„Sog. Wassertöpfe”](assets/u_gaz1914.webp)
+
+Po polsku: tak zwane garnki na wodę. [269](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_293_168852/page/n5)
 
 Na pocztówce z 1917 roku miasto leży w śniegu, a jezioro zamarzło. Nad dachami widać obie wieże: katolicką i wyższą, ewangelicką. [194](https://commons.wikimedia.org/wiki/File:Friedland_postcard_1917.jpg)
 
@@ -1095,6 +1109,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **X 1906** — Radni chcą dać grunt pod kolej. [216](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592420/page/n1)
 
 **6 II 1912** — Sąd w Berlinie potwierdza zwolnienie burmistrza Berndta. [249](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_035_166520/page/n8)
+
+**III 1912** — Policjant Jeschke przed sądem za obrazę sekretarza miejskiego i siedmiu innych osób. [270](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_078_166563/page/n4)
 
 **23 V 1912** — Dwudziestu trzech uczniów rusza na Kaszuby. [65](https://archive.org/details/kpbc.umk.pl.1785_Konigliches_Progymnasium_zu_1913_001_237041)
 
@@ -2195,6 +2211,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 269. [„Die Presse”, Toruń, nr 293, 1914](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_293_168852/page/n5) · DE  
    Wiadomość z Debrzna z 8 grudnia: awaria oświetlenia — Odczyt ze skanu · XII 2026
+
+270. [„Die Presse”, Toruń, nr 78, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_078_166563/page/n4) · DE  
+   Wiadomość z Chojnic z 30 marca: policjant Jeschke przed sądem — Odczyt ze skanu · XII 2026
+
+271. [„Die Presse”, Toruń, nr 78, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_078_166563/page/n1) · DE  
+   Wiadomość z Debrzna z 27 marca: egzamin końcowy w progimnazjum — Odczyt ze skanu · XII 2026
+
+272. [„Die Presse”, Toruń, nr 20, 1914](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_020_168572/page/n1) · DE  
+   Wiadomość z Czarnego z 22 stycznia: świadkowie w sprawie burmistrza Kaatza — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
