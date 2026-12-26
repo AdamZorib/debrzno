@@ -386,6 +386,10 @@ W 1847 roku nauczyciel z Chojnic wydał po łacinie spis dzikich roślin z o
 
 W 1848 roku okolica wybrała do wspólnego niemieckiego parlamentu sędziego Martiny’ego z Debrzna. [87](https://www.digitale-sammlungen.de/de/view/bsb10487144?page=768) Rok później jego nazwisko wydrukowano pod konstytucją, którą ten parlament uchwalił. [88](https://www.digitale-sammlungen.de/de/view/bsb10518663?page=33) Konstytucja nie weszła w życie. A część wyborców już wcześniej żądała, żeby [poseł ustąpił](https://adamzorib.github.io/czluchow/#wyborcy1848).
 
+### Dwudziestu baptystów
+
+Pod koniec 1861 roku mieszkało w Debrznie dwadzieścioro [baptystów](https://adamzorib.github.io/czarne/slownik.html#baptysci). Własnego zboru nie mieli. Statystyka zaliczyła ich do [zboru w Czarnem](https://adamzorib.github.io/czarne/miasto/#baptysci), który liczył 168 osób. W samym Czarnem było ich niewiele więcej, dwadzieścia siedem. [276](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103) Ich nazwisk nie znamy.
+
 ### Szkoła dla nauczycieli
 
 W okolicy brakowało ewangelickich nauczycieli. Miasto dużo obiecało i dało lokal, więc szkoła, która ich kształciła, trafiła do Debrzna. [92](https://www.digitale-sammlungen.de/de/view/bsb10518015?page=267) Nazywała się seminarium. Otwarto ją 1 października 1864 roku. Pierwszym dyrektorem został pastor Schultz z Sypniewa. [93](https://www.digitale-sammlungen.de/de/view/bsb10014936?page=229) Własny gmach zbudowano w latach 1867–1870. [40](https://www.digitale-sammlungen.de/de/view/bsb11463860?page=136)
@@ -1065,6 +1069,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XI 1809** — Śmierć Dorothei Blankenfeld pod Augsburgiem. [117](https://www.digitale-sammlungen.de/de/view/bsb10396391?page=146)
 
 **2 VI 1830** — Pożar. Sześć domów i pięćdziesiąt cztery stodoły. [39](https://www.digitale-sammlungen.de/de/view/bsb10502749?page=816)
+
+**koniec 1861** — W mieście mieszka dwadzieścioro baptystów ze zboru w Czarnem. [276](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103)
 
 **1 X 1864** — Seminarium nauczycielskie. [93](https://www.digitale-sammlungen.de/de/view/bsb10014936?page=229)
 
@@ -2251,6 +2257,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 275. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
    Wiadomość z 30 września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
+
+276. [G. v. Hirschfeld, Religionsstatistik der Preußischen Monarchie, Arnsberg 1866](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103) · DE  
+   S. 90–91, dział „Baptisten”, stan z końca 1861 roku: zbór w Czarnem (Hammerstein) ma 168 osób, w tym 20 w Pr. Friedland — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
