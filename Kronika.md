@@ -612,9 +612,13 @@ W niedzielę 26 stycznia 1913 roku Debrzno świętowało urodziny cesarza. Szl
 
 Zaraz potem w drogerii Heppnera wybuchły fajerwerki. Po chwili cały dom stał w ogniu. Na drugim piętrze mieszkał Foese z rodziną. Uciekli przez klapę w dachu na dach stajni. Z domu prawie nic nie uratowano. Ogień miał powstać przez nieostrożność. [259](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_025_168271/page/n5)
 
+### Ogień w skrzynce
+
+14 maja 1913 roku po południu ktoś wrzucił do skrzynki pocztowej kilka płonących zapałek. Listy się zapaliły i część mocno się zniszczyła. Gazeta nazwała to głupim wybrykiem chłopaków. Życzyła sprawcom porządnego lania. [263](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_114_168360/page/n8) Czy ich znaleziono, nie wiemy.
+
 ### Cesarzowa królem strzelców
 
-Latem 1913 roku bractwo strzeleckie wybierało króla. Kupiec Leibholz strzelał w imieniu cesarzowej i trafił najlepiej. Bractwo wysłało telegram z pytaniem, czy cesarzowa przyjmie tytuł. Odpowiedziała, że przyjmie go chętnie, a Leibholzowi pogratulowała. Obiecała też bractwu medal. [256](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_173_168419/page/n5) Czy Leibholz był krewnym Hansa i Liselott Leibholzów, których trzydzieści lat później wywieziono do Auschwitz, nie wiemy.
+Latem 1913 roku bractwo strzeleckie wybierało króla. Kupiec Leibholz strzelał w imieniu cesarzowej i trafił najlepiej. Bractwo wysłało telegram z pytaniem, czy cesarzowa przyjmie tytuł. Odpowiedziała, że przyjmie go chętnie, a Leibholzowi pogratulowała. Obiecała też bractwu medal. [256](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_173_168419/page/n5) Słowa dotrzymała. Na początku listopada gazeta podała, że cesarzowa ufundowała bractwu srebrny medal na pamiątkę. [264](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_260_168506/page/n4) Czy Leibholz był krewnym Hansa i Liselott Leibholzów, których trzydzieści lat później wywieziono do Auschwitz, nie wiemy.
 
 2 i 3 sierpnia 1913 roku Debrzno świętowało sześćsetlecie miasta. W Parku Schillera odsłonięto przy tej okazji nowy pomnik wojenny. [257](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_182_168428/page/n5) Skąd wzięto rok 1313, gazeta nie napisała. Najstarsza zachowana wiadomość o Debrznie pochodzi z 1346 roku.
 
@@ -1069,6 +1073,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **13 IX 1912** — Następca tronu nocuje w hotelu „Preußischer Hof”. [261](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1)
 
 **26 I 1913** — Od fajerwerków płonie dom z drogerią Heppnera. [259](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_025_168271/page/n5)
+
+**14 V 1913** — Ktoś podpala listy w skrzynce pocztowej. [263](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_114_168360/page/n8)
 
 **VII 1913** — Cesarzowa zostaje królem strzelców. [256](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_173_168419/page/n5)
 
@@ -2130,6 +2136,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 262. [„Die Presse”, Toruń, nr 36, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_036_166521/page/n5) · DE  
    Wiadomość z Debrzna z 9 lutego: miejski policjant traci pracę — Odczyt ze skanu · XII 2026
+
+263. [„Die Presse”, Toruń, nr 114, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_114_168360/page/n8) · DE  
+   Wiadomość z Debrzna z 15 maja: płonące zapałki w skrzynce pocztowej — Odczyt ze skanu · XII 2026
+
+264. [„Die Presse”, Toruń, nr 260, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_260_168506/page/n4) · DE  
+   Wiadomość z Debrzna z 1 listopada: medal od cesarzowej — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
