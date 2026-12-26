@@ -76,7 +76,7 @@ Krzyżacy nie płacili swoim [zaciężnym](https://adamzorib.github.io/czarne/sl
 
 ### Miasto w zastawie
 
-19 lipca 1460 roku król Kazimierz oddał Debrzno w zastaw. Był winien 12 000 węgierskich florenów kasztelanowi z Nakła, Włodkowi, który trzymał dla niego zamek w [Człuchowie](https://adamzorib.github.io/czluchow/#dlug1460). Zapisał mu za to Człuchów, Chojnice, Debrzno, Czarne, [Biały Bór](https://adamzorib.github.io/bialy-bor/) i prawie czterdzieści wsi. Debrzno Włodek dostał tylko na papierze. Król sam przyznał w dokumencie, że Chojnice, Czarne i Debrzno zajmuje wróg. Obiecał oddać je Włodkowi, kiedy je odzyska. [366](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=437)
+19 lipca 1460 roku król Kazimierz oddał Debrzno w zastaw. Był winien 12 000 węgierskich florenów kasztelanowi z Nakła, Włodkowi, który trzymał dla niego zamek w [Człuchowie](https://adamzorib.github.io/czluchow/#dlug1460). Zapisał mu za to Człuchów, Chojnice, Debrzno, Czarne, Biały Bór i prawie czterdzieści wsi. Debrzno Włodek dostał tylko na papierze. Król sam przyznał w dokumencie, że Chojnice, Czarne i Debrzno zajmuje wróg. Obiecał oddać je Włodkowi, kiedy je odzyska. [366](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=437)
 
 ### Król pod murami
 
@@ -480,15 +480,15 @@ Miasto miało las Babusch jeszcze z czasów krzyżackich. [6](https://polona.pl
 
 Magistrat ogłasza licytację dębów z lasu Babusch na 9 grudnia 1864 roku. [371](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q3F7TGRK2TITCQSNRMLBIKIGU6EVNKTW?issuepage=11)
 
-Część lasu wycięto wcześniej. Strona gminy podaje, że w 1861 roku założono tam folwark. [369](https://turystyka.debrzno.pl/palac-w-boboszewie/) W październiku 1867 roku rolnik z Babuscha ostrzegał w berlińskiej gazecie przed złymi nasionami buraków. Kupił je na próbę i nic dobrego z nich nie wyrosło. [370](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6VYVFCU7ZHNKIXFJQDLE42OPB3TXZIX2?issuepage=10) W październiku 1879 roku właścicielem majątku był Ferdinand von Schuckmann. [374](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XE3Y65MAT6F4DQVPYXM767F354OCEWOO?issuepage=9) Kiedy i za ile miasto oddało tę ziemię, nie wiemy.
+Część lasu wycięto wcześniej. Strona gminy podaje, że w 1861 roku założono tam folwark. [369](https://turystyka.debrzno.pl/palac-w-boboszewie/) W październiku 1867 roku rolnik z Babuscha ostrzegał w berlińskiej gazecie przed złymi nasionami buraków. Kupił je na próbę i nic dobrego z nich nie wyrosło. [370](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6VYVFCU7ZHNKIXFJQDLE42OPB3TXZIX2?issuepage=10) W październiku 1879 roku właścicielem majątku był Ferdinand von Schuckmann. [374](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XE3Y65MAT6F4DQVPYXM767F354OCEWOO?issuepage=9) Kiedy i za ile miasto oddało tę ziemię, nie wiemy. W sierpniu 1887 roku majątek miał Hugo Zander. Gazeta wymieniła go wtedy wśród zaręczonych. [404](https://www.deutsche-digitale-bibliothek.de/newspaper/item/URC2LRHN2KWOOOJPF6FX4TQNXG3Q2ZUX?issuepage=6)
 
-W 1895 roku działała tu cegielnia parowa. Miała cegły, dachówki i rury. [375](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A6GV7WA4UYRDFEKHQKGSHOWGJ2WCMVNV?issuepage=9) W listopadzie 1905 roku sąd wpisał ją do rejestru. Właścicielem majątku i cegielni był wtedy Wilhelm Fengler. [377](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CFROAM7G265HBPM5Y4LARLZZ5LZGZDFK?issuepage=31) Majątek hodował też konie. W sierpniu 1901 roku sprzedawał sześć do ośmiu koni roboczych i pięć źrebiąt, bo brakowało paszy i miejsca. [376](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4CVUUFSH5746UQSP2OQTRJRCTGACPKUZ?issuepage=11) W grudniu 1910 roku koni znowu było za dużo. [378](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4WBUW6NCOUT4AQNFW6BEZDKYT57W6ENW?issuepage=18)
+W 1895 roku działała tu cegielnia parowa. Miała cegły, dachówki i rury. [375](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A6GV7WA4UYRDFEKHQKGSHOWGJ2WCMVNV?issuepage=9) Majątek miał już wtedy najpewniej Fengler. Jesienią tego roku Fengler z Babuscha wszedł do zarządu nowej kasy pożyczkowej w Grunau, dziś [Starym Gronowie](https://adamzorib.github.io/stare-gronowo/). [405](https://www.deutsche-digitale-bibliothek.de/newspaper/item/36J4UM4F6RNSRFTQ7HGJL2AIJZFWO3DD?issuepage=14) W listopadzie 1905 roku sąd wpisał cegielnię do rejestru. Właścicielem majątku i cegielni był wtedy Wilhelm Fengler. [377](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CFROAM7G265HBPM5Y4LARLZZ5LZGZDFK?issuepage=31) Majątek hodował też konie. W sierpniu 1901 roku sprzedawał sześć do ośmiu koni roboczych i pięć źrebiąt, bo brakowało paszy i miejsca. [376](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4CVUUFSH5746UQSP2OQTRJRCTGACPKUZ?issuepage=11) W grudniu 1910 roku koni znowu było za dużo. [378](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4WBUW6NCOUT4AQNFW6BEZDKYT57W6ENW?issuepage=18)
 
 ![Konie na sprzedaż](assets/u_babkonie1901.webp)
 
 Majątek Babusch sprzedaje sześć do ośmiu koni i pięć źrebiąt. Brakuje paszy i miejsca. [376](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4CVUUFSH5746UQSP2OQTRJRCTGACPKUZ?issuepage=11)
 
-W styczniu 1914 roku gazeta podała, że Fengler sprzedał Babusch. Za 530 mórg, czyli ponad 130 hektarów, dostał 360 000 marek. Kupił je rolnik A. Zander ze [Strzeczony](https://adamzorib.github.io/strzeczona/), który wcześniej mieszkał w [Barkowie](https://adamzorib.github.io/barkowo/). [379](https://www.deutsche-digitale-bibliothek.de/newspaper/item/246BNXZO5MCFJPKPQB4C4JU24Q6UZKFA?issuepage=13) W maju sąd wpisał cegielnię na nazwisko Artura Zandera. [380](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K7GTX7LPRRMW5S5C3FKOUQFTVLN2L5DO?issuepage=19) Dziś w tym miejscu jest Boboszewo.
+W styczniu 1914 roku gazeta podała, że Fengler sprzedał Babusch. Za 530 mórg, czyli ponad 130 hektarów, dostał 360 000 marek. Kupił je rolnik A. Zander ze [Strzeczony](https://adamzorib.github.io/strzeczona/), który wcześniej mieszkał w [Barkowie](https://adamzorib.github.io/barkowo/). [379](https://www.deutsche-digitale-bibliothek.de/newspaper/item/246BNXZO5MCFJPKPQB4C4JU24Q6UZKFA?issuepage=13) W maju sąd wpisał cegielnię na nazwisko Artura Zandera. [380](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K7GTX7LPRRMW5S5C3FKOUQFTVLN2L5DO?issuepage=19) Czy był krewnym Hugona, nie wiemy. Kalendarz na 1932 rok wymienia Zandera z Babuscha w wydziale powiatowym, czyli w zarządzie powiatu. [406](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/139/) Dawny Babusch to dziś Boboszewo.
 
 ### Bolesne dziecko miasta
 
@@ -714,6 +714,18 @@ Pod koniec 1909 roku miasto chciało już kolei elektrycznej do Lipki. Tam był
 
 W grudniu 1911 roku gazeta podała nową uchwałę radnych. Miasto chciało zapłacić za ziemię pod tory do Lipki i kupić akcje za 170 000 marek. To prawie trzy razy więcej niż pięć lat wcześniej. Radni postawili warunek: powiat da 75 000, prowincja 125 000, a państwo 250 000 marek. Cała budowa nie mogła kosztować więcej niż 620 000 marek. [290](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_293_166455/page/n4) Tej kolei nigdy nie zbudowano. [75](https://www.schlochau.de/kreis-schlochau/staedte/pr-friedland)
 
+### Ile zarabia nauczycielka
+
+W grudniu 1902 roku miasto ustaliło nowe pensje podstawowe w szkole. Rektor miał dostawać 1800 marek rocznie, nauczyciel 1100, a nauczycielka 850. Do tego dochodził dodatek na mieszkanie: 350 marek dla rektora, 300 dla nauczyciela i 200 dla nauczycielki. [407](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_299_164282/page/n4)
+
+![Pensje w miejskiej szkole](assets/u_nauczyciele1902.webp)
+
+Wiadomość z Debrzna z 17 grudnia 1902 roku: pensje rektora, nauczycieli i nauczycielek. [407](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_299_164282/page/n4)
+
+Miasto chciało też wydać 32 000 marek na osobną szkołę dla dzieci z gospodarstw za miastem. [407](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_299_164282/page/n4) Jakaś szkoła przy takich gospodarstwach była już w 1900 roku. [293](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) Czy postawiono nową, nie wiemy.
+
+W maju tego roku w seminarium zdawano drugi egzamin nauczycielski. Pierwszy raz w Prusach Zachodnich odbył się według nowych przepisów. Zdawało 29 osób, a zdały 24. [408](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_117_163953/page/n4) W czerwcu zmieniła właściciela apteka. Böhmer sprzedał ją aptekarzowi Markowi za 145 000 marek. [409](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_144_163995/page/n4)
+
 ### Seminarzyści jadą do domu
 
 W lutym 1903 roku w Debrznie szerzył się dyfteryt, groźna choroba gardła. W seminarium nauczycielskim zachorowało czterech uczniów. Na czternaście dni zamknięto szkołę ćwiczeń, w której przyszli nauczyciele uczyli się prowadzić lekcje. [355](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_045_164136/page/n1) Choroba szła dalej przez miasto. Po kilku dniach zamknięto też seminarium, a uczniów wysłano do domów do 5 marca. [356](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_048_164141/page/n1) Ilu ludzi zachorowało w mieście, gazeta nie podała.
@@ -725,6 +737,12 @@ Cała wiadomość z Debrzna z 22 lutego 1903 roku. Uczniowie mieli wolne do 5
 ### Tytuł od rządu Brazylii
 
 Reinhold Nickse, syn lekarza, urodził się w Debrznie 18 lipca 1846 roku. Zdał maturę w Szczecinku, został inżynierem i wyjechał do Brazylii. Tamtejszy rząd dał mu tytuł doktora. Umarł 4 września 1903 roku w Maceió. [211](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n42) Co tam budował, nie wiemy.
+
+### Mistrz budowlany i inżynier
+
+W grudniu 1904 roku sąd wpisał do rejestru firmę „Gebrüder Bergmann”, czyli „Bracia Bergmann”. Adolf był mistrzem budowlanym, a Otto inżynierem. [394](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SCJT5TF2ARGGLQ5Z6PVOAE5UTMLYULN3?issuepage=19) Może to ta rodzina, której w 1912 roku ktoś strzelił w okno.
+
+We wrześniu 1907 roku wpisano spółkę, która miała w Debrznie budować maszyny, odlewać żelazo i prowadzić warsztat kotlarski. Miała też handlować maszynami i sprzętem. Kierował nią mistrz ciesielski Karl Timm. [395](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E6FV2P2IHM2B5ASKPGB2JBYKJ3NUNNZO?issuepage=16) Cztery lata później gazeta pisała o fabryce maszyn Markowskiego. Czy miała coś wspólnego z tą spółką, nie wiemy.
 
 ### Syn krawca i syn zegarmistrza
 
@@ -878,7 +896,7 @@ Po polsku: wypadek lotnika. „Flügelbruch” to pęknięcie skrzydła. Dwa ost
 
 ### „Ogromna plajta”
 
-W maju 1914 roku w Debrznie było duże poruszenie. Mówiono, że handlarz bydła uciekł i zostawił długi. Codziennie przyjeżdżali ludzie, żeby ratować swoje pieniądze, ale na próżno. Stracić mieli hodowcy, wielcy i mali gospodarze, niektórzy po 20 i 30 tysięcy marek. Gazety z Berlina podały, że to Max Joseph, który miał też duży interes w Berlinie. Jego długi miały wynosić ponad ćwierć miliona marek. [274](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_122_168671/page/n1) Czy ktoś odzyskał pieniądze, nie wiemy.
+W maju 1914 roku w Debrznie było duże poruszenie. Mówiono, że handlarz bydła uciekł i zostawił długi. Codziennie przyjeżdżali ludzie, żeby ratować swoje pieniądze, ale na próżno. Stracić mieli hodowcy, wielcy i mali gospodarze, niektórzy po 20 i 30 tysięcy marek. Gazety z Berlina podały, że to Max Joseph, który miał też duży interes w Berlinie. Jego długi miały wynosić ponad ćwierć miliona marek. [274](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_122_168671/page/n1) Czy ktoś odzyskał pieniądze, nie wiemy. 4 czerwca 1914 roku sąd w Debrznie wykreślił z rejestru firmę „Max Joseph”. [396](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FDCHTVQ2F3DHLUL3APPFCILJFYONNQII?issuepage=28)
 
 ![„Wegen einer Riesenpleite”](assets/u_plajta1914.webp)
 
@@ -923,6 +941,10 @@ Na pocztówce z 1917 roku miasto leży w śniegu, a jezioro zamarzło. Nad d
 ![Miasto w śniegu](assets/zima1917.webp)
 
 Pocztówka z 1917 roku. [201](https://commons.wikimedia.org/wiki/File:Friedland_postcard_1917.jpg)
+
+### Krawcy znowu razem
+
+W XVI wieku krawcy z Debrzna mieli cech. W czasie pierwszej wojny światowej założyli spółdzielnię. Statut uchwalono 28 lipca 1916 roku. Mieli razem kupować materiały i narzędzia i razem przyjmować zamówienia. W zarządzie byli mistrzowie Ernst Rutz, Albert Ueckert i August Pergande. [397](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PJEGRZBXH4JRF36JAX5XTPM5EYMUDRGR?issuepage=13) Trzy tygodnie wcześniej taką samą spółkę założyli krawcy w [Białym Borze](https://adamzorib.github.io/bialy-bor/#krawcy1916). [398](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CRWM3366ZJJKJUMGCGOLQHBAXWLC4J7L?issuepage=17) Dlaczego akurat wtedy, rejestr nie mówi.
 
 ## 1772–1940 · Za wodą
 
@@ -1038,6 +1060,12 @@ Toruń miał przejść do Polski. Na jego rynku stał pomnik cesarza Wilhelma. N
 
 Czy pomnik tu dojechał i gdzie stanął, nie wiemy.
 
+### Oddział z Człuchowa
+
+W sierpniu 1921 roku gazeta podała, że spółdzielnia handlowa z [Człuchowa](https://adamzorib.github.io/czluchow/#spoldzielnie1926) ma oddział w Debrznie. Kupowała hurtem rzeczy potrzebne w gospodarstwach i sprzedawała je po trochu. Zbywała też plony swoich członków. W zarządzie był nauczyciel z Debrzna, Arnold Giese. [399](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CPXG5HXVDMBG4TO5SOYF6Y4ON6PF5G26?issuepage=17)
+
+Pięć lat później spółdzielnia popadła w kłopoty. W maju 1926 roku sąd w Człuchowie objął spółdzielnię nadzorem, żeby uniknąć upadłości. Prosił o to zarząd. Należał do niego wtedy Karl Winter, właściciel majątku w Debrznie. [400](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IWKVWQBNNZV4OW6STM2EM2UPSIPOOJ6C?issuepage=35) Pod koniec sierpnia zarząd sam poprosił o koniec nadzoru. [401](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3XMM5GWZW6ESWX766G5SXJYWL3W437GS?issuepage=16) 2 września ogłoszono upadłość. [402](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRCHNKO3YBHJE6UVKXXZPLMYBG35BXSE?issuepage=17) Co się stało z oddziałem w Debrznie, nie wiemy.
+
 ### Obraza burmistrza
 
 Wiosną 1923 roku sąd w Pile skazał miejscowego lekarza na 60 tysięcy marek grzywny. Obraził burmistrza. Lekarz tłumaczył, że burmistrz dręczył go przy przydziale mieszkania. [115](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71101672) Pieniądz tracił wtedy w Niemczech wartość z dnia na dzień, więc nie wiemy, ile to było naprawdę.
@@ -1069,6 +1097,10 @@ Resztka miejskich murów w kalendarzu powiatowym. [107](https://www.digitale-bi
 ![Jezioro](assets/jezioro1927.webp)
 
 Jezioro miejskie, zdjęcie z tego samego kalendarza. [107](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/89/)
+
+### Kapcie ze Szczecina
+
+21 listopada 1929 roku o wpół do piątej po południu sąd w Debrznie ogłosił upadłość wdowy, która handlowała butami. Zażądała tego fabryka wyrobów z filcu ze Szczecina. Wysłała do Debrzna kapcie i nie dostała za nie 198 marek i 45 fenigów. Wdowa przyznała, że nie może zapłacić. [403](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HXSLQFGQF4RJEQXSCJRLQ5EA52G3RR27?issuepage=28) Nazwiska nie podajemy.
 
 ### Sześć i pół miliona za pociąg
 
@@ -1484,6 +1516,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1902** — Gazeta opisuje karę dla ucznia, który poszedł na nabożeństwo. [322](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7WU5E6B2PIX7Q2DMLXAT3KFG2SQYMCXY?issuepage=15)
 
+**XII 1902** — Nowe pensje nauczycieli i plan szkoły poza miastem. [407](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_299_164282/page/n4)
+
 **II 1903** — Dyfteryt. Seminarzystów wysłano do domów. [356](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_048_164141/page/n1)
 
 **II 1903** — Minister pozwala żydowskim uczniom opuszczać lekcje w święta. [324](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N4SYEHAZAMPHNLIQXLIQR5YP36W3GTCB?issuepage=2)
@@ -1493,6 +1527,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **V 1906** — Radni uchwalają budowę preparandy. [222](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592159/page/n1)
 
 **X 1906** — Radni chcą dać grunt pod kolej. [223](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592420/page/n1)
+
+**7 IX 1907** — Sąd wpisuje spółkę, która ma budować maszyny. [395](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E6FV2P2IHM2B5ASKPGB2JBYKJ3NUNNZO?issuepage=16)
 
 **XII 1909** — Miasto planuje kolej elektryczną do Lipki. [297](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_002_165027/page/n4)
 
@@ -1544,6 +1580,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **V 1914** — Plotka o ucieczce handlarza bydła. Hodowcy szukają swoich pieniędzy. [274](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_122_168671/page/n1)
 
+**4 VI 1914** — Sąd wykreśla firmę „Max Joseph”. [396](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FDCHTVQ2F3DHLUL3APPFCILJFYONNQII?issuepage=28)
+
 **1 X 1914** — Seminarium ma 50 lat. Przez wojnę święta nie ma. [275](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_251_168810/page/n5)
 
 **7 XII 1914** — W mieście gasną lampy na acetylen. [276](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_293_168852/page/n5)
@@ -1552,13 +1590,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **II 1915** — Wypalają się trzy domy przy rynku. [281](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_048_168923/page/n1)
 
+**28 VII 1916** — Krawcy zakładają spółdzielnię. [397](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PJEGRZBXH4JRF36JAX5XTPM5EYMUDRGR?issuepage=13)
+
 **V–VI 1919** — Projekt pokoju oddaje miasto Polsce, traktat zostawia je Niemcom. [104](https://www.digitale-sammlungen.de/de/view/bsb00042820?page=162)
 
 **18 X 1919** — W Toruniu rozbierają pomnik cesarza. Ma trafić do Debrzna. [325](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NS43NV4A736IG5MVUWOJ6A6QT3WSVKSS?issuepage=7)
 
+**VIII 1921** — Spółdzielnia handlowa z Człuchowa ma oddział w Debrznie. [399](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CPXG5HXVDMBG4TO5SOYF6Y4ON6PF5G26?issuepage=17)
+
 **1924** — Koniec seminarium. [75](https://www.schlochau.de/kreis-schlochau/staedte/pr-friedland)
 
 **12 IV 1925** — Kupiec Hirschfeld i jego syn giną w wypadku pod Człuchowem. [327](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EE4MVHZCD7EJHRGSKDMMGX4YOSP5RAMB?issuepage=6)
+
+**2 IX 1926** — Upadłość spółdzielni handlowej z Człuchowa. [402](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRCHNKO3YBHJE6UVKXXZPLMYBG35BXSE?issuepage=17)
+
+**21 XI 1929** — Upadłość z powodu niezapłaconych kapci. [403](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HXSLQFGQF4RJEQXSCJRLQ5EA52G3RR27?issuepage=28)
 
 **1930** — Rząd podaje parlamentowi koszt kolei. [105](https://www.digitale-sammlungen.de/de/view/bsb00000126?page=954) Linia nie powstanie. [75](https://www.schlochau.de/kreis-schlochau/staedte/pr-friedland)
 
@@ -3047,6 +3093,54 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 393. [„Der Gesellige”, Grudziądz, nr 160, 12 VII 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_160_260836/page/n2) · DE  
    Wiadomość z Debrzna z 10 lipca: 30 marek od cesarza na diamentowe wesele. — Odczyt ze skanu · XII 2026
+
+394. [Deutscher Reichsanzeiger, 17 XII 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SCJT5TF2ARGGLQ5Z6PVOAE5UTMLYULN3?issuepage=19) · DE  
+   S. 19, sąd w Debrznie, 7 XII 1904: spółka „Gebrüder Bergmann”, mistrz budowlany Adolf i inżynier Otto. — Odczyt ze skanu · XII 2026
+
+395. [Deutscher Reichsanzeiger, 17 IX 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E6FV2P2IHM2B5ASKPGB2JBYKJ3NUNNZO?issuepage=16) · DE  
+   S. 16, sąd w Debrznie, 7 IX 1907: spółka „Pr. Friedländer Maschinenbauanstalt, Eisengießerei und Kupferschmiede”, umowa z 7 VII 1907. — Odczyt ze skanu · XII 2026
+
+396. [Deutscher Reichsanzeiger, 11 VI 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FDCHTVQ2F3DHLUL3APPFCILJFYONNQII?issuepage=28) · DE  
+   S. 28, sąd w Debrznie, 4 VI 1914: firma Max Joseph wykreślona. — Odczyt ze skanu · XII 2026
+
+397. [Deutscher Reichsanzeiger, 10 VIII 1916](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PJEGRZBXH4JRF36JAX5XTPM5EYMUDRGR?issuepage=13) · DE  
+   S. 13, rejestr spółdzielni sądu w Debrznie, 4 VIII 1916: „Pr. Friedländer Schneidergenossenschaft”, statut z 28 VII 1916. — Odczyt ze skanu · XII 2026
+
+398. [Deutscher Reichsanzeiger, 4 IX 1916](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CRWM3366ZJJKJUMGCGOLQHBAXWLC4J7L?issuepage=17) · DE  
+   S. 17, rejestr spółdzielni sądu w Białym Borze: taka sama spółka krawców, statut z 7 VII 1916. — Odczyt ze skanu · XII 2026
+
+399. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 19 VIII 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CPXG5HXVDMBG4TO5SOYF6Y4ON6PF5G26?issuepage=17) · DE  
+   S. 17, rejestr spółdzielni sądu w Debrznie: oddział spółdzielni „Grenzmärkische Handelsgenossenschaft” z Człuchowa, statut z 19 III 1921. — Odczyt ze skanu · XII 2026
+
+400. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 1 VI 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IWKVWQBNNZV4OW6STM2EM2UPSIPOOJ6C?issuepage=35) · DE  
+   S. 35, sąd w Człuchowie, 29 V 1926: nadzór nad spółdzielnią, żeby uniknąć upadłości. — Odczyt ze skanu · XII 2026
+
+401. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 6 IX 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3XMM5GWZW6ESWX766G5SXJYWL3W437GS?issuepage=16) · DE  
+   S. 16, sąd w Człuchowie, 28 VIII 1926: nadzór uchylony na wniosek zarządu. — Odczyt ze skanu · XII 2026
+
+402. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 13 IX 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRCHNKO3YBHJE6UVKXXZPLMYBG35BXSE?issuepage=17) · DE  
+   S. 17, sąd w Człuchowie: 2 IX 1926 upadłość spółdzielni. — Odczyt ze skanu · XII 2026
+
+403. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 26 XI 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HXSLQFGQF4RJEQXSCJRLQ5EA52G3RR27?issuepage=28) · DE  
+   S. 28, sąd w Debrznie: 21 XI 1929 upadłość wdowy, która handlowała butami. Wniosek złożyła fabryka wyrobów z filcu ze Szczecina. — Odczyt ze skanu · XII 2026
+
+404. [Tägliche Rundschau, 3 VIII 1887](https://www.deutsche-digitale-bibliothek.de/newspaper/item/URC2LRHN2KWOOOJPF6FX4TQNXG3Q2ZUX?issuepage=6) · DE  
+   S. 6: zaręczyny Hugona Zandera z Babuscha. — Odczyt ze skanu · XII 2026
+
+405. [Deutscher Reichsanzeiger, 27 XI 1895](https://www.deutsche-digitale-bibliothek.de/newspaper/item/36J4UM4F6RNSRFTQ7HGJL2AIJZFWO3DD?issuepage=14) · DE  
+   S. 14: zarząd kasy pożyczkowej w Grunau, wśród członków Fengler z Babuscha. — Odczyt ze skanu · XII 2026
+
+406. [Heimat- und Kreiskalender für den Kreis Schlochau, 1932](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/139/) · DE  
+   Obraz 139: skład wydziału powiatowego, wśród członków Zander z Babuscha. — Odczyt ze skanu · XII 2026
+
+407. [„Die Presse”, Toruń, nr 299, 21 XII 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_299_164282/page/n4) · DE  
+   Wiadomość z Debrzna z 17 grudnia: nowe pensje nauczycieli i szkoła poza miastem — Odczyt ze skanu · XII 2026
+
+408. [„Die Presse”, Toruń, nr 117, 22 V 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_117_163953/page/n4) · DE  
+   Wiadomość z Debrzna z 20 maja: drugi egzamin nauczycielski w seminarium — Odczyt ze skanu · XII 2026
+
+409. [„Die Presse”, Toruń, nr 144, 22 VI 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_144_163995/page/n4) · DE  
+   Wiadomość z Debrzna z 17 czerwca: aptekę Böhmera kupił Mark — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
