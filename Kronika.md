@@ -352,9 +352,29 @@ Jesienią 1809 roku Dorothea Blankenfeld, córka mieszczanina z Debrzna, jecha
 
 W nocy z 26 na 27 listopada zabili ją na poczcie pod Augsburgiem ludzie, z którymi podróżowała. Zatrzymano ich przy bramie miasta. Dwoje skazano na śmierć. [117](https://www.digitale-sammlungen.de/de/view/bsb10396391?page=146) W 1811 roku gazeta w Monachium przypomniała, skąd była: „córka mieszczanina z Preußisch Friedland”. [116](https://www.digitale-sammlungen.de/de/view/bsb10506217?page=615) Czy piekarz Jacob Blankenfeldt był z jej rodziny, nie wiemy.
 
+### Spinki księdza i medale żołnierzy
+
+Wiosną 1809 roku ludzie w Prusach oddawali państwu srebro: łyżki, naparstki, stare monety. Katolicki ksiądz Holtz z Debrzna dał trzynaście monet i parę spinek do koszuli. Komisja mennicza w Chojnicach zważyła je i publicznie mu podziękowała. [302](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2B4EIPAM4DYJK6OKOCU7E5ET3GFEIUMH?issuepage=6)
+
+Sześć lat później w mieście stał batalion Landwehry, czyli wojska z ludzi powołanych na czas wojny. Żołnierzy, którzy byli na urlopie w okolicy, zebrano dzień wcześniej wieczorem. 9 stycznia 1815 roku przed południem batalion ustawił się jak na paradę. Przed kościołem czekał pastor Steinbrück. Przy biciu dzwonów wprowadził ich do środka i zaśpiewano „Chwal Pana”. Major von Czarnecki kazał rozdać medale za wojnę z Napoleonem z lat 1813 i 1814. [303](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5YYU6AYJWHZIWHGSPQRLTXYBYTNIIORZ?issuepage=9)
+
+Batalion ukląkł i jeszcze raz złożył przysięgę królowi. Pod wieczór oficerowie bawili się z mieszczanami i sąsiadami. [303](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5YYU6AYJWHZIWHGSPQRLTXYBYTNIIORZ?issuepage=9) Znamy to z listu człowieka, który trafił tu przypadkiem. Swojego nazwiska nie podał. Nazwisk żołnierzy też nie.
+
 ### Dokąd poszło sukno?
 
 Około 1819 roku w mieście wciąż tkano sukno i płótno. [82](https://www.digitale-sammlungen.de/de/view/bsb10429262?page=619) W 1835 roku pisano, że miasto dalej żyje z tkania, ale sprzedaż sukna bardzo spadła. [36](https://www.digitale-sammlungen.de/de/view/bsb10013868?page=406) W 1839 i 1858 roku tkanie wciąż wymieniano w opisach. [83](https://www.digitale-sammlungen.de/de/view/bsb10778574?page=665) [38](https://www.digitale-sammlungen.de/de/view/bsb10014359?page=956) W spisie telefonów z 1914 roku nie ma ani jednej fabryki sukna. [97](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n231/mode/1up) Kiedy stanął ostatni warsztat, nie wiemy.
+
+### Zaraz po pierwszej w nocy
+
+29 kwietnia 1822 roku, zaraz po pierwszej w nocy, zapaliło się w domu na tyłach podwórza. Ogień szedł bardzo szybko. Ludzi, którzy dopiero zasnęli, ledwo udało się dobudzić. Uciekali nadzy. Spłonęło dwanaście domów, a siedemdziesiąt osób straciło dach nad głową. Przepadły ubrania, chleb i ziarno na siew. Jednemu gospodarzowi spaliło się dziewiętnaście świń i osiem krów. [304](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YAFI4UMHLGICBCGGH26SAWMOV3QJRE5E?issuepage=9)
+
+Cztery dni później pastor Wilde poprosił o pomoc przez berlińską gazetę. Napisał, że miasto nie ma już z czego dawać, bo wszyscy są tu bardzo biedni. Podziękował dwóm ludziom, którzy pomogli od razu: landratowi Lessemu z Człuchowa i generałowi von Pelet ze [Starego Gronowa](https://adamzorib.github.io/stare-gronowo/#general). Generał dał pogorzelcom dwadzieścia tysięcy wypalonych cegieł. [304](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YAFI4UMHLGICBCGGH26SAWMOV3QJRE5E?issuepage=9)
+
+![Pastor Wilde prosi o pomoc](assets/u_pozar1822.webp)
+
+Apel po pożarze Debrzna w gazecie z 9 maja 1822 roku. [304](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YAFI4UMHLGICBCGGH26SAWMOV3QJRE5E?issuepage=9)
+
+W lipcu pastor dziękował za dary z daleka. Dar przysłał pułkownik von Ledebur z Münsteru, na zachodzie Niemiec, razem z oficerami i całym swoim pułkiem. Poczta przewoziła dary za darmo. [305](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OVFKLLT2KUAU22UDVQEDKTWS74WB3XCJ?issuepage=9) Ile razem zebrano, nie wiemy.
 
 ### Dwa zamówienia z Debrzna
 
@@ -386,9 +406,23 @@ W 1847 roku nauczyciel z Chojnic wydał po łacinie spis dzikich roślin z o
 
 W 1848 roku okolica wybrała do wspólnego niemieckiego parlamentu sędziego Martiny’ego z Debrzna. [87](https://www.digitale-sammlungen.de/de/view/bsb10487144?page=768) Rok później jego nazwisko wydrukowano pod konstytucją, którą ten parlament uchwalił. [88](https://www.digitale-sammlungen.de/de/view/bsb10518663?page=33) Konstytucja nie weszła w życie. A część wyborców już wcześniej żądała, żeby [poseł ustąpił](https://adamzorib.github.io/czluchow/#wyborcy1848).
 
+W grudniu 1849 roku Martiny pojechał do rodziców w Görlitz, żeby wydobrzeć po ciężkiej chorobie. Tam go aresztowano. Zarzucano mu zdradę stanu i zdradę kraju. Przez pierwsze trzy miesiące przesłuchano go tylko dwa razy. Około sześciuset ludzi z okolic Debrzna, dla których był sędzią, podpisało prośbę o jego zwolnienie. [306](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C236OS76F53JXFWQASEKFUH2ZWD3N2ZP?issuepage=2)
+
+Siedział dziewiętnaście miesięcy. 17 lipca 1851 roku stanął w Chojnicach przed sądem przysięgłych. Oskarżał go prokurator Simson, który sam był wcześniej posłem w tym samym parlamencie. Przysięgli jednogłośnie uznali, że Martiny jest niewinny. [307](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5PMIAKEYMATL7WSB2F7SDSD3XW54FR4I?issuepage=1) Jesienią dostał posadę sędziego, ale nie w Debrznie, tylko w Kaukehmen, w dzisiejszym obwodzie królewieckim. [308](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LHDUX24LTERAR7T2N5SABQQ7D5WHQ2WZ?issuepage=1) Potem był tam adwokatem i posłem do pruskiego sejmu. W 1869 roku gazeta z Królewca napisała, że władze długo karały go za politykę. [309](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4RRZVMTCOYVIPPVJPU5MZFGQGS5FJSKC?issuepage=6)
+
+### Brakuje 2220 talarów
+
+20 maja 1857 roku sąd w Królewcu skazał burmistrza Debrzna na trzy lata więzienia. W kasie brakowało 2220 talarów. Burmistrz Schlegel miał około sześćdziesięciu lat i rządził miastem od dawna. [310](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X7YCZJQDUJ7GV2PGU4NFGRRK5FSZLDN4?issuepage=5) Dla porównania: piętnaście lat później burmistrz zarabiał czterysta talarów rocznie. [89](https://www.digitale-sammlungen.de/de/view/bsb10937992?page=556) Co się stało z pieniędzmi, gazeta nie wyjaśniła.
+
 ### Dwudziestu baptystów
 
 Pod koniec 1861 roku mieszkało w Debrznie dwadzieścioro [baptystów](https://adamzorib.github.io/czarne/slownik.html#baptysci). Własnego zboru nie mieli. Statystyka zaliczyła ich do [zboru w Czarnem](https://adamzorib.github.io/czarne/miasto/#baptysci), który liczył 168 osób. W samym Czarnem było ich niewiele więcej, dwadzieścia siedem. [276](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103) Ich nazwisk nie znamy.
+
+### Jedna szkoła czy dwie?
+
+Przez około czterdzieści lat dzieci ewangelickie i katolickie chodziły w Debrznie do jednej szkoły. Miała sześć klas. Katolicki proboszcz poprosił w końcu o osobną. Urząd odmówił, ale minister w Berlinie się zgodził. [311](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RNYK7FY534UT7IY3RI26SHUYLWXLKKY4?issuepage=2) Podział wyznaczono na 1 kwietnia 1863 roku. [312](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UTL3MUB7ZKLC2GSWPNIMHI2X5XHOZAWW?issuepage=19)
+
+Pod koniec marca mówił o tym w pruskim sejmie poseł Diesterweg. Według niego przeciw byli magistrat, rada miejska i prawie wszyscy mieszczanie. Wielu katolików zapowiadało, że do osobnej szkoły dzieci nie pośle. [311](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RNYK7FY534UT7IY3RI26SHUYLWXLKKY4?issuepage=2) Gazety pomyliły miasto i jedna musiała to prostować. [312](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UTL3MUB7ZKLC2GSWPNIMHI2X5XHOZAWW?issuepage=19) Znamy tylko słowa posła, bo proboszcza nikt tam nie zacytował. Czy szkołę wtedy podzielono, nie wiemy.
 
 ### Szkoła dla nauczycieli
 
@@ -820,6 +854,20 @@ Karl Klöden, który przyjechał dwa lata później, widział pod miastem, na gr
 
 W 1816 roku w Debrznie mieszkało 96 Żydów. [74](https://www.digitale-sammlungen.de/de/view/bsb00097216?page=39) W 1871 roku było ich 272, najwięcej, ile znamy ze spisów. [30](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) Według jednego opracowania kilka lat później było ich nawet około 290. [73](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen) Potem ubywało. W 1905 roku było 168, a w 1910 już tylko 149. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) [34](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) W roku szkolnym 1893/94 religii żydowskiej w progimnazjum uczyli kantorzy, najpierw Brock, potem Rapp. [59](https://archive.org/details/kpbc.umk.pl.1767_Programm_des_vollberechtiger_1894_001_242986)
 
+### Gmina odpowiada w gazecie
+
+1 marca 1873 roku magistrat Debrzna rozmawiał o pieniądzach na nauczyciela religii dla żydowskich dzieci. Rada miejska była za tym, żeby miasto dopłaciło. [313](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YYN6DTRD3KNXZNDFWX5C63B4ACSHFHIO?issuepage=7) [314](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CUUIT7PAKNN5URUBEOAVZLOFBBVUG3LG?issuepage=7) Według gminy żydowskiej jeden z członków magistratu był przeciw. [313](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YYN6DTRD3KNXZNDFWX5C63B4ACSHFHIO?issuepage=7)
+
+Dziesięć dni później w dużej berlińskiej gazecie ukazało się płatne ogłoszenie: „Nowoczesny Haman w Pr. Friedland”. Podpisała je gmina żydowska z Debrzna. Haman to w Biblii człowiek, który chciał zgładzić Żydów. Gmina podała, co miał powiedzieć ten człowiek: że Żydzi są „tylko tolerowanym narodem”, że są „wyjęci spod prawa” i że „zaczynają nas wypierać”. [313](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YYN6DTRD3KNXZNDFWX5C63B4ACSHFHIO?issuepage=7)
+
+Takie słowa były wrogie i nieprawdziwe. Gmina odpowiedziała na nie przepisami. Edykt z 1812 roku nazwał Żydów obywatelami państwa pruskiego, a konstytucja dała wszystkim równe prawa. Przypomniała też ostatnią wojnę. Żydowscy żołnierze leżą po niej w obcej ziemi obok chrześcijańskich kolegów, a kobiety wciąż płaczą po synach i mężach. [313](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YYN6DTRD3KNXZNDFWX5C63B4ACSHFHIO?issuepage=7)
+
+![Gmina żydowska przypomina prawo](assets/u_haman1873b.webp)
+
+Koniec ogłoszenia gminy żydowskiej z Debrzna w gazecie z 11 marca 1873 roku. Przypomina edykt z 1812 roku i żołnierzy z ostatniej wojny. [313](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YYN6DTRD3KNXZNDFWX5C63B4ACSHFHIO?issuepage=7)
+
+22 marca ta sama gazeta wydrukowała odpowiedź magistratu. Według niej zacytowane słowa nie padły. [314](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CUUIT7PAKNN5URUBEOAVZLOFBBVUG3LG?issuepage=7) Nie napisał, jakie padły. Czy miasto dopłaciło, nie wiemy. W tym samym roku gmina szukała jednego człowieka na trzy posady, także do nauki religii. [91](https://www.digitale-sammlungen.de/de/view/bsb11033824?page=157)
+
 ### Szyby w czerwcu
 
 W nocy z 11 na 12 czerwca 1900 roku ktoś wybił kamieniami wiele szyb w synagodze. [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_136_260243) [45](https://www.digitale-sammlungen.de/de/view/bsb12042690?page=575) W Chojnicach trwały wtedy rozruchy. Po zabójstwie ucznia oskarżano tam Żydów o zbrodnię, której nie popełnili. Opowiadamy o tym w [kronice Człuchowa](https://adamzorib.github.io/czluchow/#zydzi). Najpewniej jedno wiąże się z drugim, ale gazeta tego nie napisała.
@@ -832,17 +880,31 @@ W nocy z 11 na 12 czerwca 1900 roku ktoś wybił kamieniami wiele szyb w syn
 
 Dwie notatki z gazet: wybite szyby w synagodze i poświęcenie nowej. [45](https://www.digitale-sammlungen.de/de/view/bsb12042690?page=575) [47](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513873)
 
+### Paul prosi o wolny dzień
+
+Paul Joseph miał piętnaście lat i uczył się w Debrznie na kupca. Tacy uczniowie musieli chodzić jeszcze do miejskiej szkoły dokształcającej. Za nieobecność groziła kara. Jesienią 1901 roku Paul poprosił burmistrza o zwolnienie z lekcji w drugi dzień żydowskiego Nowego Roku. Chciał iść na nabożeństwo. Burmistrz odmówił, a Paul na lekcję nie przyszedł. [315](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7WU5E6B2PIX7Q2DMLXAT3KFG2SQYMCXY?issuepage=15) Burmistrzem był najpewniej Berndt, ten sam, który rok wcześniej otwierał drzwi nowej synagogi.
+
+Sąd ukarał chłopca grzywną. Odwołanie nic nie dało. Sprawa trafiła aż do Berlina, ale i tamtejszy sąd uznał, że o wolnym dniu decyduje miasto. Gazeta opisała to w czerwcu 1902 roku. [315](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7WU5E6B2PIX7Q2DMLXAT3KFG2SQYMCXY?issuepage=15)
+
+Wtedy związek niemieckich Żydów poskarżył się ministrowi handlu. Minister przyznał mu rację. [316](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UGPQ6TBW4PXYUZMYIS7WEWDBARMFUT5I?issuepage=2) W lutym 1903 roku gazety podały nowe zarządzenie. Żydowscy uczniowie szkół dokształcających mogli w swoje święta zostać w domu, jeśli chcieli tego rodzice, opiekunowie albo mistrz. [317](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N4SYEHAZAMPHNLIQXLIQR5YP36W3GTCB?issuepage=2) [316](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UGPQ6TBW4PXYUZMYIS7WEWDBARMFUT5I?issuepage=2) Że zaczęło się od kary w Debrznie, wiemy z gazety antysemitów. Była tym oburzona. [316](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UGPQ6TBW4PXYUZMYIS7WEWDBARMFUT5I?issuepage=2) Co się potem działo z Paulem, nie wiemy.
+
 ### Listopad 1938
 
-W 1925 roku mieszkało tu jeszcze 118 Żydów. [70](https://de.wikipedia.org/wiki/Debrzno) W listopadzie 1938 roku zniszczono synagogę i sklepy. Kilku mężczyzn zabrano do obozu Sachsenhausen. W marcu 1940 roku wywieziono pozostałych, najpierw do Piły, potem dalej. [73](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen) Ich nazwisk nie znaleźliśmy. Stary cmentarz leżał między miastem a Dobrinem. [73](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen)
+W 1925 roku mieszkało tu jeszcze 118 Żydów. [70](https://de.wikipedia.org/wiki/Debrzno) W listopadzie 1938 roku zniszczono synagogę i sklepy. Kilku mężczyzn zabrano do obozu Sachsenhausen. W marcu 1940 roku wywieziono pozostałych, najpierw do Piły, potem dalej. [73](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen) Listy wywiezionych nie znaleźliśmy. Stary cmentarz leżał między miastem a Dobrinem. [73](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen)
 
-### Pięć osób
+Troje mieszkańców znamy z gazety dla Żydów, która wychodziła pod nadzorem władz. W lipcu 1939 roku podała, że Adolf i Johanna Lachotzke z Debrzna obchodzą srebrne wesele. [335](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZK27O44MO4AZVHNV3GQSVK4QWDCR7S34?issuepage=13) Najpewniej więc wciąż tu mieszkali, osiem miesięcy po zniszczeniu synagogi. W druku mają dopisane imiona Israel i Sara. Nie nosili ich wcześniej. Dopisywać je Żydom kazały wtedy władze.
+
+W październiku ta sama gazeta wymieniła Valerię Borchardt. 30 września skończyła siedemdziesiąt lat. Dawniej mieszkała w Debrznie, teraz w żydowskim domu starców w Szczecinie. [336](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VX2GU3L3UEWHTH4SJGTXYCSLJ5VDKR5P?issuepage=3) Co się stało z tymi trojgiem, nie wiemy.
+
+### Nazwiska, które znamy
 
 Znamy los kilku osób, które urodziły się w Debrznie i mieszkały potem w Berlinie. Siegfried Lewy miał sześćdziesiąt pięć lat, kiedy w listopadzie 1942 roku wywieziono go do Theresienstadt. W maju 1944 roku zabrano go do Auschwitz. [111](https://www.bundesarchiv.de/gedenkbuch/de1106545)
 
 Hans Leibholz urodził się tu w 1912 roku, a Liselott Leibholz w 1920. 12 stycznia 1943 roku wywieziono ich do Auschwitz tego samego dnia co matkę Hansa, Laurę. Laura pochodziła z Człuchowa. Hansa i Liselott zamordowano tam tego samego dnia, 22 lutego. [119](https://www.stolpersteine-berlin.de/de/danckelmannstr/44/hans-leibholz) [120](https://www.stolpersteine-berlin.de/de/danckelmannstr/44/lieselott-leibholz) [121](https://www.stolpersteine-berlin.de/en/danckelmannstr/44/laura-leibholz) Przed domem w Berlinie, gdzie mieszkali, leżą trzy kamienie z ich imionami. [122](https://www.berlin.de/aktuell/ausgaben/2011/dezember/suchanzeigen/artikel.223820.php)
 
 Max Rapp, rocznik 1900, trafił do Theresienstadt w sierpniu 1943 roku. Uznano go za zaginionego. [123](https://www.berlin.de/ba-lichtenberg/auf-einen-blick/freizeit/kultur/museum/wissenswertes/persoenlichkeiten/gedenkbuch/) Ta lista na pewno nie jest pełna.
+
+Dwa nazwiska znaleźliśmy w niemieckim dzienniku urzędowym. Flora Weiß, z domu Borchardt, urodziła się w Debrznie w 1892 roku. W lutym 1940 roku odebrano jej niemieckie obywatelstwo, razem z Salomonem Weiß, najpewniej mężem, i osiemnastoletnią Elisabeth, najpewniej córką. [337](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3GHJANFT5SFU3CPZ5UJEA374PLBVKIUX?issuepage=2) Fritz Schnell, rocznik 1898, mieszkał w Berlinie. 21 sierpnia 1942 roku gestapo ogłosiło, że państwo zabiera jego majątek. [338](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FRBEOZIIISYK4ZDPJPQYK3PCXH6F7TOX?issuepage=2) Co się z nimi stało, nie wiemy.
 
 ## 1918–1945 · Miasto pod granicą
 
@@ -854,9 +916,25 @@ W maju 1919 roku pokazano Niemcom projekt pokoju. Nowa granica miała biec na 
 
 28 czerwca podpisano traktat z inną granicą, dalej na wschód. [98](https://www.digitale-sammlungen.de/de/view/bsb00042820?page=162) Debrzno zostało w Niemczech. Śladu głosowania w mieście nie znaleźliśmy. Co ludzie tu o tym wiedzieli i co myśleli, też nie wiemy.
 
+### Pomnik, który miał tu trafić
+
+Toruń miał przejść do Polski. Na jego rynku stał pomnik cesarza Wilhelma. Niemieckie władze miasta postanowiły go zostawić, bo ufały, że toruńscy Polacy go nie ruszą. A jednak 18 października 1919 roku nagle zaczęto go rozbierać. Gazeta podała, dokąd ma trafić: do miasteczka, które zostaje w Niemczech, do Debrzna. [318](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NS43NV4A736IG5MVUWOJ6A6QT3WSVKSS?issuepage=7)
+
+Czy pomnik tu dojechał i gdzie stanął, nie wiemy.
+
 ### Obraza burmistrza
 
 Wiosną 1923 roku sąd w Pile skazał miejscowego lekarza na 60 tysięcy marek grzywny. Obraził burmistrza. Lekarz tłumaczył, że burmistrz dręczył go przy przydziale mieszkania. [109](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71101672) Pieniądz tracił wtedy w Niemczech wartość z dnia na dzień, więc nie wiemy, ile to było naprawdę.
+
+### Wielkanoc na szosie
+
+W Wielkanoc, 12 kwietnia 1925 roku, kupiec Hirschfeld z Debrzna jechał samochodem szosą z Berlina do Królewca. Koło Człuchowa auto zderzyło się z wozem piekarza z Okonka i przewróciło. Hirschfeld i jego żonaty syn zginęli na miejscu. [320](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EE4MVHZCD7EJHRGSKDMMGX4YOSP5RAMB?issuepage=6) Pięć innych osób z auta i dwie z wozu były ranne. [321](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SYTI6U3DVSPFW3C7GSO7P3MVOZYB52SO?issuepage=2)
+
+Rodzina miała sklep ze szkłem i porcelaną. Należał do Siegismunda Hirschfelda, najpewniej jednego z zabitych. Czy był to ojciec, czy syn, nie wiemy. Dwa tygodnie po wypadku sąd na prośbę jego żony wziął firmę pod nadzór, żeby uchronić ją przed bankructwem. [322](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CRIFDT445DEYQDPJRS6MOL4T6BLWFCN4?issuepage=30) Miesiąc później nadzór zniesiono. [323](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UZXJD254XHIQYRN22D4TJ6GDJLEM52OO?issuepage=28) Firma przetrwała. W 1928 roku jej właścicielką była wdowa Marie Hirschfeld. [324](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RUZ5FBH4TKP4TIVITXF2YF7PDSNEFTP4?issuepage=15)
+
+5 maja 1937 roku sąd wykreślił firmę Hirschfeldów. Tego samego dnia wpisał nową, Paula Nimza: szkło, porcelana i sprzęty kuchenne. [325](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZRLTWB57OUXOIY5YJTETSJXMHDWVIQK5?issuepage=25) [326](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5LNDKOCVVPRBVC47VZ5Z6VI6L7YNLLGO?issuepage=26) Czy Nimz przejął ten sam sklep i na jakich warunkach, nie wiemy.
+
+W maju 1925 roku gazeta podała, że spłonął hotel „Preußischer Hof”, razem z salą i sceną. Zostały mury. Trzy straże uratowały ludzi i dużą część rzeczy. [327](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VMN3FBF2HT6O7GXKNB2LXU6R5EIVQ5RG?issuepage=3) W hotelu o tej nazwie nocował w 1912 roku następca tronu.
 
 ### Dziewięcioro dzieci
 
@@ -878,7 +956,7 @@ Jezioro miejskie, zdjęcie z tego samego kalendarza. [101](https://www.digitale
 
 ### Sześć i pół miliona za pociąg
 
-Wielka stacja w Chojnicach była teraz w Polsce. [99](https://www.digitale-sammlungen.de/de/view/bsb00000126?page=954) W 1919 roku wytyczono w terenie własną linię, przez Debrzno z Lipki do [Biskupnicy](https://adamzorib.github.io/biskupnica/). Budowy zaniechano, bo czasy były ciężkie. [100](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74337251) W 1928 roku linia wciąż była w planach, a rok później trafiła do rządowego programu budowy kolei przy granicy. [51](https://www.digitale-sammlungen.de/de/view/bsb00000106?page=482) [52](https://www.digitale-sammlungen.de/de/view/bsb00000113?page=115) W 1930 roku posłowie w Berlinie dostali nowe wyliczenie: 24 kilometry, około 6,6 miliona marek. [99](https://www.digitale-sammlungen.de/de/view/bsb00000126?page=954) Znowu nic z tego nie wyszło. [71](https://www.schlochau.de/kreis-schlochau/staedte/pr-friedland)
+Wielka stacja w Chojnicach była teraz w Polsce. [99](https://www.digitale-sammlungen.de/de/view/bsb00000126?page=954) W 1919 roku wytyczono w terenie własną linię, przez Debrzno z Lipki do [Biskupnicy](https://adamzorib.github.io/biskupnica/). Budowy zaniechano, bo czasy były ciężkie. [100](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74337251) W sierpniu 1920 roku gazeta nazwała Debrzno zaniedbanym miastem. Miało ponad cztery tysiące mieszkańców, a do najbliższej stacji, w Lipce, było ponad godzinę drogi. [319](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OGU4EJXOC7TF2B7UEO4O2BSALRBDJVJP?issuepage=3) W 1928 roku linia wciąż była w planach, a rok później trafiła do rządowego programu budowy kolei przy granicy. [51](https://www.digitale-sammlungen.de/de/view/bsb00000106?page=482) [52](https://www.digitale-sammlungen.de/de/view/bsb00000113?page=115) W 1930 roku posłowie w Berlinie dostali nowe wyliczenie: 24 kilometry, około 6,6 miliona marek. [99](https://www.digitale-sammlungen.de/de/view/bsb00000126?page=954) Znowu nic z tego nie wyszło. [71](https://www.schlochau.de/kreis-schlochau/staedte/pr-friedland)
 
 ![Linia numer dziewięć](assets/kolej1930.webp)
 
@@ -886,7 +964,17 @@ Druk niemieckiego parlamentu o kolei Lipka–Debrzno–Biskupnica. [99](https:/
 
 ### Odczyt w strzelnicy
 
-21 kwietnia 1929 roku w nowej strzelnicy zebrał się Deutscher Ostbund. Był to związek, który chciał cofnąć nową granicę z Polską. Nauczyciel mówił o Gdańsku i „korytarzu”, czyli o polskim Pomorzu. Zebrani uchwalili też protest przeciw polskim szkołom w Niemczech. [108](https://archive.org/details/dlibra.bibliotekaelblaska.pl.19.14449605) Jak miasto głosowało w wyborach, nie wiemy. Nie znaleźliśmy też nazwiska burmistrza z lat 1933–1945. Ostatni, którego znamy, to doktor Stangneth z kalendarza na 1932 rok. [106](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/141/)
+21 kwietnia 1929 roku w nowej strzelnicy zebrał się Deutscher Ostbund. Był to związek, który chciał cofnąć nową granicę z Polską. Nauczyciel mówił o Gdańsku i „korytarzu”, czyli o polskim Pomorzu. Zebrani uchwalili też protest przeciw polskim szkołom w Niemczech. [108](https://archive.org/details/dlibra.bibliotekaelblaska.pl.19.14449605) Jak miasto głosowało w wyborach, nie wiemy. W kalendarzu na 1932 rok burmistrzem jest doktor Stangneth. [106](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/141/) W 1939 roku był nim Hermann Götze. [333](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UPIEFJRWH3WO655ZVTFSZRRYVZQDEIK5?issuepage=30) Kiedy się zmienili, nie wiemy.
+
+Latem 1933 roku, kilka miesięcy po dojściu Hitlera do władzy, w pruskim Kościele ewangelickim rządził państwowy komisarz. Rozwiązał wszystkie wybrane rady kościelne. W każdej prowincji wyznaczył swojego pełnomocnika. W naszej został nim superintendent Will z Debrzna. [329](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PKNUQITMFJA55IX4T2DR2EUGGDQFEEBV?issuepage=3) W grudniu 1919 roku gazeta podała, że przechodzi tu z Grudziądza na pierwszego pastora. [328](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NTH5HPC6B3GOPYKD5JQVOX2G4JWTBE6K?issuepage=5) Czy popierał nazistów i jak długo był pełnomocnikiem, nie wiemy.
+
+### Wełna z królika
+
+We wtorek 9 lutego 1937 roku, w ostatki, ogólnoniemieckie radio miało nadać o 22.20 audycję z Debrzna: „Karnawał na pograniczu”. [330](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DXIZZXUUGFG7AMIQPH67GV4TMP4AGPZG?issuepage=18) Znamy tylko program. Czego słuchacze naprawdę się dowiedzieli, nie wiemy.
+
+Wiosną tego samego roku założono w mieście spółdzielnię hodowli królików angorskich. Mają długą sierść, z której robi się wełnę. Spółdzielnia miała prowadzić hodowlę, przekazywać hodowcom młode króliki i zajmować się zbytem wełny. [331](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TEXJQHORRK25H3UPGHAT543X7VPGTB75?issuepage=27) Taką zagrodę planowano dla każdego powiatu na pograniczu. [332](https://www.deutsche-digitale-bibliothek.de/newspaper/item/77ZKJHJHK7T2QHEGYPY73GC76S4ANDQ2?issuepage=6) Gazetami kierowało wtedy państwo. Po dwóch latach spółdzielnię rozwiązano. Zamykali ją między innymi aptekarz Heinrich Spormann i burmistrz Hermann Götze. [333](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UPIEFJRWH3WO655ZVTFSZRRYVZQDEIK5?issuepage=30) To jedyny burmistrz z lat 1933–1945, którego nazwisko znamy. Dwadzieścia pięć lat później króliki wróciły do Debrzna, tym razem do ubojni. [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65745)
+
+W październiku 1938 roku gazeta podała, że w Debrznie budują fabrykę kazeiny, czyli białka z mleka. [334](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2UJMBYHG775JTIV4O24MKLH74BUD3Y3C?issuepage=14) Czy ją skończono, nie wiemy.
 
 ### Dom z czarną kuchnią
 
@@ -1164,13 +1252,25 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XI 1809** — Śmierć Dorothei Blankenfeld pod Augsburgiem. [117](https://www.digitale-sammlungen.de/de/view/bsb10396391?page=146)
 
+**9 I 1815** — Batalion Landwehry dostaje medale za wojnę z Napoleonem. [303](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5YYU6AYJWHZIWHGSPQRLTXYBYTNIIORZ?issuepage=9)
+
+**29 IV 1822** — Nocny pożar. Dwanaście domów, siedemdziesiąt osób bez dachu. [304](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YAFI4UMHLGICBCGGH26SAWMOV3QJRE5E?issuepage=9)
+
 **2 VI 1830** — Pożar. Sześć domów i pięćdziesiąt cztery stodoły. [39](https://www.digitale-sammlungen.de/de/view/bsb10502749?page=816)
 
+**17 VII 1851** — Przysięgli w Chojnicach uniewinniają sędziego Martiny’ego. [307](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5PMIAKEYMATL7WSB2F7SDSD3XW54FR4I?issuepage=1)
+
+**20 V 1857** — Burmistrz Schlegel skazany za brak pieniędzy w kasie. [310](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X7YCZJQDUJ7GV2PGU4NFGRRK5FSZLDN4?issuepage=5)
+
 **koniec 1861** — W mieście mieszka dwadzieścioro baptystów ze zboru w Czarnem. [276](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103)
+
+**1 IV 1863** — Zapowiedziany podział wspólnej szkoły. [312](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UTL3MUB7ZKLC2GSWPNIMHI2X5XHOZAWW?issuepage=19)
 
 **1 X 1864** — Seminarium nauczycielskie. [93](https://www.digitale-sammlungen.de/de/view/bsb10014936?page=229)
 
 **1 X 1872** — Miasto otwiera własną szkołę. [66](https://archive.org/details/kpbc.umk.pl.1786_Konigliches_Progymnasium_zu_1914_001_237042)
+
+**11 III 1873** — Gmina żydowska odpowiada w gazecie członkowi magistratu. [313](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YYN6DTRD3KNXZNDFWX5C63B4ACSHFHIO?issuepage=7)
 
 **IV 1885** — Pożar seminarium. [40](https://www.digitale-sammlungen.de/de/view/bsb11463860?page=136)
 
@@ -1229,6 +1329,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **17 IX 1900** — Manewry pod miastem, szkoły mają wolne. [243](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_220_260897/page/n4)
 
 **20 IX 1900** — Nowa synagoga. [47](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513873)
+
+**VI 1902** — Gazeta opisuje karę dla ucznia, który poszedł na nabożeństwo. [315](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7WU5E6B2PIX7Q2DMLXAT3KFG2SQYMCXY?issuepage=15)
+
+**II 1903** — Minister pozwala żydowskim uczniom opuszczać lekcje w święta. [317](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N4SYEHAZAMPHNLIQXLIQR5YP36W3GTCB?issuepage=2)
 
 **V 1906** — Radni uchwalają budowę preparandy. [215](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592159/page/n1)
 
@@ -1292,9 +1396,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **V–VI 1919** — Projekt pokoju oddaje miasto Polsce, traktat zostawia je Niemcom. [98](https://www.digitale-sammlungen.de/de/view/bsb00042820?page=162)
 
+**18 X 1919** — W Toruniu rozbierają pomnik cesarza. Ma trafić do Debrzna. [318](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NS43NV4A736IG5MVUWOJ6A6QT3WSVKSS?issuepage=7)
+
 **1924** — Koniec seminarium. [71](https://www.schlochau.de/kreis-schlochau/staedte/pr-friedland)
 
+**12 IV 1925** — Kupiec Hirschfeld i jego syn giną w wypadku pod Człuchowem. [320](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EE4MVHZCD7EJHRGSKDMMGX4YOSP5RAMB?issuepage=6)
+
 **1930** — Rząd podaje parlamentowi koszt kolei. [99](https://www.digitale-sammlungen.de/de/view/bsb00000126?page=954) Linia nie powstanie. [71](https://www.schlochau.de/kreis-schlochau/staedte/pr-friedland)
+
+**20 IV 1937** — Statut spółdzielni hodowli królików angorskich. [331](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TEXJQHORRK25H3UPGHAT543X7VPGTB75?issuepage=27)
 
 **XI 1938** — Zniszczenie synagogi. [73](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen)
 
@@ -1421,9 +1531,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Dorothea Blankenfeld** — córka mieszczanina, zamordowana w 1809 roku
 
+**Wilde** — pastor, prosił o pomoc po pożarze w 1822 roku
+
 **Thamm** — proboszcz usunięty z plebanii
 
 **Martiny** — sędzia, poseł do Frankfurtu
+
+**Schlegel** — burmistrz skazany w 1857 roku
 
 **Schultz** — pastor, pierwszy dyrektor seminarium
 
@@ -1441,6 +1555,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Walter** — rabin z Bydgoszczy
 
+**Paul Joseph** — uczeń kupiecki, 1901 rok
+
 **Konitzer** — proboszcz, nauczyciel religii
 
 **Ludwig Degener, Arthur Wenzel, Eugen Schmitt** — nauczyciele na froncie
@@ -1449,9 +1565,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Siegfried Lewy, Hans, Laura i Liselott Leibholz, Max Rapp** — ofiary Zagłady
 
+**Flora Weiß i Fritz Schnell** — urodzeni w Debrznie, prześladowani jako Żydzi
+
+**Adolf i Johanna Lachotzke, Valeria Borchardt** — żydowscy mieszkańcy, 1939 rok
+
 **Lütkehaus** — nauczyciel szkoły średniej, 1927 rok
 
 **Stangneth** — burmistrz w kalendarzach na lata 1927–1932
+
+**Heinrich Will** — pierwszy pastor, powołany w 1919 roku
+
+**Hermann Götze** — burmistrz w 1939 roku
 
 **Agnieszka Oller** — sekretarka, 1945 rok
 
@@ -2463,6 +2587,117 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 301. [„Der Gesellige”, Grudziądz, nr 251, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) · DE  
    Wiadomość z 23 października: sejmik odmawia pieniędzy na studnię w Debrznie — Odczyt ze skanu · XII 2026
+
+302. [Berlinische Nachrichten von Staats- und gelehrten Sachen, 20 V 1809](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2B4EIPAM4DYJK6OKOCU7E5ET3GFEIUMH?issuepage=6) · DE  
+   S. 6, wykaz srebra oddanego państwu i poświadczenie komisji menniczej z Chojnic dla księdza Holtza. — Odczyt ze skanu · XII 2026
+
+303. [Berlinische Nachrichten von Staats- und gelehrten Sachen, 26 I 1815](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5YYU6AYJWHZIWHGSPQRLTXYBYTNIIORZ?issuepage=9) · DE  
+   S. 9: list świadka o rozdaniu medali w Debrznie 9 I 1815. — Odczyt ze skanu · XII 2026
+
+304. [Berlinische Nachrichten von Staats- und gelehrten Sachen, 9 V 1822](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YAFI4UMHLGICBCGGH26SAWMOV3QJRE5E?issuepage=9) · DE  
+   S. 9: prośba pastora Wildego z 3 V o pomoc dla pogorzelców z Debrzna; dary landrata Lessego i generała von Peleta. — Odczyt ze skanu · XII 2026
+
+305. [Berlinische Nachrichten von Staats- und gelehrten Sachen, 1 VIII 1822](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OVFKLLT2KUAU22UDVQEDKTWS74WB3XCJ?issuepage=9) · DE  
+   S. 9: podziękowanie pastora Wildego z 24 VII za dary. — Odczyt ze skanu · XII 2026
+
+306. [National-Zeitung, 28 III 1850](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C236OS76F53JXFWQASEKFUH2ZWD3N2ZP?issuepage=2) · DE  
+   S. 2, wiadomość z Prus Zachodnich z 24 III: Martiny w więzieniu w Görlitz, prośba z około 600 podpisami. Gazeta liberalna, po jego stronie. — Odczyt ze skanu · XII 2026
+
+307. [Deutsche Allgemeine Zeitung, 26 VII 1851](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5PMIAKEYMATL7WSB2F7SDSD3XW54FR4I?issuepage=1) · DE  
+   S. 1, wiadomość z Chojnic z 22 VII: proces 17 VII 1851 i uniewinnienie. Za „National-Zeitung”. — Odczyt ze skanu · XII 2026
+
+308. [Justiz-Ministerialblatt, 14 XI 1851](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LHDUX24LTERAR7T2N5SABQQ7D5WHQ2WZ?issuepage=1) · DE  
+   S. 1, zmiany w sądach: Martiny z Debrzna sędzią w Kaukehmen. — Tekst rozpoznany maszynowo · XII 2026
+
+309. [Königsberger Hartungsche Zeitung, 8 I 1869](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4RRZVMTCOYVIPPVJPU5MZFGQGS5FJSKC?issuepage=6) · DE  
+   S. 6: przeniesienie adwokata Martiny’ego do Gdańska i jego droga od 1848 roku. Gazeta liberalna. — Odczyt ze skanu · XII 2026
+
+310. [Berlinische Nachrichten von Staats- und gelehrten Sachen, 4 VI 1857](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X7YCZJQDUJ7GV2PGU4NFGRRK5FSZLDN4?issuepage=5) · DE  
+   S. 5: wyrok w sprawie burmistrza Schlegla. — Odczyt ze skanu · XII 2026
+
+311. [Süddeutsche Zeitung, 27 III 1863](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RNYK7FY534UT7IY3RI26SHUYLWXLKKY4?issuepage=2) · DE  
+   S. 2: mowa posła Diesterwega w pruskim sejmie o szkole w Debrznie i odpowiedź ministra von Mühlera. — Odczyt ze skanu · XII 2026
+
+312. [Magdeburgische Zeitung, 25 III 1863](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UTL3MUB7ZKLC2GSWPNIMHI2X5XHOZAWW?issuepage=19) · DE  
+   S. 19, sprostowanie: chodzi o Debrzno, podział szkoły zapowiedziano na 1 IV. — Odczyt ze skanu · XII 2026
+
+313. [National-Zeitung, 11 III 1873](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YYN6DTRD3KNXZNDFWX5C63B4ACSHFHIO?issuepage=7) · DE  
+   S. 7, płatne ogłoszenie podpisane „Gmina żydowska w Pr. Friedland”. — Odczyt ze skanu · XII 2026
+
+314. [National-Zeitung, 22 III 1873](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CUUIT7PAKNN5URUBEOAVZLOFBBVUG3LG?issuepage=7) · DE  
+   S. 7, płatna odpowiedź magistratu Debrzna z 19 III. — Odczyt ze skanu · XII 2026
+
+315. [Berliner Morgen-Zeitung, 8 VI 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7WU5E6B2PIX7Q2DMLXAT3KFG2SQYMCXY?issuepage=15) · DE  
+   S. 15, kronika sądowa: sprawa Paula Josepha przed sądami trzech stopni. — Odczyt ze skanu · XII 2026
+
+316. [Staatsbürger-Zeitung, 20 II 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UGPQ6TBW4PXYUZMYIS7WEWDBARMFUT5I?issuepage=2) · DE  
+   S. 2: zarządzenie ministra handlu i jego przyczyna, kara dla ucznia z Debrzna. Gazeta antysemicka, zarządzeniu przeciwna. — Odczyt ze skanu · XII 2026
+
+317. [General-Anzeiger (Bonn), 23 II 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N4SYEHAZAMPHNLIQXLIQR5YP36W3GTCB?issuepage=2) · DE  
+   S. 2: to samo zarządzenie, bez wzmianki o Debrznie. — Tekst rozpoznany maszynowo · XII 2026
+
+318. [Der Tag, 19 X 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NS43NV4A736IG5MVUWOJ6A6QT3WSVKSS?issuepage=7) · DE  
+   S. 7, wiadomość z Torunia z 18 X: rozbiórka pomnika cesarza Wilhelma. — Odczyt ze skanu · XII 2026
+
+319. [Wöchentlicher Anzeiger für Teuchern, 10 VIII 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OGU4EJXOC7TF2B7UEO4O2BSALRBDJVJP?issuepage=3) · DE  
+   S. 3: „Zaniedbane miasto”, Debrzno bez kolei. — Tekst rozpoznany maszynowo · XII 2026
+
+320. [Hamburger Echo, 14 IV 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EE4MVHZCD7EJHRGSKDMMGX4YOSP5RAMB?issuepage=6) · DE  
+   S. 6, za „Berliner Tageblatt”: wypadek kupca Hirschfelda pod Człuchowem. — Odczyt ze skanu · XII 2026
+
+321. [Harburger Tageblatt, 14 IV 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SYTI6U3DVSPFW3C7GSO7P3MVOZYB52SO?issuepage=2) · DE  
+   S. 2: ten sam wypadek i liczba rannych. — Tekst rozpoznany maszynowo · XII 2026
+
+322. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 28 IV 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CRIFDT445DEYQDPJRS6MOL4T6BLWFCN4?issuepage=30) · DE  
+   S. 30, sąd w Debrznie, 25 IV: nadzór nad firmą zmarłego Siegismunda Hirschfelda. — Odczyt ze skanu · XII 2026
+
+323. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 9 VI 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UZXJD254XHIQYRN22D4TJ6GDJLEM52OO?issuepage=28) · DE  
+   S. 28, sąd w Debrznie, 29 V: koniec nadzoru, bo nikt nie złożył w terminie wniosku o ugodę. — Tekst rozpoznany maszynowo · XII 2026
+
+324. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 6 X 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RUZ5FBH4TKP4TIVITXF2YF7PDSNEFTP4?issuepage=15) · DE  
+   S. 15, rejestr handlowy, 27 IX: właścicielką firmy jest wdowa Marie Hirschfeld. — Odczyt ze skanu · XII 2026
+
+325. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 14 V 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZRLTWB57OUXOIY5YJTETSJXMHDWVIQK5?issuepage=25) · DE  
+   S. 25, rejestr handlowy, 5 V: firma Hirschfeldów wykreślona. — Odczyt ze skanu · XII 2026
+
+326. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 15 V 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5LNDKOCVVPRBVC47VZ5Z6VI6L7YNLLGO?issuepage=26) · DE  
+   S. 26, rejestr handlowy, 5 V: nowa firma Paula Nimza, szkło, porcelana i sprzęty kuchenne. — Odczyt ze skanu · XII 2026
+
+327. [Hallische Nachrichten, 16 V 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VMN3FBF2HT6O7GXKNB2LXU6R5EIVQ5RG?issuepage=3) · DE  
+   S. 3: pożar hotelu „Preußischer Hof”. — Tekst rozpoznany maszynowo · XII 2026
+
+328. [Der Tag, 16 XII 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NTH5HPC6B3GOPYKD5JQVOX2G4JWTBE6K?issuepage=5) · DE  
+   S. 5, zmiany na stanowiskach pastorów: Heinrich Will z Grudziądza pierwszym pastorem w Debrznie. — Odczyt ze skanu · XII 2026
+
+329. [Hamburger Tageblatt, 26 VI 1933](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PKNUQITMFJA55IX4T2DR2EUGGDQFEEBV?issuepage=3) · DE  
+   S. 3: zarządzenie komisarza do spraw Kościoła ewangelickiego i lista jego pełnomocników. Gazeta partii nazistowskiej. — Odczyt ze skanu · XII 2026
+
+330. [Ostfriesische Tageszeitung, 5 II 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DXIZZXUUGFG7AMIQPH67GV4TMP4AGPZG?issuepage=18) · DE  
+   S. 18, program radiowy na 9 II: „Karnawał na pograniczu”. Gazeta partii nazistowskiej. — Tekst rozpoznany maszynowo · XII 2026
+
+331. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 23 VI 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TEXJQHORRK25H3UPGHAT543X7VPGTB75?issuepage=27) · DE  
+   S. 27, rejestr spółdzielni, 19 VI: spółdzielnia hodowli królików angorskich w Debrznie. — Odczyt ze skanu · XII 2026
+
+332. [Die Glocke, 16 VI 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/77ZKJHJHK7T2QHEGYPY73GC76S4ANDQ2?issuepage=6) · DE  
+   S. 6: plan zagród z królikami w powiatach pogranicza. Prasa pod kontrolą państwa. — Tekst rozpoznany maszynowo · XII 2026
+
+333. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 22 VIII 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UPIEFJRWH3WO655ZVTFSZRRYVZQDEIK5?issuepage=30) · DE  
+   S. 30, rejestr spółdzielni, 12 VIII: rozwiązanie spółdzielni, wśród likwidatorów burmistrz Hermann Götze. — Odczyt ze skanu · XII 2026
+
+334. [Tremonia, 11 X 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2UJMBYHG775JTIV4O24MKLH74BUD3Y3C?issuepage=14) · DE  
+   S. 14: fabryki kazeiny w Niemczech i pięć w budowie. Prasa pod kontrolą państwa. — Tekst rozpoznany maszynowo · XII 2026
+
+335. [Jüdisches Nachrichtenblatt, 7 VII 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZK27O44MO4AZVHNV3GQSVK4QWDCR7S34?issuepage=13) · DE  
+   S. 13, kronika rodzinna: srebrne wesele Lachotzków z Debrzna. Gazeta dla Żydów, wydawana pod nadzorem władz. — Tekst rozpoznany maszynowo · XII 2026
+
+336. [Jüdisches Nachrichtenblatt, 6 X 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VX2GU3L3UEWHTH4SJGTXYCSLJ5VDKR5P?issuepage=3) · DE  
+   S. 3, kronika rodzinna: siedemdziesiąte urodziny Valerii Borchardt. Gazeta dla Żydów, wydawana pod nadzorem władz. — Tekst rozpoznany maszynowo · XII 2026
+
+337. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 16 II 1940](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3GHJANFT5SFU3CPZ5UJEA374PLBVKIUX?issuepage=2) · DE  
+   S. 2, lista osób pozbawionych obywatelstwa, poz. 163–165: rodzina Weiß. — Odczyt ze skanu · XII 2026
+
+338. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 27 VIII 1942](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FRBEOZIIISYK4ZDPJPQYK3PCXH6F7TOX?issuepage=2) · DE  
+   S. 2, ogłoszenie gestapo w Berlinie z 21 VIII o zabraniu majątku: Fritz Schnell. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
