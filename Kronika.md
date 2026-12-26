@@ -524,6 +524,10 @@ W styczniu 1891 roku śnieg zasypał drogi. Do Debrzna trudno było dojechać,
 
 Przed sądem stanął jednak on sam. Kierownik zeznał, że nic o tym nie wie. Sąd uznał, że Burchardt go obraził. Karano go już kiedyś za obrazę kolejarza. Dostał 60 marek kary, ponad dwa razy tyle, ile kosztowała lampa. [237](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_182_245752/page/n2)
 
+### Cieśla w sądzie
+
+W maju 1891 roku urzędowa gazeta podała skład nowego sądu rozjemczego w Człuchowie. Rozstrzygał on spory o renty dla starych i niezdolnych do pracy robotników. Zasiadali w nim ławnicy: dziesięciu od pracodawców i dziesięciu od ubezpieczonych. [344](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) Wśród ubezpieczonych był cieśla Johann Salchau z Debrzna. [344](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7)
+
 ### Nie ten nabój
 
 We wrześniu 1891 roku w Debrznie stały dwa bataliony piechoty. Jedzenie zdrożało, bo wojsko kupowało tu wielkie zapasy dla ludzi i koni. [235](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_204_245775/page/n2) Za to na rynku grała orkiestra i były tańce. 11 września za [Uniechowem](https://adamzorib.github.io/uniechow/) ćwiczyły piechota, artyleria i ułani. Zwłaszcza młodzież w Debrznie dostała od tego gorączki, żartowała gazeta. [236](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_214_245786/page/n1)
@@ -918,6 +922,8 @@ Max Rapp, rocznik 1900, trafił do Theresienstadt w sierpniu 1943 roku. Uznano
 
 Dwa nazwiska znaleźliśmy w niemieckim dzienniku urzędowym. Flora Weiß, z domu Borchardt, urodziła się w Debrznie w 1892 roku. W lutym 1940 roku odebrano jej niemieckie obywatelstwo, razem z Salomonem Weiß, najpewniej mężem, i osiemnastoletnią Elisabeth, najpewniej córką. [337](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3GHJANFT5SFU3CPZ5UJEA374PLBVKIUX?issuepage=2) Fritz Schnell, rocznik 1898, mieszkał w Berlinie. 21 sierpnia 1942 roku gestapo ogłosiło, że państwo zabiera jego majątek. [338](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FRBEOZIIISYK4ZDPJPQYK3PCXH6F7TOX?issuepage=2) Co się z nimi stało, nie wiemy.
 
+Sara Borchardt urodziła się w Debrznie 19 stycznia 1863 roku. Ostatnio mieszkała w Radinkendorf koło Beeskow. [345](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5ZUICO6BE7L6J4L5DPIJ4UIBYMER3HXN?issuepage=1) Gestapo przetrzymywało tam Żydów, których wypędzono z ich miejscowości. [347](https://www.uni-potsdam.de/de/juedische-friedhoefe/beeskow/geschichte-der-gemeinde) Na początku października 1942 roku wywieziono ją do Theresienstadt. Zmarła tam 17 października. Miała 79 lat. [346](https://www.holocaust.cz/en/database-of-victims/victim/6916-sara-borchardt/) Cztery dni później urzędowa gazeta wydrukowała listę Żydów, którym państwo zabierało cały majątek. Jest na niej Sara i jest Pauline Baum, [345](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5ZUICO6BE7L6J4L5DPIJ4UIBYMER3HXN?issuepage=1) czyli [Paula Baum z Nowej Wsi](https://adamzorib.github.io/nowa-wies/#baum1941). Czy Sara była krewną Flory Weiß, nie wiemy.
+
 ## 1918–1945 · Miasto pod granicą
 
 W maju 1919 roku miasto było na papierze po polskiej stronie. W czerwcu znów po niemieckiej. Przez następne dwadzieścia lat leżało niedaleko granicy i czekało na kolej. [98](https://www.digitale-sammlungen.de/de/view/bsb00042820?page=162) [99](https://www.digitale-sammlungen.de/de/view/bsb00000126?page=954)
@@ -1304,6 +1310,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **24 IV 1891** — Władze zamykają stary kościół katolicki. [239](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_097_245541/page/n2)
 
+**V 1891** — Cieśla Salchau jest ławnikiem w sądzie do spraw rent. [344](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7)
+
 **IX 1891** — Dwa bataliony w mieście. Wypadek z karabinem. [236](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_214_245786/page/n1)
 
 **VIII 1892** — Trzech uczniów seminarium nie może zdawać egzaminu. [299](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_192_245944/page/n1)
@@ -1429,6 +1437,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **25/26 VIII 1939** — W nocy odwołano atak na Polskę. Część wojska trzeba było zawrócić. [118](https://archive.org/details/heinz-guderian-erinnerungen-eines-soldaten-1960)
 
 **III 1940** — Wywiezienie ostatnich Żydów. [73](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen)
+
+**17 X 1942** — W getcie w Terezinie umiera Sara Borchardt, urodzona w Debrznie. [346](https://www.holocaust.cz/en/database-of-victims/victim/6916-sara-borchardt/)
 
 **24 II 1945** — Radzieckie natarcie. Miasto zajęto tego dnia albo wkrótce potem. [68](http://militera.lib.ru/h/zavialov_kalyadin/04.html) [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3440) [114](https://archive.org/details/sim_stars-and-stripes_1945-02-27_1_196)
 
@@ -1584,6 +1594,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Siegfried Lewy, Hans, Laura i Liselott Leibholz, Max Rapp** — ofiary Zagłady
 
 **Flora Weiß i Fritz Schnell** — urodzeni w Debrznie, prześladowani jako Żydzi
+
+**Sara Borchardt** — urodzona w Debrznie, prześladowana jako Żydówka
 
 **Adolf i Johanna Lachotzke, Valeria Borchardt** — żydowscy mieszkańcy, 1939 rok
 
@@ -2731,6 +2743,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 343. [Reichs-Post-Reuter, Altona, 28 VII 1767](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WJZXT7M7ZNKC3J5J2A42SNJGVSL4P4NG?issuepage=2) · DE  
    akt mniejszych miast Prus, dokończenie i spis pieczęci — Odczyt ze skanu · XII 2026
+
+344. [Deutscher Reichsanzeiger, 12 V 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) · DE  
+   S. 7: ławnicy sądu do spraw rent w Człuchowie, wśród nich cieśla Johann Salchau z Debrzna. — Odczyt ze skanu · XII 2026
+
+345. [Deutscher Reichsanzeiger, 21 X 1942](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5ZUICO6BE7L6J4L5DPIJ4UIBYMER3HXN?issuepage=1) · DE  
+   S. 1–2: lista 82 Żydów, którym państwo zabiera majątek. Nr 25: Sara Borchardt, ur. 19 I 1863 w Debrznie. — Odczyt ze skanu · XII 2026
+
+346. [Holocaust.cz, baza ofiar, Sara Borchardt](https://www.holocaust.cz/en/database-of-victims/victim/6916-sara-borchardt/) · EN  
+   ur. 19 I 1863, transport z Berlina do Terezina, zm. 17 X 1942; zachował się akt zgonu — Strona internetowa · XII 2026
+
+347. [Uniwersytet w Poczdamie, Żydzi w Beeskow](https://www.uni-potsdam.de/de/juedische-friedhoefe/beeskow/geschichte-der-gemeinde) · DE  
+   „żydowski dom pracy” w Radinkendorf, w którym gestapo od kwietnia 1940 roku przetrzymywało wypędzonych Żydów — Strona internetowa · XII 2026
 
 ## O opracowaniu
 
