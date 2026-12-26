@@ -1160,15 +1160,25 @@ We wrześniu 1944 roku w okręgu Debrzna było 92 francuskich jeńców. [118](
 
 ### Na własną rękę
 
-Na początku 1945 roku mieszkańcy uciekali na zachód „na łeb, na szyję” i „na własną rękę”. [75](https://www.schlochau.de/kreis-schlochau/staedte/pr-friedland) Rozkazu ewakuacji nie znaleźliśmy. Nie znaleźliśmy też relacji nikogo, kto wtedy stąd uciekał.
+Na początku 1945 roku mieszkańcy uciekali na zachód „na łeb, na szyję” i „na własną rękę”. [75](https://www.schlochau.de/kreis-schlochau/staedte/pr-friedland) 13 lutego rano kazano opuścić miasto. [413](https://archive.org/details/courage_202505) Samego rozkazu nie widzieliśmy. Nie znaleźliśmy też wspomnień żadnego mieszkańca, który stąd uciekał. Mamy za to dziennik kobiety, która zatrzymała się tu w drodze.
 
 Niemiecki Czerwony Krzyż wydał po wojnie listę zaginionych. Są na niej trzej mężczyźni z Debrzna, którzy służyli w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny. Dwaj uczyli w szkole średniej: Walter Dreger, 52 lata, i Carl Stappen, rocznik 1890. Ślad po obu urywa się w marcu 1945 roku w Szczecinku. Trzeci to szewc Hermann Krumrey, 58 lat. Zaginął w styczniu w Połczynie. [208](https://archive.org/details/vc-vermiss/page/n4)
+
+### Dziennik z cudzego domu
+
+Kobieta spod Bydgoszczy uciekała na zachód z małymi dziećmi i z rodziną męża. Jechali dużym wozem pod plandeką. 26 stycznia 1945 roku, w śnieżycy, dotarli do Debrzna. Zamieszkali u Willa, właściciela tartaku. Kobieta zapisywała, co się dzieje. Niemieckie pismo „Courage” wydrukowało ten dziennik po latach i podpisało: Anita M. [413](https://archive.org/details/courage_202505)
+
+29 stycznia po południu w mieście zaczęła się strzelanina. Było widać pożary. Następnego dnia około ósmej do domu weszli dwaj radzieccy żołnierze. Jeden podciągnął Anicie rękaw i zabrał jej zegarek. Potem przez cały dzień ulicą szło wojsko: konie, wozy, działa i czołgi. Żołnierze wchodzili do domu, przewracali wszystko i brali, co chcieli. Zabrali też konie. Rodzinie nic nie zrobili. „Głaszczą dzieci, biorą je na ręce”, zapisała Anita. [413](https://archive.org/details/courage_202505)
+
+31 stycznia około dziewiątej znów padły strzały. Anita wyjrzała przez okno i zobaczyła niemieckich żołnierzy. Powiedzieli jej, że właśnie przyjechała dywizja z Kurlandii, czyli z zachodniej Łotwy. [413](https://archive.org/details/courage_202505) O powrocie Niemców pisze też polska gazeta z 1970 roku. Według niej 30 stycznia w tych stronach była radziecka kawaleria, a 31 stycznia ruszyło niemieckie przeciwnatarcie. Gazeta wymienia 32. dywizję piechoty i odzyskanie Debrzna. [150](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Dzień później rektor Giese opowiedział, co się stało w mieście. Byli zabici. Tuż obok zniszczono dwa domy. Ilu ludzi zginęło i kim byli, dziennik nie mówi. [413](https://archive.org/details/courage_202505)
+
+Przez następne dwa tygodnie front stał blisko. Urząd wydawał zaświadczenia na mięso, chleb i mleko, a masła nie było. 13 lutego rano rodzina usłyszała, że Rosjanie przełamali front i trzeba wyjechać z Debrzna. Zabrali ją żołnierze, którzy wieźli amunicję do [Barkowa](https://adamzorib.github.io/barkowo/). Trzy dni później Anita wróciła na rowerze, bo szukała woźnicy. W mieście nie było prawie nikogo. „To martwe miasto jest wstrząsające”, zapisała. [413](https://archive.org/details/courage_202505) Dalszy ciąg jej drogi jest na stronie [Luty 1945](https://adamzorib.github.io/czarne/luty-1945.html).
 
 ### Czterdzieści minut
 
 20 lutego 1945 roku front stał już pod miastem. [73](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) [72](http://militera.lib.ru/h/zavialov_kalyadin/04.html) Po niemieckiej stronie walczyły między innymi dwie jednostki SS. [72](http://militera.lib.ru/h/zavialov_kalyadin/04.html) 24 lutego Rosjanie strzelali z dział przez czterdzieści minut. Potem ruszyli. Jednym z punktów, z których zaczęli, był folwark Babusch pod miastem. Wkrótce zajęli miasto. [72](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
 
-Niemiecka Wikipedia, za książką z 1974 roku, podaje inną datę, 20 lutego. Pisze też, że Rosjanie wchodzili tu już 29 stycznia i zostali odparci. [74](https://de.wikipedia.org/wiki/Debrzno) O odbiciu miasta przez Niemców pisała także polska gazeta w 1970 roku. [150](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Trzymamy się 24 lutego. Tego dnia ruszyło radzieckie natarcie, a miasto zajęto wkrótce potem. [72](http://militera.lib.ru/h/zavialov_kalyadin/04.html) Ten sam dzień podaje polska gazeta z 1985 roku. [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3440) Opracowanie domu kultury pisze o 26 lutego. [186](https://stowdeb.pl/historia-debrzna/)
+Niemiecka Wikipedia, za książką z 1974 roku, podaje inną datę, 20 lutego. Pisze też, że Rosjanie wchodzili tu już 29 stycznia i zostali odparci. [74](https://de.wikipedia.org/wiki/Debrzno) To samo wynika z dziennika Anity M., pisanego na miejscu. [413](https://archive.org/details/courage_202505) O odbiciu miasta przez Niemców pisała także polska gazeta w 1970 roku. [150](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Trzymamy się 24 lutego. Tego dnia ruszyło radzieckie natarcie, a miasto zajęto wkrótce potem. [72](http://militera.lib.ru/h/zavialov_kalyadin/04.html) Ten sam dzień podaje polska gazeta z 1985 roku. [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3440) Opracowanie domu kultury pisze o 26 lutego. [186](https://stowdeb.pl/historia-debrzna/)
 
 Jest jeszcze depesza z Moskwy z 26 lutego. Podaje, że miasto zajęto „wczoraj”, czyli 25 lutego. [120](https://archive.org/details/sim_stars-and-stripes_1945-02-27_1_196) Miasto padło więc najpewniej 24 albo 25 lutego.
 
@@ -1180,7 +1190,7 @@ Opracowanie domu kultury tłumaczy to jednym radzieckim działem. Stało na wzg�
 
 ### Kto podpalił?
 
-Nie wiemy. Jest niemiecki meldunek wojskowy z 14 lutego 1945 roku. Według niego Rosjanie, gdy pierwszy raz weszli do miasta w końcu stycznia, rozstrzelali tu i we wsi Ziskau większość mężczyzn, a domy obrabowali i podpalili. Strzelali do uciekających kobiet i dzieci. Meldunek pisze też o gwałtach. [139](https://pl.wikipedia.org/wiki/Debrzno) To papier jednej z walczących armii. Znamy go tylko z cytatu w Wikipedii, wziętego z książki rosyjskiego autora.
+Nie wiemy. Jest niemiecki meldunek wojskowy z 14 lutego 1945 roku. Według niego Rosjanie, gdy pierwszy raz weszli do miasta w końcu stycznia, rozstrzelali tu i we wsi Ziskau większość mężczyzn, a domy obrabowali i podpalili. Strzelali do uciekających kobiet i dzieci. Meldunek pisze też o gwałtach. [139](https://pl.wikipedia.org/wiki/Debrzno) To papier jednej z walczących armii. Znamy go tylko z cytatu w Wikipedii, wziętego z książki rosyjskiego autora. W dzienniku Anity M. z tych samych dni są pożary, rabunki, zabici i dwa zniszczone domy. O rozstrzelaniu większości mężczyzn Anita nie pisze. Siedziała jednak w domu i widziała tylko kawałek miasta. [413](https://archive.org/details/courage_202505)
 
 ### Trzydzieści jeden lat
 
@@ -1638,6 +1648,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **6 III 1943** — Do Auschwitz wywieziono Ericha Grossa, kupca z Debrzna. [360](https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/stolpersteine/artikel.179613.php)
 
+**29–31 I 1945** — Radzieckie wojsko wchodzi do miasta. 31 stycznia wracają Niemcy. [413](https://archive.org/details/courage_202505) [74](https://de.wikipedia.org/wiki/Debrzno)
+
+**13 II 1945** — Kazano opuścić miasto. [413](https://archive.org/details/courage_202505)
+
 **24 II 1945** — Radzieckie natarcie. Miasto zajęto tego dnia albo wkrótce potem. [72](http://militera.lib.ru/h/zavialov_kalyadin/04.html) [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3440) [120](https://archive.org/details/sim_stars-and-stripes_1945-02-27_1_196)
 
 **27 II 1945** — Śmierć proboszcza Hundriesera. [173](https://czasopisma.uksw.edu.pl/index.php/s/article/download/12376/10695/23338)
@@ -1823,6 +1837,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Hermann Götze** — burmistrz w 1939 roku
 
+**Anita M.** — uciekinierka spod Bydgoszczy, autorka dziennika z 1945 roku
+
 **Agnieszka Oller** — sekretarka, 1945 rok
 
 **Tadeusz Tyczyński** — pierwszy naczelnik poczty
@@ -1925,7 +1941,7 @@ Am 11. September 1697 brannte die Stadt bis auf drei Häuser ab. [18](https://ww
 
 Einwohner: 2981 im Jahr 1867, 3865 im Jahr 1910. [33](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) [37](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Seit 1946 heißt die Stadt Debrzno. [145](https://monitorpolski.gov.pl/M1946143000001.pdf#page=6)
 
-Über die Flucht 1945 und die 1940 verschleppten Juden wissen wir fast nichts. Berichte, Fotos und Briefe sind willkommen.
+Über die Flucht der Einwohner 1945 und die 1940 verschleppten Juden wissen wir fast nichts. Aus der Stadt kennen wir nur das Tagebuch einer durchziehenden Frau, Anita M. [413](https://archive.org/details/courage_202505) Berichte, Fotos und Briefe sind willkommen.
 
 ## Źródła i opracowania
 
@@ -3166,6 +3182,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 412. [Informationsblätter, pismo niemieckich organizacji żydowskich, 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZJF3N7GT2GUSWHFOIAUD6HB2CQSVTZF?issuepage=22) · DE  
    S. 22: podział żydowskiego związku pomocy z siedzibą w Pile, ważny od 24 września 1937 roku. Pr. Friedland jest wśród gmin, które przechodzą do związku pomorskiego. — Odczyt ze skanu · XII 2026
+
+413. [„Courage. Aktuelle Frauenzeitung”, zeszyt specjalny 3, Alltag im 2. Weltkrieg, Berlin, około 1980 roku](https://archive.org/details/courage_202505) · DE  
+   S. 34–38 (plik courage_sh03): dziennik podpisany Anita M., wpisy z Debrzna od 26 stycznia do 16 lutego 1945 roku. Strony 35–37 obejrzane na skanie, reszta z tekstu cyfrowego. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
