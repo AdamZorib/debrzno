@@ -414,7 +414,7 @@ W 1872 roku burmistrz dostawał czterysta talarów rocznie, dwaj policjanci st
 
 W 1877 roku katoliccy chłopcy z miejskiej szkoły przestali przychodzić na poranną modlitwę. Śpiewano na niej ze szkolnego śpiewnika, a teksty czytano z książki do nabożeństwa. Nauczyciel Hayn napisał, że „strajkowali”. Popierał ich proboszcz Konitzer. [90](https://www.digitale-sammlungen.de/de/view/bsb11350203?page=371) Państwo pruskie walczyło wtedy z Kościołem katolickim. Znamy tylko relację Hayna, a on stał po drugiej stronie sporu.
 
-Dziesięć lat później w miejskiej szkole uczyło się 465 dzieci. Uczyło ich pięciu mężczyzn, jedna kobieta, Marie Bonin, i rektor. Rektor Max Droysen był z nich najmłodszy. Gdy się rodził, Heinrich Eggert był już od siedemnastu lat po seminarium. [189](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n89/mode/1up) Eggert odszedł na emeryturę 1 października 1894 roku. Przepracował w tej szkole pięćdziesiąt jeden lat bez przerwy. [223](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_232_247771/page/n5)
+Dziesięć lat później w miejskiej szkole uczyło się 465 dzieci. Uczyło ich pięciu mężczyzn, jedna kobieta, Marie Bonin, i rektor. Rektor Max Droysen był z nich najmłodszy. Gdy się rodził, Heinrich Eggert był już od siedemnastu lat po seminarium. [189](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n89/mode/1up) Eggert odszedł na emeryturę 1 października 1894 roku. Przepracował w tej szkole pięćdziesiąt jeden lat bez przerwy. [223](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_232_247771/page/n5) Miasto nadało mu honorowe obywatelstwo. Zmarł 16 grudnia 1899 roku. [241](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_298_259543/page/n4)
 
 ### Najmniejszy pierwszoklasista
 
@@ -526,9 +526,25 @@ W październiku 1898 roku mieszczanin Behrendt orał swoje pole i trafił na 
 
 Tej samej jesieni kupcy z Debrzna postanowili, że nie będą już dawać prezentów na Boże Narodzenie. Kto złamie słowo, zapłaci trzysta marek. W stowarzyszeniu kupców zobowiązali się do tego wszyscy oprócz jednego. [229](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_242_259303/page/n1) Kim był ten jeden, gazeta nie napisała. Najpewniej chodziło o prezenty dla klientów.
 
+### Ogień w stolarni
+
+16 grudnia 1899 roku wieczorem zapalił się dom stolarza Penninga przy Töpferstraße, czyli ulicy Garncarskiej. Spłonął razem ze stolarnią parową i z zabudowaniami obu sąsiadów. [241](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_298_259543/page/n4)
+
+### Ciemne święta
+
+Na początku lipca 1899 roku rada zamówiła w Królewcu nowe oświetlenie. Lampy miał zasilać gaz, acetylen. Umówiono się z firmą Schilling i Gutzeit, że wszystko będzie gotowe do 1 października. Ziemię pod gazownię miasto dało za darmo. [239](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_157_259402/page/n4) We wrześniu firma dopiero starała się o zgodę na budowę. [53](https://www.digitale-sammlungen.de/de/view/bsb12028964?page=363) Jeszcze przed końcem roku lampy zapłonęły. Cieszono się nimi kilka tygodni. Około Bożego Narodzenia zgasły. W pierwszy dzień świąt także w domach trzeba było postawić na stole „starą kochaną lampę naftową”. [240](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_304_259550/page/n4)
+
+Zabrakło karbidu, z którego robi się ten gaz. Do domów światło wróciło 9 stycznia 1900 roku. Ulice czekały dłużej, razem dwadzieścia pięć dni. [244](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513407/page/n0)
+
 ### Wybuch u fryzjera
 
-We wrześniu 1899 roku firma z Królewca dopiero starała się o zgodę na gazownię. Gaz miał oświetlać miasto. [53](https://www.digitale-sammlungen.de/de/view/bsb12028964?page=363) Pół roku później rury już działały. Pewien robotnik zostawił otwarty odpływ wody na rurze pod ziemią. Gaz zebrał się pod podłogą u Ernsta Zierotha, fryzjera i technika dentystycznego. 30 marca 1900 roku rano weszła tam z lampą jego żona. Wybuch rozbił cały zakład. Podrzucił ją do góry. Straciła przytomność, ale nic jej się nie stało. Męża wyrzuciło z łóżka w sąsiednim pokoju. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_078_260177)
+Rury z gazem szły pod ulicami. Pewien robotnik zostawił otwarty odpływ wody na rurze pod ziemią. Gaz zebrał się pod podłogą u Ernsta Zierotha, fryzjera i technika dentystycznego. 30 marca 1900 roku rano weszła tam z lampą jego żona. Wybuch rozbił cały zakład. Podrzucił ją do góry. Straciła przytomność, ale nic jej się nie stało. Męża wyrzuciło z łóżka w sąsiednim pokoju. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_078_260177)
+
+### Zegar w progimnazjum
+
+17 września 1900 roku półtora kilometra od Debrzna ćwiczyło wojsko. Świeciło słońce, grzmiały armaty, a ludzie tłumnie szli patrzeć. Takiego widowiska nie było tu od lat. Seminarium, szkoła ćwiczeń i szkoła dla dziewcząt odwołały lekcje. Wolne miały też dzieci ze [Słupi](https://adamzorib.github.io/slupia/) i [Strzeczony](https://adamzorib.github.io/strzeczona/). [242](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_220_260897/page/n4)
+
+Tylko w progimnazjum uczono jak co dzień, rano i po południu. Zegar tykał tam spokojnie dalej, zakpił ktoś w liście do gazety. Uczniowie siedzieli „przykuci do ławek”, a myślami byli przy armatach. Rodzice byli oburzeni, napisał. [242](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_220_260897/page/n4)
 
 ### Kolej, której nie było
 
@@ -548,7 +564,7 @@ Profesor Henneke posłał do tej szkoły własnych synów. Joseph zdał egzamin 
 
 ### Telefon numer dwa jest na stacji
 
-W 1914 roku centrala w Debrznie obsługiwała także stację kolejową w Lipce. Numer drugi miała tam ekspedycja towarowa. Hotelarz Freyer z rynku miał siódemkę, a lekarz Ferchland ósemkę. Magistrat z policją dostał dopiero numer 44. Na liście jest też miejski wodociąg. [97](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n231/mode/1up) Był nowy. Miejskie opracowanie podaje, że wieżę ciśnień postawiono w 1908 roku, a kanalizację otwarto 28 maja 1910 roku. [179](https://stowdeb.pl/historia-debrzna/)
+W 1914 roku centrala w Debrznie obsługiwała także stację kolejową w Lipce. Numer drugi miała tam ekspedycja towarowa. Hotelarz Freyer z rynku miał siódemkę, a lekarz Ferchland ósemkę. Magistrat z policją dostał dopiero numer 44. Na liście jest też miejski wodociąg. [97](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n231/mode/1up) Był nowy. Miejskie opracowanie podaje, że wieżę ciśnień postawiono w 1908 roku, a kanalizację otwarto 28 maja 1910 roku. [179](https://stowdeb.pl/historia-debrzna/) Pierwsze kanały kładziono jednak już w 1899 roku, na wielu ulicach. W 1900 roku miała przyjść kolej na północną stronę rynku i ulicę Sądową. [243](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_085_260184/page/n1)
 
 ### Za słona zupa i sen nad oborą
 
@@ -974,7 +990,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 1898** — Kupcy postanawiają nie dawać prezentów. [229](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_242_259303/page/n1)
 
+**4 VII 1899** — Rada zamawia oświetlenie gazem. [239](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_157_259402/page/n4)
+
+**16 XII 1899** — Pali się stolarnia parowa Penninga. Umiera Heinrich Eggert. [241](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_298_259543/page/n4)
+
+**ok. 25 XII 1899** — Gasną nowe latarnie. [240](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_304_259550/page/n4)
+
+**ok. 19 I 1900** — Po dwudziestu pięciu dniach znowu świecą latarnie. [244](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513407/page/n0)
+
 **30 III 1900** — Wybuch gazu u fryzjera. [48](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_078_260177)
+
+**17 IX 1900** — Manewry pod miastem, szkoły mają wolne. [242](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_220_260897/page/n4)
 
 **20 IX 1900** — Nowa synagoga. [47](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513873)
 
@@ -1968,6 +1994,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 238. [„Der Gesellige”, Grudziądz, nr 97, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_097_245541/page/n2) · DE  
    Wiadomość z Debrzna z 26 kwietnia: kościół katolicki zamknięty — Odczyt ze skanu · XII 2026
+
+239. [„Der Gesellige”, Grudziądz, nr 157, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_157_259402/page/n4) · DE  
+   Wiadomość z Debrzna z 5 lipca: rada zamawia oświetlenie acetylenowe — Odczyt ze skanu · XII 2026
+
+240. [„Der Gesellige”, Grudziądz, nr 304, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_304_259550/page/n4) · DE  
+   Wiadomość z Debrzna z 27 grudnia: latarnie zgasły — Odczyt ze skanu · XII 2026
+
+241. [„Der Gesellige”, Grudziądz, nr 298, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_298_259543/page/n4) · DE  
+   Wiadomość z Debrzna z 17 grudnia: pożar u Penninga i śmierć Heinricha Eggerta — Odczyt ze skanu · XII 2026
+
+242. [„Der Gesellige”, Grudziądz, nr 220, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_220_260897/page/n4) · DE  
+   List czytelnika z Debrzna z 17 września: manewry i lekcje w progimnazjum — Odczyt ze skanu · XII 2026
+
+243. [„Der Gesellige”, Grudziądz, nr 85, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_085_260184/page/n1) · DE  
+   Wiadomość z Debrzna z 9 kwietnia: kanalizacja — Odczyt ze skanu · XII 2026
+
+244. [„Thorner Zeitung”, 23 stycznia 1900](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513407/page/n0) · DE  
+   Wiadomość z Debrzna z 19 stycznia: ulice znowu oświetlone — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
