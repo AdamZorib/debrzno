@@ -506,6 +506,16 @@ Kilka dni później musiała to odwołać. Dwóch nie zdało. Pozostałych dwudz
 
 Przez kilka lat naradzano się w Debrznie, gdzie postawić rzeźnię. W grudniu 1895 roku wybrano ogród farbiarza Gehrkego. Miasto miało za niego zapłacić pięć tysięcy marek, a budowa miała ruszyć wiosną. [220](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_300_257640/page/n5)
 
+### Brakowało jednego papieru
+
+W marcu 1896 roku sąd w Inowrocławiu wezwał Hinza, wyrobnika z Debrzna. Wyrobnik to robotnik najmowany na dni. Chodziło o milionowy spadek po panu Kautzu. Hinz miał pokazać dokumenty, że coś mu się należy. Rodzina miała wszystkie papiery oprócz jednego świadectwa ślubu. [287](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_066_257570/page/n1) Gazeta dodała, że takie samo prawo do spadku mają ludzie ze [Strzeczony](https://adamzorib.github.io/strzeczona/#spadek1896). [287](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_066_257570/page/n1)
+
+Już w lutym do spadku zgłosiły się 94 osoby z różnych stron Niemiec. Przez salę sądową przebiegł wtedy nagle czarny kot. Kilka starych kobiet zawołało: „Stary Kautz”. Gazeta słyszała, że majątek dostanie najpewniej tylko państwo. [288](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_034_257459/page/n5) Jesienią sąd odmówił wszystkim, którzy nazywali się Kautz. Zmarły był w tej rodzinie tylko adoptowany. [289](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_239_257802/page/n4) Co sąd odpowiedział Hinzowi, nie wiemy.
+
+![„Millionen-Erbschafts-Sache”](assets/u_kautz1896c.webp)
+
+Po polsku: sprawa milionowego spadku. Odpowiedź sądu z jesieni 1896 roku. [289](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_239_257802/page/n4)
+
 ### Mur, którego nie wolno było rozebrać
 
 Około 1898 roku magistrat chciał rozebrać ostatnie resztki średniowiecznego muru po zachodniej stronie miasta. Władze odmówiły. Napisały, że to jedyna pamiątka po średniowieczu, i kazały miastu o mur dbać. [54](https://www.digitale-sammlungen.de/de/view/bsb12021498?page=346) W lutym 1898 roku zaczęto go naprawiać. [179](https://stowdeb.pl/historia-debrzna/) Dzięki temu mur stoi do dziś.
@@ -1149,6 +1159,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **X 1895** — Gazeta gubi słowo „nie” przy wyniku egzaminu. [222](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_249_257555/page/n5)
 
 **XII 1895** — Wybrano miejsce pod rzeźnię. [220](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_300_257640/page/n5)
+
+**III 1896** — Sąd wzywa wyrobnika Hinza w sprawie milionowego spadku. [287](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_066_257570/page/n1)
 
 **17 VI 1897** — Poświęcenie nowego kościoła katolickiego. [188](https://debrzno-salezjanie.pl/historia-dziela/)
 
@@ -2360,6 +2372,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 286. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
    S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 2: Pr. Friedland razem z „Abbauschule Pr. Friedland”, oba wyznania („par.”), siedem posad nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
+
+287. [„Der Gesellige”, Grudziądz, nr 66, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_066_257570/page/n1) · DE  
+   Wiadomość z Debrzna z 16 marca: sąd wzywa wyrobnika Hinza w sprawie spadku po Kautzu — Odczyt ze skanu · XII 2026
+
+288. [„Der Gesellige”, Grudziądz, nr 34, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_034_257459/page/n5) · DE  
+   Wiadomość z Inowrocławia z 6 lutego: pierwszy termin w sprawie spadku — Odczyt ze skanu · XII 2026
+
+289. [„Der Gesellige”, Grudziądz, nr 239, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_239_257802/page/n4) · DE  
+   Wiadomość z Inowrocławia z 8 października: odpowiedź sądu dla osób o nazwisku Kautz — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
