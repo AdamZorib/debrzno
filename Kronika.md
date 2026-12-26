@@ -914,11 +914,17 @@ Wtedy związek niemieckich Żydów poskarżył się ministrowi handlu. Minister 
 
 ### Listopad 1938
 
-W 1925 roku mieszkało tu jeszcze 118 Żydów. [70](https://de.wikipedia.org/wiki/Debrzno) W listopadzie 1938 roku zniszczono synagogę i sklepy. Kilku mężczyzn zabrano do obozu Sachsenhausen. W marcu 1940 roku wywieziono pozostałych, najpierw do Piły, potem dalej. [73](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen) Listy wywiezionych nie znaleźliśmy. Stary cmentarz leżał między miastem a Dobrinem. [73](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen)
+W 1925 roku mieszkało tu jeszcze 118 Żydów. [70](https://de.wikipedia.org/wiki/Debrzno) W listopadzie 1938 roku zniszczono synagogę i sklepy. Kilku mężczyzn zabrano do obozu Sachsenhausen. Na początku 1940 roku wywieziono pozostałych, najpierw do Piły, potem dalej. Jedno opracowanie podaje marzec. [73](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen) Według zestawienia z kwietnia 1940 roku Żydów z całej rejencji zebrano w Pile już 21 lutego. 11 marca 165 osób wywieziono stamtąd do obozu przejściowego w Poznaniu. [351](https://www.statistik-des-holocaust.de/list_ger_brb_schneidemuehl.html) Listy ludzi zabranych z Debrzna nie znaleźliśmy. Stary cmentarz leżał między miastem a Dobrinem. [73](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen)
 
 Troje mieszkańców znamy z gazety dla Żydów, która wychodziła pod nadzorem władz. W lipcu 1939 roku podała, że Adolf i Johanna Lachotzke z Debrzna obchodzą srebrne wesele. [335](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZK27O44MO4AZVHNV3GQSVK4QWDCR7S34?issuepage=13) Najpewniej więc wciąż tu mieszkali, osiem miesięcy po zniszczeniu synagogi. W druku mają dopisane imiona Israel i Sara. Nie nosili ich wcześniej. Dopisywać je Żydom kazały wtedy władze.
 
-W październiku ta sama gazeta wymieniła Valerię Borchardt. 30 września skończyła siedemdziesiąt lat. Dawniej mieszkała w Debrznie, teraz w żydowskim domu starców w Szczecinie. [336](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VX2GU3L3UEWHTH4SJGTXYCSLJ5VDKR5P?issuepage=3) Co się stało z tymi trojgiem, nie wiemy.
+W październiku ta sama gazeta wymieniła Valerię Borchardt. 30 września skończyła siedemdziesiąt lat. Dawniej mieszkała w Debrznie, teraz w żydowskim domu starców w Szczecinie. [336](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VX2GU3L3UEWHTH4SJGTXYCSLJ5VDKR5P?issuepage=3) Co się stało z Lachotzkami, nie wiemy. O Valerii piszemy niżej.
+
+### Pod Lublin
+
+W lutym 1940 roku niemiecka policja wywiozła Żydów ze Szczecina i okolic pod Lublin. Na liście jest Valeria Borchardt ze Szczecina, urodzona we wrześniu 1869 roku. To najpewniej ta sama kobieta, której w gazecie składano życzenia. Zgadzają się imię, nazwisko, rok i miasto, a innej Valerii Borchardt na liście nie ma. Nie zgadza się dzień urodzin: gazeta podaje 30 września, [336](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VX2GU3L3UEWHTH4SJGTXYCSLJ5VDKR5P?issuepage=3) lista 23. Valeria trafiła do getta w Głusku. Zmarła tam 20 listopada 1941 roku. Miała 72 lata. [352](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html)
+
+Tym samym transportem wywieziono troje ludzi urodzonych w Debrznie. Hedwig Freud z domu Kann była wdową z Wolina i miała 62 lata. Rosalia Goldemann, sześćdziesięcioletnia, mieszkała w Szczecinie. Lothar Nathan był ogrodnikiem. Miał osiemnaście lat. Rok później Hedwig i Lothar byli w getcie w Piaskach, a Rosalia w Bełżycach. Co stało się z nimi potem, lista nie mówi. [352](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html)
 
 ### Nazwiska, które znamy
 
@@ -931,6 +937,14 @@ Max Rapp, rocznik 1900, trafił do Theresienstadt w sierpniu 1943 roku. Uznano
 Dwa nazwiska znaleźliśmy w niemieckim dzienniku urzędowym. Flora Weiß, z domu Borchardt, urodziła się w Debrznie w 1892 roku. W lutym 1940 roku odebrano jej niemieckie obywatelstwo, razem z Salomonem Weiß, najpewniej mężem, i osiemnastoletnią Elisabeth, najpewniej córką. [337](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3GHJANFT5SFU3CPZ5UJEA374PLBVKIUX?issuepage=2) Fritz Schnell, rocznik 1898, mieszkał w Berlinie. 21 sierpnia 1942 roku gestapo ogłosiło, że państwo zabiera jego majątek. [338](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FRBEOZIIISYK4ZDPJPQYK3PCXH6F7TOX?issuepage=2) Co się z nimi stało, nie wiemy.
 
 Sara Borchardt urodziła się w Debrznie 19 stycznia 1863 roku. Ostatnio mieszkała w Radinkendorf koło Beeskow. [345](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5ZUICO6BE7L6J4L5DPIJ4UIBYMER3HXN?issuepage=1) Gestapo przetrzymywało tam Żydów, których wypędzono z ich miejscowości. [347](https://www.uni-potsdam.de/de/juedische-friedhoefe/beeskow/geschichte-der-gemeinde) Na początku października 1942 roku wywieziono ją do Theresienstadt. Zmarła tam 17 października. Miała 79 lat. [346](https://www.holocaust.cz/en/database-of-victims/victim/6916-sara-borchardt/) Cztery dni później urzędowa gazeta wydrukowała listę Żydów, którym państwo zabierało cały majątek. Jest na niej Sara i jest Pauline Baum, [345](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5ZUICO6BE7L6J4L5DPIJ4UIBYMER3HXN?issuepage=1) czyli [Paula Baum z Nowej Wsi](https://adamzorib.github.io/nowa-wies/#baum1941). Czy Sara była krewną Flory Weiß, nie wiemy.
+
+### Wydany na ulicy
+
+Erich Gross urodził się w Debrznie w 1894 roku. Miał tu hurtownię, sklep spożywczy i fabrykę likierów. W 1936 roku wyjechał do Berlina, bo prześladowano go jako Żyda. Tam zmuszono go do pracy. Od listopada 1942 roku się ukrywał. Ktoś rozpoznał go na ulicy i wydał. 6 marca 1943 roku wywieziono go do Auschwitz, a potem do obozu w Sangershausen. Według świadków zginął w marcu 1945 roku, kiedy więźniów pędzono z obozu nad Bałtyk. Jego żona Gertrud przeżyła w ukryciu. [353](https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/stolpersteine/artikel.179613.php)
+
+Theodor Gross, też kupiec, był o rok starszy. Po pogromie w listopadzie 1938 roku trzymano go sześć tygodni w obozie Sachsenhausen. W październiku 1941 roku wywieziono go z Berlina do getta w Łodzi. 24 maja 1942 roku zamordowano go w Chełmnie nad Nerem. [354](https://www.stolpersteine-berlin.de/de/havelstrasse/1/theodor-gross) Bertha Jonass z domu Gross, urodzona w grudniu 1894 roku, była w tym samym transporcie do Auschwitz co Erich. Tam ją zamordowano. [355](https://www.stolpersteine-berlin.de/de/dresdener-strasse/19/bertha-jonass) Czy ci troje byli rodziną, nie wiemy.
+
+Rahel Segall z domu Neumann urodziła się w Debrznie w 1875 roku. W lipcu 1942 roku wywieziono ją z Berlina do getta w Terezinie, a 16 maja 1944 roku do Auschwitz i tam zamordowano. Jej męża Johannesa zamordowano w Treblince 19 września 1942 roku. [356](https://www.stolpersteine-berlin.de/de/sybelstr/35/rahel-segall)
 
 ## 1918–1945 · Miasto pod granicą
 
@@ -1446,9 +1460,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **25/26 VIII 1939** — W nocy odwołano atak na Polskę. Część wojska trzeba było zawrócić. [118](https://archive.org/details/heinz-guderian-erinnerungen-eines-soldaten-1960)
 
-**III 1940** — Wywiezienie ostatnich Żydów. [73](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen)
+**13 II 1940** — Ze Szczecina pod Lublin wywieziono Valerię Borchardt, dawną mieszkankę Debrzna. [352](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html)
+
+**21 II 1940** — W Pile zebrano Żydów z całej rejencji. Dla Debrzna jedno opracowanie podaje marzec. [351](https://www.statistik-des-holocaust.de/list_ger_brb_schneidemuehl.html) [73](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen)
+
+**20 XI 1941** — Valeria Borchardt umiera w getcie w Głusku. [352](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html)
 
 **17 X 1942** — W getcie w Terezinie umiera Sara Borchardt, urodzona w Debrznie. [346](https://www.holocaust.cz/en/database-of-victims/victim/6916-sara-borchardt/)
+
+**6 III 1943** — Do Auschwitz wywieziono Ericha Grossa, kupca z Debrzna. [353](https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/stolpersteine/artikel.179613.php)
 
 **24 II 1945** — Radzieckie natarcie. Miasto zajęto tego dnia albo wkrótce potem. [68](http://militera.lib.ru/h/zavialov_kalyadin/04.html) [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3440) [114](https://archive.org/details/sim_stars-and-stripes_1945-02-27_1_196)
 
@@ -1606,6 +1626,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Flora Weiß i Fritz Schnell** — urodzeni w Debrznie, prześladowani jako Żydzi
 
 **Sara Borchardt** — urodzona w Debrznie, prześladowana jako Żydówka
+
+**Erich i Theodor Grossowie, Bertha Jonass, Rahel Segall** — urodzeni w Debrznie, ofiary Zagłady
+
+**Valeria Borchardt, Hedwig Freud, Rosalia Goldemann, Lothar Nathan** — wywiezieni w 1940 roku ze Szczecina pod Lublin
 
 **Adolf i Johanna Lachotzke, Valeria Borchardt** — żydowscy mieszkańcy, 1939 rok
 
@@ -2774,6 +2798,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 350. [„Die Presse”, Toruń, nr 135, 12 VI 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_135_163707/page/n4) · DE  
    Wiadomość z 8 czerwca: pieniądze ministra i miasta na mur — Odczyt ze skanu · XII 2026
+
+351. [Statistik des Holocaust, rejencja pilska 1940](https://www.statistik-des-holocaust.de/list_ger_brb_schneidemuehl.html) · DE  
+   zestawienie z 9 kwietnia 1940 roku o ludziach zebranych w Pile i listy wyjazdów z obozu Główna w Poznaniu — Odczyt ze skanu · XII 2026
+
+352. [Lista wywiezionych ze Szczecina pod Lublin, 1940–1942](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html) · DE  
+   poz. 109, 245, 288 i 735: Valeria Borchardt, Hedwig Freud, Rosalia Goldemann, Lothar Nathan; spis zmarłych z listopada 1941 roku — Odczyt ze skanu · XII 2026
+
+353. [Urząd dzielnicy Charlottenburg-Wilmersdorf, Erich Gross](https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/stolpersteine/artikel.179613.php) · DE  
+   kupiec z Debrzna, ur. 1894; życie w ukryciu, Auschwitz, Sangershausen — Strona internetowa · XII 2026
+
+354. [Kamienie pamięci w Berlinie, Theodor Gross](https://www.stolpersteine-berlin.de/de/havelstrasse/1/theodor-gross) · DE  
+   kupiec, ur. 1893 w Debrznie; Sachsenhausen, Łódź, Chełmno — Strona internetowa · XII 2026
+
+355. [Kamienie pamięci w Berlinie, Bertha Jonass](https://www.stolpersteine-berlin.de/de/dresdener-strasse/19/bertha-jonass) · DE  
+   z domu Gross, ur. 1894 w Debrznie, wywieziona do Auschwitz — Strona internetowa · XII 2026
+
+356. [Kamienie pamięci w Berlinie, Rahel Segall](https://www.stolpersteine-berlin.de/de/sybelstr/35/rahel-segall) · DE  
+   z domu Neumann, ur. 1875 w Debrznie; Theresienstadt, Auschwitz — Strona internetowa · XII 2026
 
 ## O opracowaniu
 
