@@ -532,6 +532,12 @@ Gazeta porównała ceny. Za 50 fenigów były pytanie i odpowiedź od razu. Tel
 
 W październiku 1898 roku mieszczanin Behrendt orał swoje pole i trafił na urnę. Były w niej kości i popiół. Pękła, kiedy wyjmował ją z ziemi. [232](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) Z jakich czasów pochodziła, gazeta nie napisała.
 
+W maju 1911 roku gazeta napisała o następnych urnach. Na wzgórzach nad jeziorem miejskim znaleźli je chłopcy podczas zabawy. Urny były dobrze zachowane. I one się rozpadły, kiedy wyjmowano je z ziemi. Gazeta pisała, że takie rzeczy trafiały się tam już wcześniej. Przed laty odkryto na tych wzgórzach grób obłożony kamiennymi płytami. [279](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_121_166219/page/n5)
+
+![„Mehrere guterhaltene Urnen”](assets/u_urny1911.webp)
+
+Po polsku: kilka dobrze zachowanych urn. Pr. Friedland to dawna nazwa Debrzna. [279](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_121_166219/page/n5)
+
 ### Koniec z prezentami
 
 Tej samej jesieni kupcy z Debrzna postanowili, że nie będą już dawać prezentów na Boże Narodzenie. Kto złamie słowo, zapłaci trzysta marek. W stowarzyszeniu kupców zobowiązali się do tego wszyscy oprócz jednego. [230](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_242_259303/page/n1) Kim był ten jeden, gazeta nie napisała. Najpewniej chodziło o prezenty dla klientów.
@@ -570,6 +576,8 @@ Tylko w progimnazjum uczono jak co dzień, rano i po południu. Zegar tykał t
 
 Od grudnia 1861 roku codzienny dyliżans z Człuchowa jeździł nową szosą. [86](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=318) Pociągi miasto ominęły. Najbliższa stacja była w Lipce, wtedy Linde. [71](https://www.schlochau.de/kreis-schlochau/staedte/pr-friedland) W samym Debrznie działał tylko jej punkt towarowy, bez torów. Zamknięto go 15 maja 1896 roku, bo miał za mały ruch. [50](https://www.digitale-sammlungen.de/de/view/bsb11788168?page=171) W 1900 roku miasto poprosiło sejm o linię z Człuchowa przez Debrzno do Lipki. Sejm przekazał prośbę rządowi „jako materiał”. [49](https://archive.org/details/pbc.gda.pl.X_533_2_1900_nr97) Miasto próbowało jeszcze przez trzydzieści lat. W październiku 1906 roku radni złożyli obietnicę. Jeżeli powstanie kolej z Lipki przez Debrzno do Biskupnicy, miasto odda za darmo potrzebną ziemię w swoich granicach. Kupi też akcje, najwyżej za 60 000 marek. [216](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592420/page/n1)
 
+W grudniu 1911 roku gazeta podała nową uchwałę radnych. Miasto chciało zapłacić za ziemię pod tory do Lipki i kupić akcje za 170 000 marek. To prawie trzy razy więcej niż pięć lat wcześniej. Radni postawili warunek: powiat da 75 000, prowincja 125 000, a państwo 250 000 marek. Cała budowa nie mogła kosztować więcej niż 620 000 marek. [283](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_293_166455/page/n4) Tej kolei nigdy nie zbudowano. [71](https://www.schlochau.de/kreis-schlochau/staedte/pr-friedland)
+
 ### Tytuł od rządu Brazylii
 
 Reinhold Nickse, syn lekarza, urodził się w Debrznie 18 lipca 1846 roku. Zdał maturę w Szczecinku, został inżynierem i wyjechał do Brazylii. Tamtejszy rząd dał mu tytuł doktora. Umarł 4 września 1903 roku w Maceió. [204](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n42) Co tam budował, nie wiemy.
@@ -586,6 +594,46 @@ Profesor Henneke posłał do tej szkoły własnych synów. Joseph zdał egzamin 
 
 W 1914 roku centrala w Debrznie obsługiwała także stację kolejową w Lipce. Numer drugi miała tam ekspedycja towarowa. Hotelarz Freyer z rynku miał siódemkę, a lekarz Ferchland ósemkę. Magistrat z policją dostał dopiero numer 44. Na liście jest też miejski wodociąg. [97](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n231/mode/1up) Był nowy. Miejskie opracowanie podaje, że wieżę ciśnień postawiono w 1908 roku, a kanalizację otwarto 28 maja 1910 roku. [179](https://stowdeb.pl/historia-debrzna/) Pierwsze kanały kładziono jednak już w 1899 roku, na wielu ulicach. W 1900 roku miała przyjść kolej na północną stronę rynku i ulicę Sądową. [244](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_085_260184/page/n1)
 
+### Zakaz palenia
+
+W kwietniu 1911 roku gazeta wydrukowała nowy przepis z Debrzna. Kto nie miał szesnastu lat, nie mógł palić na ulicach i placach. Zakaz objął też wszystkich uczniów w rzemiośle i handlu, bez względu na wiek. Bez rodziców albo opiekunów nie wolno im było także wchodzić do gospód, cukierni i restauracji. [277](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_087_166183/page/n1)
+
+![Kto nie może palić na ulicy](assets/u_tyton1911.webp)
+
+Przepis z Debrzna w gazecie z Torunia. [277](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_087_166183/page/n1)
+
+Kara wynosiła do 9 marek. Tyle samo groziło właścicielowi lokalu, który wpuścił młodszych niż szesnaście lat albo coś im podał. [277](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_087_166183/page/n1) Czy kogoś ukarano, nie wiemy.
+
+### Debrzno wygrywa przeciąganie liny
+
+W niedzielę 18 czerwca 1911 roku miasto było pięknie ozdobione. Zjechały się towarzystwa gimnastyczne z dziewięciu innych miejscowości, między innymi z [Człuchowa](https://adamzorib.github.io/czluchow/), [Czarnego](https://adamzorib.github.io/czarne/miasto/), [Przechlewa](https://adamzorib.github.io/przechlewo/) i Chojnic. Był to ich 26. zjazd. [280](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_146_166244/page/n5)
+
+O drugiej po południu pięciuset gimnastyków poszło w pochodzie do ogrodu seminarium. Grała orkiestra szkoły wojskowej ze Szczecinka. Potem były pokazy i koncert. O siódmej ogłoszono wyniki. Zawody miały dwa stopnie. W pierwszym wygrał Petkewitz z Człuchowa, w drugim Lüdtke z Chojnic. W przeciąganiu liny wygrała drużyna z Debrzna. Wieczorem puszczono fajerwerki, a o dziewiątej wszyscy wrócili w pochodzie do miasta. [280](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_146_166244/page/n5)
+
+![„Festzug von 500 Turnern”](assets/u_zjazd1911.webp)
+
+Po polsku: pochód pięciuset gimnastyków. To środek długiej wiadomości. [280](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_146_166244/page/n5)
+
+### Pożar w czasie jarmarku
+
+W czwartek 28 września 1911 roku około piątej po południu zapaliło się u szewca Gollnicka przy Poststraße. Ogień zaczął się podobno w budynku dla zwierząt. Wiatr przeniósł go na dom i dom spłonął całkiem. Na dole mieszkał handlarz Westphal. Był wtedy z żoną na jarmarku w [Człuchowie](https://adamzorib.github.io/czluchow/). [281](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_230_166386/page/n5)
+
+Zajęły się też dwa domy obok, fryzjera Großera i kupca Maszkowskiego. Kiedy pisano wiadomość do gazety, pierwszy już spłonął, a drugi jeszcze się palił. [281](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_230_166386/page/n5)
+
+### Kornik po suchym lecie
+
+Lato 1911 roku było bardzo suche. Jesienią w lasach koło Debrzna rozmnożył się kornik, chrząszcz, który żyje pod korą drzew. Szkody były duże. Walczyły z nim urzędy leśne i prywatni właściciele lasów. Gazeta tłumaczyła, że kornikowi pomogła susza. [282](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_255_166411/page/n4)
+
+### Kury i wino
+
+Na początku grudnia 1911 roku gazeta opowiedziała zabawną historię z Debrzna. Pewien hodowca chciał sprawdzić, czy od wina kury lepiej się niosą. Żonie nic nie powiedział. Części kur dawał chleb zamoczony w winie, a reszcie zwykłą paszę.
+
+Po kilku dniach zostawił otwarte naczynie z winem. Rano żona weszła do kurnika. Wszystkie ptaki leżały na ziemi jak martwe. Myślała, że zachorowały, i zaczęła je zabijać, żeby uratować chociaż coś na obiad. Zabierała się już za koguta, kiedy przyszedł mąż i zrozumiał, co się stało. Kury były pijane. Te, które przeżyły, następnego dnia wytrzeźwiały. Więcej jaj od tego nie było. [284](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_285_166447/page/n8) Nazwiska hodowcy gazeta nie podała. Może to prawda, a może żart.
+
+### Jedna maszyna do trawy i zboża
+
+Pod koniec grudnia 1911 roku gazeta napisała o fabryce maszyn Markowskiego z Debrzna. Zbudowała maszynę, która kosiła i trawę, i zboże. Chroniły ją dwa niemieckie patenty. [285](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_302_166464/page/n9)
+
 ### Za słona zupa i sen nad oborą
 
 Uczniowie dużo się ruszali. Zimą na niektórych lekcjach gimnastyki była ślizgawka na jeziorze. [61](https://archive.org/details/kpbc.umk.pl.1778_Preusich_Friedland_Konigliches_Progymnasium_zu_1906_001_243529) W 1906 roku szkoła kupiła łódź. [62](https://archive.org/details/kpbc.umk.pl.1780_Preusich_Friedland_Konigliches_Progymnasium_zu_1907_001_243531) Latem 1911 roku chłopcy ścigali się w wodzie na 225 metrów. Najlepszy płynął pięć minut. [64](https://archive.org/details/kpbc.umk.pl.1784_Konigliches_Progymnasium_zu_1912_001_237039)
@@ -596,11 +644,15 @@ W marcu 1912 roku ośmiu uczniów progimnazjum zdawało egzamin końcowy. Uda�
 
 ### Dziewięć głosów do ośmiu
 
-Burmistrz Berndt, który w 1900 roku otwierał drzwi nowej synagogi, stracił stanowisko. 22 czerwca 1911 roku sąd dyscyplinarny w Kwidzynie orzekł, że ma odejść bez prawa do emerytury. Sprawa trafiła do wyższego sądu w Berlinie. 6 lutego 1912 roku potwierdził on ten wyrok. [249](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_035_166520/page/n8) Gazeta pisała o ciężkich przewinieniach w pracy. [251](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_066_166551/page/n5) Co zrobił Berndt, wtedy nie podała.
+Burmistrz Berndt, który w 1900 roku otwierał drzwi nowej synagogi, stracił stanowisko. 22 czerwca 1911 roku sąd dyscyplinarny w Kwidzynie orzekł, że ma odejść bez prawa do emerytury. [249](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_035_166520/page/n8) Gazeta pisała o ciężkich przewinieniach w pracy, ale nie podała, o co chodziło. [251](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_066_166551/page/n5)
 
-Tego samego dnia ten sam sąd potwierdził wyrok na miejskiego policjanta Jeschkego. On też tracił pracę i emeryturę. Tylko przez rok miał dostawać trzy czwarte emerytury. [262](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_036_166521/page/n5) Za co go ukarano, gazeta nie napisała.
+Posadę stracił też miejski policjant Jeschke. Napisał do rady miejskiej, że burmistrz Berndt dopuszczał się sprzeniewierzeń, czyli brał powierzone mu pieniądze. Część radnych miała o tym wiedzieć i milczeć. Dlatego, twierdził Jeschke, Berndt rządził jeszcze sześć lat. 31 sierpnia 1911 roku stanął za to przed sądem w Debrznie. Prawie wszyscy radni przysięgli, że nic pewnego nie wiedzieli. Jeden przyznał, że o sprzeniewierzeniach wiedział. Sąd ukarał Jeschkego za fałszywe oskarżenie. Miał zapłacić 150 marek albo iść na cztery tygodnie do więzienia. [278](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_207_166305/page/n1)
 
-Pod koniec marca 1912 roku Jeschke stał przed sądem w Chojnicach. Były dwie sprawy o obrazę. W pierwszej chodziło o sekretarza miejskiego Patzwalda. Policjant mówił o nim, że wiele razy przysięgał fałszywie. Sąd uchylił wcześniejszy wyrok z Debrzna i go uniewinnił. Czy zarzut był prawdziwy, gazeta nie napisała. W drugiej było inaczej. Jeschke twierdził, że Patzwald i siedem innych osób wiedzieli o sprzeniewierzeniu burmistrza usuniętego z urzędu, a nie donieśli o tym, choć mieli taki obowiązek. Za to dostał 150 marek grzywny. [270](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_078_166563/page/n4) Nazwiska burmistrza w tej wiadomości nie ma, ale to najpewniej Berndt. O sprzeniewierzeniu mówił jednak Jeschke. Czy to za nie Berndt stracił urząd, gazeta nie napisała.
+Obie sprawy o posadę trafiły do wyższego sądu w Berlinie. 6 lutego 1912 roku sąd zdecydował, że burmistrz i policjant tracą pracę na dobre. Berndt nie miał dostać emerytury. [249](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_035_166520/page/n8) Jeschke też nie, ale przez rok należały mu się trzy czwarte tej kwoty. [262](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_036_166521/page/n5) Za co zwolniono policjanta, gazeta nie napisała.
+
+Pod koniec marca 1912 roku słowami Jeschkego zajął się jeszcze sąd w Chojnicach. Były dwie sprawy o obrazę. W pierwszej chodziło o sekretarza miejskiego Patzwalda. Policjant mówił o nim, że wiele razy przysięgał fałszywie. Sąd uchylił wcześniejszy wyrok z Debrzna i uniewinnił Jeschkego. Czy zarzut był prawdziwy, gazeta nie napisała. Druga sprawa to najpewniej ta z sierpnia. Jeschke twierdził, że Patzwald i siedem innych osób wiedzieli o sprzeniewierzeniu burmistrza, a nie donieśli o tym, choć mieli taki obowiązek. Tu sąd zostawił karę z Debrzna: 150 marek. [270](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_078_166563/page/n4)
+
+O sprzeniewierzeniach mówili Jeschke i jeden z radnych. Czy to za nie Berndt stracił urząd, gazeta nie napisała. Wyroku karnego w jego sprawie nie znaleźliśmy.
 
 W styczniu 1914 roku sekretarz miejski Patzwald miał zeznawać w sądzie przeciw Kaatzowi, zawieszonemu burmistrzowi [Czarnego](https://adamzorib.github.io/czarne/miasto/#nastepca). [272](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_020_168572/page/n1) Gazeta nie napisała, z którego był miasta, więc nie wiemy, czy to ten sam człowiek.
 
@@ -1131,6 +1183,24 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **V 1906** — Radni uchwalają budowę preparandy. [215](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592159/page/n1)
 
 **X 1906** — Radni chcą dać grunt pod kolej. [216](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592420/page/n1)
+
+**IV 1911** — Gazeta drukuje nowy przepis z Debrzna: młodsi niż szesnaście lat nie mogą palić na ulicach. [277](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_087_166183/page/n1)
+
+**V 1911** — Gazeta pisze o urnach, które chłopcy znaleźli nad jeziorem miejskim. [279](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_121_166219/page/n5)
+
+**18 VI 1911** — Pięciuset gimnastyków w ogrodzie seminarium. [280](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_146_166244/page/n5)
+
+**22 VI 1911** — Sąd w Kwidzynie usuwa burmistrza Berndta z urzędu. [249](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_035_166520/page/n8)
+
+**31 VIII 1911** — Kara dla Jeschkego za list do rady. Jeden z radnych przyznaje, że wiedział o sprawie burmistrza. [278](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_207_166305/page/n1)
+
+**28 IX 1911** — Pożar przy Poststraße. Handlarz Westphal, który tam mieszka, jest wtedy z żoną na jarmarku. [281](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_230_166386/page/n5)
+
+**X 1911** — Kornik niszczy lasy koło miasta. [282](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_255_166411/page/n4)
+
+**XII 1911** — Radni chcą dać 170 000 marek na kolej do Lipki. [283](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_293_166455/page/n4)
+
+**XII 1911** — Gazeta opowiada, jak w Debrznie kury upiły się winem. [284](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_285_166447/page/n8)
 
 **6 II 1912** — Sąd w Berlinie potwierdza zwolnienie burmistrza Berndta. [249](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_035_166520/page/n8)
 
@@ -2260,6 +2330,33 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 276. [G. v. Hirschfeld, Religionsstatistik der Preußischen Monarchie, Arnsberg 1866](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103) · DE  
    S. 90–91, dział „Baptisten”, stan z końca 1861 roku: zbór w Czarnem (Hammerstein) ma 168 osób, w tym 20 w Pr. Friedland — Odczyt ze skanu · XII 2026
+
+277. [„Die Presse”, Toruń, nr 87, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_087_166183/page/n1) · DE  
+   Wiadomość z Debrzna z 9 kwietnia: zakaz palenia dla młodych — Odczyt ze skanu · XII 2026
+
+278. [„Die Presse”, Toruń, nr 207, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_207_166305/page/n1) · DE  
+   Wiadomość z Debrzna z 31 sierpnia: były policjant Jeschke przed sądem — Odczyt ze skanu · XII 2026
+
+279. [„Die Presse”, Toruń, nr 121, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_121_166219/page/n5) · DE  
+   Wiadomość z Debrzna z 18 maja: urny znalezione przez chłopców — Odczyt ze skanu · XII 2026
+
+280. [„Die Presse”, Toruń, nr 146, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_146_166244/page/n5) · DE  
+   Wiadomość z Debrzna z 19 czerwca: zjazd gimnastyków — Odczyt ze skanu · XII 2026
+
+281. [„Die Presse”, Toruń, nr 230, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_230_166386/page/n5) · DE  
+   Wiadomość z Debrzna z 28 września: pożar przy Poststraße — Odczyt ze skanu · XII 2026
+
+282. [„Die Presse”, Toruń, nr 255, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_255_166411/page/n4) · DE  
+   Wiadomość z Debrzna z 25 października: kornik w lasach — Odczyt ze skanu · XII 2026
+
+283. [„Die Presse”, Toruń, nr 293, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_293_166455/page/n4) · DE  
+   Wiadomość z Debrzna z 11 grudnia: pieniądze na kolej do Lipki. Ciąg dalszy na następnej stronie — Odczyt ze skanu · XII 2026
+
+284. [„Die Presse”, Toruń, nr 285, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_285_166447/page/n8) · DE  
+   Wiadomość z Debrzna z 1 grudnia: kury i wino — Odczyt ze skanu · XII 2026
+
+285. [„Die Presse”, Toruń, nr 302, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_302_166464/page/n9) · DE  
+   Wiadomość z Debrzna z 21 grudnia: maszyna z fabryki Markowskiego — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
