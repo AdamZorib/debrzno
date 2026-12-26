@@ -970,6 +970,24 @@ W sobotę 22 kwietnia 1916 roku wieczorem spłonęły dwa sąsiednie domy. Jed
 
 W XVI wieku krawcy z Debrzna mieli cech. W czasie pierwszej wojny światowej założyli spółdzielnię. Statut uchwalono 28 lipca 1916 roku. Mieli razem kupować materiały i narzędzia i razem przyjmować zamówienia. W zarządzie byli mistrzowie Ernst Rutz, Albert Ueckert i August Pergande. [397](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PJEGRZBXH4JRF36JAX5XTPM5EYMUDRGR?issuepage=13) Trzy tygodnie wcześniej taką samą spółkę założyli krawcy w [Białym Borze](https://adamzorib.github.io/bialy-bor/#krawcy1916). [398](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CRWM3366ZJJKJUMGCGOLQHBAXWLC4J7L?issuepage=17) Dlaczego akurat wtedy, rejestr nie mówi.
 
+### Kasza do Berlina
+
+Erich Berndt miał majątek Wolfsgrube koło Debrzna. Nie szło mu tam najlepiej. Zamienił więc majątek na młyn w Kamieniu Krajeńskim. Tam też szybko popadł w długi. Jeszcze przed wojną sąd ogłosił upadłość Berndta, a młyn trzeba było sprzedać. [434](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_010_169978/page/n1)
+
+Gdy wybuchła wojna, nie miał pracy. Dostał ją w starostwie w Tucholi. W końcu kierował tam urzędem, który kupował i rozdzielał zboże dla całego powiatu. Kontrolował też młyny. Setki cetnarów zajętego jęczmienia kazał przerobić na kaszę na własny rachunek. Sprzedawał ją do Berlina po 92 marki za cetnar. Latem 1916 roku wykryto nielegalny handel zbożem między Berlinem a Prusami Zachodnimi. Wkrótce potem Berndta aresztowano. [434](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_010_169978/page/n1)
+
+Sprawa trwała w Chojnicach dwa dni. Część świadków nie chciała mówić, żeby nie obciążyć samych siebie. [434](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_010_169978/page/n1) 9 stycznia 1917 roku Berndt dostał rok więzienia i wysoką grzywnę. Skazano go za nielegalny handel zbożem, branie łapówek i zbyt wysokie ceny. [435](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_096_170070/page/n5) Jedna wiadomość podaje 78 450 marek, a druga ponad 88 000. [434](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_010_169978/page/n1) [435](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_096_170070/page/n5) Odwołał się. Twierdził, że nie był urzędnikiem, więc nie można go karać za łapówki. W kwietniu gazeta podała, że Sąd Rzeszy odrzucił to odwołanie. [435](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_096_170070/page/n5)
+
+![Sprawa Berndta](assets/u_berndt1917.webp)
+
+Wiadomość z Chojnic z 24 kwietnia 1917 roku. Sąd Rzeszy odrzucił odwołanie Ericha Berndta. [435](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_096_170070/page/n5)
+
+Takie samo nazwisko miał burmistrz Debrzna, usunięty z urzędu w 1912 roku. Czy byli rodziną, nie wiemy.
+
+### Aptekarz z Kłodzka
+
+W grudniu 1917 roku gazeta podała, że apteka Pod Orłem ma nowego właściciela. Doktor Loose sprzedał ją aptekarzowi Karlowi Strecke z Kłodzka. Nowy właściciel miał ją przejąć najpóźniej 1 marca 1918 roku. [436](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_300_170293/page/n1) Ceny gazeta nie podała. W 1902 roku aptekę w Debrznie sprzedano za 145 000 marek. Czy to ta sama apteka, nie wiemy.
+
 ## 1772–1940 · Za wodą
 
 Jeszcze pod koniec XVIII wieku w samym mieście nie było Żydów. [85](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=376) Żyli tuż obok, za strumieniem, w Dobrinie. Potem mieli w mieście synagogę, najpierw starą, a od 1900 roku nową. W 1940 roku nie było już nikogo. [79](https://www.digitale-sammlungen.de/de/view/bsb00097216?page=51) [50](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513873) [77](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen)
@@ -1677,6 +1695,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **2 VII 1916** — Złote wesele Barkowskich. [419](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_155_169790/page/n6)
 
 **28 VII 1916** — Krawcy zakładają spółdzielnię. [397](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PJEGRZBXH4JRF36JAX5XTPM5EYMUDRGR?issuepage=13)
+
+**9 I 1917** — Erich Berndt, dawny właściciel Wolfsgrube, dostaje rok więzienia za handel zajętym zbożem. [435](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_096_170070/page/n5)
+
+**XII 1917** — Gazeta podaje, że aptekę Pod Orłem kupił Karl Strecke z Kłodzka. [436](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_300_170293/page/n1)
 
 **V–VI 1919** — Projekt pokoju oddaje miasto Polsce, traktat zostawia je Niemcom. [104](https://www.digitale-sammlungen.de/de/view/bsb00042820?page=162)
 
@@ -3321,6 +3343,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 433. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 28 XII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82276) · PL  
    S. 2: przegląd roku, o ekipach telewizyjnych w Debrznie. — Tekst rozpoznany maszynowo · XII 2026
+
+434. [„Die Presse”, Toruń, nr 10, I 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_010_169978/page/n1) · DE  
+   Sprawa Ericha Berndta przed sądem w Chojnicach. — Odczyt ze skanu · XII 2026
+
+435. [„Die Presse”, Toruń, nr 96, IV 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_096_170070/page/n5) · DE  
+   Wiadomość z Chojnic z 24 kwietnia: Sąd Rzeszy odrzuca odwołanie Berndta. — Odczyt ze skanu · XII 2026
+
+436. [„Die Presse”, Toruń, nr 300, XII 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_300_170293/page/n1) · DE  
+   Wiadomość z Debrzna z 20 grudnia: sprzedaż apteki Pod Orłem. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
