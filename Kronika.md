@@ -668,6 +668,8 @@ W sierpniu 1914 roku zaczęła się wojna. Trzej nauczyciele poszli na front. 
 
 W grudniu 1914 roku gazeta napisała o rodzinie Beiera, właściciela młyna parowego. Wszyscy trzej synowie poszli na wojnę, dwaj młodsi na ochotnika. Najmłodszy zginął w Rosji 3 grudnia. 21 grudnia przyszła wiadomość, że zginął tam także drugi. Najstarszy, odznaczony Krzyżem Żelaznym, leżał ciężko ranny w szpitalu. [258](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_301_168860/page/n4)
 
+Pod koniec grudnia 1914 roku dwunastu uczniów najstarszej klasy seminarium zdało przyspieszony egzamin. W zwykłych czasach zdawaliby dopiero jesienią. Wszyscy chcieli iść do wojska na ochotnika. Pozostali z klasy poszli tam już wcześniej, bez egzaminu. [273](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_001_168873/page/n2)
+
 W sali gimnastycznej seminarium urządzono lazaret. Na Boże Narodzenie 1914 roku szkoła wysłała na front pięćdziesiąt paczek. Do każdej włożono kartkę z adresem ucznia albo całej klasy. Klasy miały łacińskie nazwy: Quinta, Quarta. Niejeden kanonier wziął to za imię i wzruszony podziękował „kochanej pannie Quincie”. [67](https://archive.org/details/kpbc.umk.pl.1787_Konigliches_Progymnasium_zu_1915_001_237043)
 
 W szkole brakowało nauczycieli. Łacinę i historię w Quarcie wziął katolicki proboszcz Hundrieser, następca Konitzera. [67](https://archive.org/details/kpbc.umk.pl.1787_Konigliches_Progymnasium_zu_1915_001_237043) Spotkamy go jeszcze w lutym 1945 roku.
@@ -683,6 +685,14 @@ W poniedziałek 7 grudnia 1914 roku wieczorem w mieście nagle zgasły lampy 
 ![„Sog. Wassertöpfe”](assets/u_gaz1914.webp)
 
 Po polsku: tak zwane garnki na wodę. [269](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_293_168852/page/n5)
+
+### Trzy domy przy rynku
+
+W lutym 1915 roku na poddaszu domu kupca Barza przy rynku wybuchł pożar. Ogień szybko przeszedł na sąsiednie domy kupców H. Benskiego i D. Waltera. Potem zajęła się drewniana szopa kowala Bulitty, pełna słomy i siana. Domy wypaliły się całkiem. Uratowano bardzo niewiele. Podobno zaczęło się od wybuchu lampy naftowej. [274](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_048_168923/page/n1)
+
+![„Großfeuer” przy rynku](assets/u_pozardeb1915.webp)
+
+Wiadomość z Debrzna z 23 lutego. „Großfeuer” to wielki pożar. [274](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_048_168923/page/n1)
 
 Na pocztówce z 1917 roku miasto leży w śniegu, a jezioro zamarzło. Nad dachami widać obie wieże: katolicką i wyższą, ewangelicką. [194](https://commons.wikimedia.org/wiki/File:Friedland_postcard_1917.jpg)
 
@@ -1133,6 +1143,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 X 1914** — Seminarium ma 50 lat. Przez wojnę święta nie ma. [268](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_251_168810/page/n5)
 
 **7 XII 1914** — W mieście gasną lampy na acetylen. [269](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_293_168852/page/n5)
+
+**XII 1914** — Przyspieszony egzamin w seminarium. Uczniowie chcą iść do wojska na ochotnika. [273](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_001_168873/page/n2)
+
+**II 1915** — Wypalają się trzy domy przy rynku. [274](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_048_168923/page/n1)
 
 **V–VI 1919** — Projekt pokoju oddaje miasto Polsce, traktat zostawia je Niemcom. [98](https://www.digitale-sammlungen.de/de/view/bsb00042820?page=162)
 
@@ -2220,6 +2234,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 272. [„Die Presse”, Toruń, nr 20, 1914](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_020_168572/page/n1) · DE  
    Wiadomość z Czarnego z 22 stycznia: świadkowie w sprawie burmistrza Kaatza — Odczyt ze skanu · XII 2026
+
+273. [„Die Presse”, Toruń, nr 1, 1915](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_001_168873/page/n2) · DE  
+   Wiadomość z Debrzna z 29 grudnia 1914: przyspieszony egzamin w seminarium — Odczyt ze skanu · XII 2026
+
+274. [„Die Presse”, Toruń, nr 48, 1915](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_048_168923/page/n1) · DE  
+   Wiadomość z Debrzna z 23 lutego: pożar przy rynku — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
