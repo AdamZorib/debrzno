@@ -2671,7 +2671,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 1, wiadomość z Chojnic z 22 VII: proces 17 VII 1851 i uniewinnienie. Za „National-Zeitung”. — Odczyt ze skanu · XII 2026
 
 308. [Justiz-Ministerialblatt, 14 XI 1851](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LHDUX24LTERAR7T2N5SABQQ7D5WHQ2WZ?issuepage=1) · DE  
-   S. 1, zmiany w sądach: Martiny z Debrzna sędzią w Kaukehmen. — Tekst rozpoznany maszynowo · XII 2026
+   S. 1, zmiany w sądach: Martiny z Debrzna sędzią w Kaukehmen. — Odczyt ze skanu · XII 2026
 
 309. [Königsberger Hartungsche Zeitung, 8 I 1869](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4RRZVMTCOYVIPPVJPU5MZFGQGS5FJSKC?issuepage=6) · DE  
    S. 6: przeniesienie adwokata Martiny’ego do Gdańska i jego droga od 1848 roku. Gazeta liberalna. — Odczyt ze skanu · XII 2026
@@ -2710,13 +2710,13 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 6, za „Berliner Tageblatt”: wypadek kupca Hirschfelda pod Człuchowem. — Odczyt ze skanu · XII 2026
 
 321. [Harburger Tageblatt, 14 IV 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SYTI6U3DVSPFW3C7GSO7P3MVOZYB52SO?issuepage=2) · DE  
-   S. 2: ten sam wypadek i liczba rannych. — Tekst rozpoznany maszynowo · XII 2026
+   S. 2: ten sam wypadek i liczba rannych. — Odczyt ze skanu · XII 2026
 
 322. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 28 IV 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CRIFDT445DEYQDPJRS6MOL4T6BLWFCN4?issuepage=30) · DE  
    S. 30, sąd w Debrznie, 25 IV: nadzór nad firmą zmarłego Siegismunda Hirschfelda. — Odczyt ze skanu · XII 2026
 
 323. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 9 VI 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UZXJD254XHIQYRN22D4TJ6GDJLEM52OO?issuepage=28) · DE  
-   S. 28, sąd w Debrznie, 29 V: koniec nadzoru, bo nikt nie złożył w terminie wniosku o ugodę. — Tekst rozpoznany maszynowo · XII 2026
+   S. 28, sąd w Debrznie, 29 V: koniec nadzoru, bo nikt nie złożył w terminie wniosku o ugodę. — Odczyt ze skanu · XII 2026
 
 324. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 6 X 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RUZ5FBH4TKP4TIVITXF2YF7PDSNEFTP4?issuepage=15) · DE  
    S. 15, rejestr handlowy, 27 IX: właścicielką firmy jest wdowa Marie Hirschfeld. — Odczyt ze skanu · XII 2026
@@ -2749,7 +2749,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 30, rejestr spółdzielni, 12 VIII: rozwiązanie spółdzielni, wśród likwidatorów burmistrz Hermann Götze. — Odczyt ze skanu · XII 2026
 
 334. [Tremonia, 11 X 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2UJMBYHG775JTIV4O24MKLH74BUD3Y3C?issuepage=14) · DE  
-   S. 14: fabryki kazeiny w Niemczech i pięć w budowie. Prasa pod kontrolą państwa. — Tekst rozpoznany maszynowo · XII 2026
+   S. 14: fabryki kazeiny w Niemczech i pięć w budowie. Prasa pod kontrolą państwa. — Odczyt ze skanu · XII 2026
 
 335. [Jüdisches Nachrichtenblatt, 7 VII 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZK27O44MO4AZVHNV3GQSVK4QWDCR7S34?issuepage=13) · DE  
    S. 13, kronika rodzinna: srebrne wesele Lachotzków z Debrzna. Gazeta dla Żydów, wydawana pod nadzorem władz. — Tekst rozpoznany maszynowo · XII 2026
