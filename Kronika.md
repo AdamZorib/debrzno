@@ -582,7 +582,7 @@ Po polsku: sprawa milionowego spadku. Odpowiedź sądu z jesieni 1896 roku. [2
 
 ### Mur, którego nie wolno było rozebrać
 
-Około 1898 roku magistrat chciał rozebrać ostatnie resztki średniowiecznego muru po zachodniej stronie miasta. Władze odmówiły. Napisały, że to jedyna pamiątka po średniowieczu, i kazały miastu o mur dbać. [54](https://www.digitale-sammlungen.de/de/view/bsb12021498?page=346) W lutym 1898 roku zaczęto go naprawiać. [179](https://stowdeb.pl/historia-debrzna/) Dzięki temu mur stoi do dziś.
+Około 1898 roku magistrat chciał rozebrać ostatnie resztki średniowiecznego muru po zachodniej stronie miasta. Władze odmówiły. Napisały, że to jedyna pamiątka po średniowieczu, i kazały miastu o mur dbać. [54](https://www.digitale-sammlungen.de/de/view/bsb12021498?page=346) W lutym 1898 roku zaczęto go naprawiać. [179](https://stowdeb.pl/historia-debrzna/) Ile wtedy zrobiono, nie wiemy. W czerwcu 1901 roku gazeta podała, że minister dał na stary mur 500 marek, a miasto dołożyło 300 i postanowiło wykonać naprawę. [350](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_135_163707/page/n4) Dzięki temu mur stoi do dziś.
 
 ![Mur, którego nie rozebrano](assets/mury1898.webp)
 
@@ -653,6 +653,14 @@ Od grudnia 1861 roku codzienny dyliżans z Człuchowa jeździł nową szosą. 
 Pod koniec 1909 roku miasto chciało już kolei elektrycznej do Lipki. Tam była stacja na głównej linii. Komisja radnych i mieszkańców zbierała dane i liczyła, czy to się opłaci. [290](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_002_165027/page/n4)
 
 W grudniu 1911 roku gazeta podała nową uchwałę radnych. Miasto chciało zapłacić za ziemię pod tory do Lipki i kupić akcje za 170 000 marek. To prawie trzy razy więcej niż pięć lat wcześniej. Radni postawili warunek: powiat da 75 000, prowincja 125 000, a państwo 250 000 marek. Cała budowa nie mogła kosztować więcej niż 620 000 marek. [283](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_293_166455/page/n4) Tej kolei nigdy nie zbudowano. [71](https://www.schlochau.de/kreis-schlochau/staedte/pr-friedland)
+
+### Seminarzyści jadą do domu
+
+W lutym 1903 roku w Debrznie szerzył się dyfteryt, groźna choroba gardła. W seminarium nauczycielskim zachorowało czterech uczniów. Na czternaście dni zamknięto szkołę ćwiczeń, w której przyszli nauczyciele uczyli się prowadzić lekcje. [348](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_045_164136/page/n1) Choroba szła dalej przez miasto. Po kilku dniach zamknięto też seminarium, a uczniów wysłano do domów do 5 marca. [349](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_048_164141/page/n1) Ilu ludzi zachorowało w mieście, gazeta nie podała.
+
+![Seminarium zamknięte](assets/u_dyfteryt1903.webp)
+
+Cała wiadomość z Debrzna z 22 lutego 1903 roku. Uczniowie mieli wolne do 5 marca. [349](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_048_164141/page/n1)
 
 ### Tytuł od rządu Brazylii
 
@@ -1357,6 +1365,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **20 IX 1900** — Nowa synagoga. [47](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513873)
 
 **VI 1902** — Gazeta opisuje karę dla ucznia, który poszedł na nabożeństwo. [315](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7WU5E6B2PIX7Q2DMLXAT3KFG2SQYMCXY?issuepage=15)
+
+**II 1903** — Dyfteryt. Seminarzystów wysłano do domów. [349](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_048_164141/page/n1)
 
 **II 1903** — Minister pozwala żydowskim uczniom opuszczać lekcje w święta. [317](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N4SYEHAZAMPHNLIQXLIQR5YP36W3GTCB?issuepage=2)
 
@@ -2755,6 +2765,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 347. [Uniwersytet w Poczdamie, Żydzi w Beeskow](https://www.uni-potsdam.de/de/juedische-friedhoefe/beeskow/geschichte-der-gemeinde) · DE  
    „żydowski dom pracy” w Radinkendorf, w którym gestapo od kwietnia 1940 roku przetrzymywało wypędzonych Żydów — Strona internetowa · XII 2026
+
+348. [„Die Presse”, Toruń, nr 45, 22 II 1903](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_045_164136/page/n1) · DE  
+   Wiadomość z Debrzna z 19 lutego: chorzy seminarzyści, zamknięta szkoła ćwiczeń — Odczyt ze skanu · XII 2026
+
+349. [„Die Presse”, Toruń, nr 48, 26 II 1903](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_048_164141/page/n1) · DE  
+   Wiadomość z Debrzna z 22 lutego: zamknięte seminarium — Odczyt ze skanu · XII 2026
+
+350. [„Die Presse”, Toruń, nr 135, 12 VI 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_135_163707/page/n4) · DE  
+   Wiadomość z 8 czerwca: pieniądze ministra i miasta na mur — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
