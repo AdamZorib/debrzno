@@ -634,6 +634,22 @@ Wiadomość z 1 listopada 1913 roku: cesarzowa przyjęła tytuł i dała brac
 
 Katolicki proboszcz Konitzer uczył w szkole religii od jej pierwszego dnia. Długo robił to za darmo. 16 września 1913 roku dał jeszcze dwie lekcje. W nocy umarł. Uczył czterdzieści jeden lat. [66](https://archive.org/details/kpbc.umk.pl.1786_Konigliches_Progymnasium_zu_1914_001_237042)
 
+### Lotnik z rynku
+
+W styczniu 1914 roku gazeta napisała o lotniku z Debrzna. Nazywał się Remus i miał 21 lat. Jego ojciec był kiedyś piekarzem przy rynku, w domu, gdzie potem działał hotel Freyera. Syn spadł z 800 metrów na lotnisku wojskowym w Döberitz, bo w samolocie pękło skrzydło. Zmarł od ran kilka dni po Nowym Roku. [266](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_008_168560/page/n4) Imienia gazeta nie podała.
+
+![„Fliegerunfall”](assets/u_lotnik1914.webp)
+
+Po polsku: wypadek lotnika. „Flügelbruch” to pęknięcie skrzydła. Dwa ostatnie wiersze były w gazecie na początku następnej szpalty. [266](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_008_168560/page/n4)
+
+### „Ogromna plajta”
+
+W maju 1914 roku w Debrznie było duże poruszenie. Mówiono, że handlarz bydła uciekł i zostawił długi. Codziennie przyjeżdżali ludzie, żeby ratować swoje pieniądze, ale na próżno. Stracić mieli hodowcy, wielcy i mali gospodarze, niektórzy po 20 i 30 tysięcy marek. Gazety z Berlina podały, że to Max Joseph, który miał też duży interes w Berlinie. Jego długi miały wynosić ponad ćwierć miliona marek. [267](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_122_168671/page/n1) Czy ktoś odzyskał pieniądze, nie wiemy.
+
+![„Wegen einer Riesenpleite”](assets/u_plajta1914.webp)
+
+Po polsku: z powodu ogromnej plajty. „Viehhändler” to handlarz bydła. [267](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_122_168671/page/n1)
+
 ### „Kochana panna Quinta”
 
 W sierpniu 1914 roku zaczęła się wojna. Trzej nauczyciele poszli na front. Ludwig Degener zginął 16 listopada pod Płockiem. Arthur Wenzel i Eugen Schmitt, ten od wędrówek, zaginęli. [67](https://archive.org/details/kpbc.umk.pl.1787_Konigliches_Progymnasium_zu_1915_001_237043) W niemieckich listach strat jest około 260 osób, przy których wpisano Debrzno. Przy pięćdziesięciu ośmiu stoi słowo „tot”, czyli „nie żyje”. [196](https://doi.org/10.5281/zenodo.18330751)
@@ -1087,6 +1103,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 1913** — Cesarzowa zostaje królem strzelców. [256](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_173_168419/page/n5)
 
 **2–3 VIII 1913** — Miasto świętuje sześćsetlecie. [257](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_182_168428/page/n5)
+
+**I 1914** — Umiera lotnik Remus, syn dawnego piekarza z rynku. [266](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_008_168560/page/n4)
+
+**V 1914** — Plotka o ucieczce handlarza bydła. Hodowcy szukają swoich pieniędzy. [267](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_122_168671/page/n1)
 
 **V–VI 1919** — Projekt pokoju oddaje miasto Polsce, traktat zostawia je Niemcom. [98](https://www.digitale-sammlungen.de/de/view/bsb00042820?page=162)
 
@@ -2153,6 +2173,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 265. [„Die Presse”, Toruń, nr 1, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_001_166469/page/n3) · DE  
    Wiadomość z Debrzna z 29 grudnia 1911: zebranie partii Centrum — Odczyt ze skanu · XII 2026
+
+266. [„Die Presse”, Toruń, nr 8, 1914](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_008_168560/page/n4) · DE  
+   Wiadomość z Debrzna z 6 stycznia: wypadek lotnika Remusa — Odczyt ze skanu · XII 2026
+
+267. [„Die Presse”, Toruń, nr 122, 1914](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_122_168671/page/n1) · DE  
+   Wiadomość z Debrzna z 24 maja: upadek handlarza bydła — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
