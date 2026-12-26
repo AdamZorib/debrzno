@@ -60,6 +60,8 @@ Wielki mistrz zwalnia mieszczan z czynszu za las. [6](https://polona.pl/preview
 
 Wójtostwo można było odziedziczyć i sprzedać. W 1444 roku połowa przypadła Krzyżakom po śmierci właściciela. O drugą upomniała się wójtowa Anna Lentze. Komtur zapłacił jej pięćdziesiąt grzywien, i to „lichych”. Rok później nowy wójt sprzedał urząd za dwieście dobrych. [17](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=3)
 
+W 1830 roku Benwitz z Chojnic napisał, że w Debrznie był też krzyżacki zamek. Jego zdaniem mieszkał w nim najpewniej wójt podległy komturowi z Człuchowa. Gdzie ten zamek stał, nikt już wtedy nie wiedział. [437](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=48) Czy naprawdę istniał, nie wiemy.
+
 ### Co druga parcela pusta
 
 W 1446 roku miasto było w połowie puste. Krzyżacy policzyli 90 parceli. Mieszkano na 46. [8](https://doi.org/10.15762/ZH.2017.38) Dlaczego, spis nie mówi. Może przez wojny. W tym samym roku komtur z Człuchowa pisał o Związku Pruskim, czyli przymierzu szlachty i miast, które bały się o swoje prawa pod rządami Krzyżaków. Zapewniał, że Debrzno, Człuchów i Czarne wcale do niego nie należały. [364](https://archive.org/details/voigt-geschichte-preussens.-bd.-8-1838/page/n111/mode/1up)
@@ -3350,6 +3352,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 436. [„Die Presse”, Toruń, nr 125, maj 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_125_170422/page/n2) · DE  
    Pastor Endemann z Sąpolna mianowany superintendentem okręgu Schlochau. — Odczyt ze skanu · XII 2026
+
+437. [N. G. Benwitz, Die Komthureien Schlochau und Tuchel, „Preußische Provinzial-Blätter”, t. 3, 1830](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=48) · DE  
+   S. 38 z przypisem 19: zamki w Hammersteinie i Friedlandzie, wójt w księdze rady z lat 1388–1540, miejsce zamku nieznane. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
