@@ -504,6 +504,18 @@ Pocztówka. Przy płocie stoją chłopcy. [198](https://commons.wikimedia.org/wi
 
 W 1872 roku burmistrz dostawał czterysta talarów rocznie, dwaj policjanci sto i siedemdziesiąt dwa, a nocny stróż czterdzieści osiem. [93](https://www.digitale-sammlungen.de/de/view/bsb10937992?page=556) Rok później gmina żydowska szukała jednego człowieka na trzy posady: kantora, rzezaka i nauczyciela religii. Obiecywała około pięciuset talarów. [95](https://www.digitale-sammlungen.de/de/view/bsb11033824?page=157)
 
+### Dyrektor, który umiał budzić
+
+1 lipca 1876 roku dyrektorem seminarium został Georg Gotthardt Seeliger. Miał 34 lata. Pochodził ze Śląska. Studiował teologię, był pastorem, a potem pracował w seminariach nauczycielskich. Przed przyjazdem ożenił się po raz drugi, z Anną Ranke. Kierował szkołą ponad sześć lat. Uczyło się pod nim jedenaście kursów, czyli klas, niektóre tylko przez część nauki. [410](https://archive.org/details/pbc.gda.pl.Od_17240_8_1914/page/n21)
+
+![Dyrektor Georg Seeliger](assets/u_seeliger1914.webp)
+
+Portret z almanachu szkolnego na 1914 rok, wydrukowany już po śmierci Seeligera. Ma na nim 63 lata, więc zdjęcie powstało około 1905 roku. Seminarium w Debrznie kierował ponad dwadzieścia lat wcześniej. [410](https://archive.org/details/pbc.gda.pl.Od_17240_8_1914/page/n21)
+
+W 1914 roku jego życiorys wydrukował almanach szkolny z Gdańska. Autor chwalił lekcje Seeligera i napisał, że dyrektor przygotowywał je co do drobiazgu. Napisał też o jego wadzie. Seeliger byłby jeszcze większym nauczycielem i wychowawcą, gdyby „jego porywczy temperament nie spłatał mu niejednego złego figla”. Przykładów autor nie podał. [410](https://archive.org/details/pbc.gda.pl.Od_17240_8_1914/page/n21)
+
+1 października 1882 roku Seeligera przeniesiono do seminarium w Alt-Döbern w Brandenburgii. Zmarł 18 maja 1913 roku. „Ten, który umiał obudzić wszystko, co śpi, jest teraz cichym człowiekiem”, napisano o nim w almanachu. [410](https://archive.org/details/pbc.gda.pl.Od_17240_8_1914/page/n21)
+
 ### Strajk na porannej modlitwie
 
 W 1877 roku katoliccy chłopcy z nowej szkoły, tej z 1872 roku, przestali przychodzić na poranną modlitwę. Śpiewano na niej ze szkolnego śpiewnika, a teksty czytano z książki do nabożeństwa. Nauczyciel Hayn napisał, że „strajkowali”. Popierał ich proboszcz Konitzer. [94](https://www.digitale-sammlungen.de/de/view/bsb11350203?page=371) Państwo pruskie walczyło wtedy z Kościołem katolickim. Znamy tylko relację Hayna, a on stał po drugiej stronie sporu.
@@ -906,7 +918,7 @@ Po polsku: z powodu ogromnej plajty. „Viehhändler” to handlarz bydła. [27
 
 W sierpniu 1914 roku zaczęła się wojna. Trzej nauczyciele poszli na front. Ludwig Degener zginął 16 listopada pod Płockiem. Arthur Wenzel i Eugen Schmitt, ten od wędrówek, zaginęli. [71](https://archive.org/details/kpbc.umk.pl.1787_Konigliches_Progymnasium_zu_1915_001_237043) W niemieckich listach strat jest około 260 osób, przy których wpisano Debrzno. Przy pięćdziesięciu ośmiu stoi słowo „tot”, czyli „nie żyje”. [203](https://doi.org/10.5281/zenodo.18330751)
 
-1 października 1914 roku seminarium skończyło 50 lat. Wykształciło w tym czasie około 2000 nauczycieli. Najpierw planowano uroczystość. Potem uzgodniono, że zamiast tego będą dobrowolne składki. Miały być początkiem stypendium, z którego biedniejsi uczniowie mogliby wyjechać w podróż. Wybuchła wojna i święta nie było wcale. [275](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_251_168810/page/n5)
+1 października 1914 roku seminarium skończyło 50 lat. Wykształciło w tym czasie około 2000 nauczycieli. Najpierw planowano uroczystość. [275](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_251_168810/page/n5) W almanachu szkolnym ktoś zapraszał na nią dawnych uczniów: „Do zobaczenia w zdrowiu w naszej kochanej starej szkole”. [411](https://archive.org/details/pbc.gda.pl.Od_17240_8_1914/page/n139) Potem uzgodniono, że zamiast uroczystości będą dobrowolne składki. Miały być początkiem stypendium, z którego biedniejsi uczniowie mogliby wyjechać w podróż. Wybuchła wojna i święta nie było wcale. [275](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_251_168810/page/n5)
 
 W grudniu 1914 roku gazeta napisała o rodzinie Beiera, właściciela młyna parowego. Wszyscy trzej synowie poszli na wojnę, dwaj młodsi na ochotnika. Najmłodszy zginął w Rosji 3 grudnia. 21 grudnia przyszła wiadomość, że zginął tam także drugi. Najstarszy, odznaczony Krzyżem Żelaznym, leżał ciężko ranny w szpitalu. [265](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_301_168860/page/n4)
 
@@ -1010,7 +1022,7 @@ Wtedy związek niemieckich Żydów poskarżył się ministrowi handlu. Minister 
 
 ### Listopad 1938
 
-W 1925 roku mieszkało tu jeszcze 118 Żydów. [74](https://de.wikipedia.org/wiki/Debrzno) W listopadzie 1938 roku zniszczono synagogę i sklepy. Kilku mężczyzn zabrano do obozu Sachsenhausen. Na początku 1940 roku wywieziono pozostałych, najpierw do Piły, potem dalej. Jedno opracowanie podaje marzec. [77](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen) Według zestawienia z kwietnia 1940 roku Żydów z całej rejencji zebrano w Pile już 21 lutego. 11 marca 165 osób wywieziono stamtąd do obozu przejściowego w Poznaniu. [358](https://www.statistik-des-holocaust.de/list_ger_brb_schneidemuehl.html) Listy ludzi zabranych z Debrzna nie znaleźliśmy. Stary cmentarz leżał między miastem a Dobrinem. [77](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen)
+W 1925 roku mieszkało tu jeszcze 118 Żydów. [74](https://de.wikipedia.org/wiki/Debrzno) W 1937 roku żydowski związek pomocy wciąż wymieniał tutejszą gminę. [412](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZJF3N7GT2GUSWHFOIAUD6HB2CQSVTZF?issuepage=22) W listopadzie 1938 roku zniszczono synagogę i sklepy. Kilku mężczyzn zabrano do obozu Sachsenhausen. Na początku 1940 roku wywieziono pozostałych, najpierw do Piły, potem dalej. Jedno opracowanie podaje marzec. [77](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen) Według zestawienia z kwietnia 1940 roku Żydów z całej rejencji zebrano w Pile już 21 lutego. 11 marca 165 osób wywieziono stamtąd do obozu przejściowego w Poznaniu. [358](https://www.statistik-des-holocaust.de/list_ger_brb_schneidemuehl.html) Listy ludzi zabranych z Debrzna nie znaleźliśmy. Stary cmentarz leżał między miastem a Dobrinem. [77](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen)
 
 Troje mieszkańców znamy z gazety dla Żydów, która wychodziła pod nadzorem władz. W lipcu 1939 roku podała, że Adolf i Johanna Lachotzke z Debrzna obchodzą srebrne wesele. [342](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZK27O44MO4AZVHNV3GQSVK4QWDCR7S34?issuepage=13) Najpewniej więc wciąż tu mieszkali, osiem miesięcy po zniszczeniu synagogi. W druku mają dopisane imiona Israel i Sara. Nie nosili ich wcześniej. Dopisywać je Żydom kazały wtedy władze.
 
@@ -1440,6 +1452,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **11 III 1873** — Gmina żydowska odpowiada w gazecie członkowi magistratu. [320](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YYN6DTRD3KNXZNDFWX5C63B4ACSHFHIO?issuepage=7)
 
+**1 VII 1876** — Georg Seeliger zostaje dyrektorem seminarium. [410](https://archive.org/details/pbc.gda.pl.Od_17240_8_1914/page/n21)
+
 **IV 1885** — Pożar seminarium. [43](https://www.digitale-sammlungen.de/de/view/bsb11463860?page=136)
 
 **23 IV 1887** — Szkołę przejmuje państwo. [61](https://archive.org/details/kpbc.umk.pl.1761_Programm_des_vollberechtiger_1888_001_242966)
@@ -1762,6 +1776,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Dannebaum** — burmistrz, wybrany w 1856 roku, zmarł w 1890 roku
 
 **Schultz** — pastor, pierwszy dyrektor seminarium
+
+**Georg Gotthardt Seeliger** — dyrektor seminarium w latach 1876–1882
 
 **Joseph Henneke** — profesor, przewodniczący rady miejskiej
 
@@ -3141,6 +3157,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 409. [„Die Presse”, Toruń, nr 144, 22 VI 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_144_163995/page/n4) · DE  
    Wiadomość z Debrzna z 17 czerwca: aptekę Böhmera kupił Mark — Odczyt ze skanu · XII 2026
+
+410. [Danziger Schulalmanach, 1914, s. XVIII–XIX](https://archive.org/details/pbc.gda.pl.Od_17240_8_1914/page/n21) · DE  
+   Życiorys Georga Gotthardta Seeligera, dyrektora seminarium w latach 1876–1882. Portret jest na osobnej karcie dalej. — Odczyt ze skanu · XII 2026
+
+411. [Danziger Schulalmanach, 1914, s. 96](https://archive.org/details/pbc.gda.pl.Od_17240_8_1914/page/n139) · DE  
+   „Verkehrsecke”, ogłoszenia czytelników: wiadomość do klasy 1880–1883 i zaproszenie na jubileusz seminarium. — Odczyt ze skanu · XII 2026
+
+412. [Informationsblätter, pismo niemieckich organizacji żydowskich, 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZJF3N7GT2GUSWHFOIAUD6HB2CQSVTZF?issuepage=22) · DE  
+   S. 22: podział żydowskiego związku pomocy z siedzibą w Pile, ważny od 24 września 1937 roku. Pr. Friedland jest wśród gmin, które przechodzą do związku pomorskiego. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
