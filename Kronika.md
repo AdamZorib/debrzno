@@ -418,7 +418,7 @@ W 1872 roku burmistrz dostawał czterysta talarów rocznie, dwaj policjanci st
 
 W 1877 roku katoliccy chłopcy z miejskiej szkoły przestali przychodzić na poranną modlitwę. Śpiewano na niej ze szkolnego śpiewnika, a teksty czytano z książki do nabożeństwa. Nauczyciel Hayn napisał, że „strajkowali”. Popierał ich proboszcz Konitzer. [90](https://www.digitale-sammlungen.de/de/view/bsb11350203?page=371) Państwo pruskie walczyło wtedy z Kościołem katolickim. Znamy tylko relację Hayna, a on stał po drugiej stronie sporu.
 
-Dziesięć lat później w miejskiej szkole uczyło się 465 dzieci. Uczyło ich pięciu mężczyzn, jedna kobieta, Marie Bonin, i rektor. Rektor Max Droysen był z nich najmłodszy. Gdy się rodził, Heinrich Eggert był już od siedemnastu lat po seminarium. [189](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n89/mode/1up) Eggert odszedł na emeryturę 1 października 1894 roku. Przepracował w tej szkole pięćdziesiąt jeden lat bez przerwy. [224](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_232_247771/page/n5) Miasto nadało mu honorowe obywatelstwo. Zmarł 16 grudnia 1899 roku. [242](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_298_259543/page/n4)
+Dziesięć lat później w miejskiej szkole uczyło się 465 dzieci. Uczyło ich pięciu mężczyzn, jedna kobieta, Marie Bonin, i rektor. Rektor Max Droysen był z nich najmłodszy. Gdy się rodził, Heinrich Eggert był już od siedemnastu lat po seminarium. [189](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n89/mode/1up) Eggert odszedł na emeryturę 1 października 1894 roku. Przepracował w tej szkole pięćdziesiąt jeden lat bez przerwy. [224](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_232_247771/page/n5) Miasto nadało mu honorowe obywatelstwo. Zmarł 16 grudnia 1899 roku. [242](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_298_259543/page/n4) W wykazie z listopada 1900 roku do miasta doliczono szkołę na wybudowaniach, czyli przy gospodarstwach za miastem. Razem było siedem posad nauczycieli. [286](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
 
 ### Najmniejszy pierwszoklasista
 
@@ -2357,6 +2357,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 285. [„Die Presse”, Toruń, nr 302, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_302_166464/page/n9) · DE  
    Wiadomość z Debrzna z 21 grudnia: maszyna z fabryki Markowskiego — Odczyt ze skanu · XII 2026
+
+286. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
+   S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 2: Pr. Friedland razem z „Abbauschule Pr. Friedland”, oba wyznania („par.”), siedem posad nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
