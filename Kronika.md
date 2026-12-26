@@ -158,7 +158,7 @@ Theatrum Europaeum, wielka kronika wojen, o zdobyciu „miasteczka Friedland”
 
 ### Kielich z prośbą
 
-Luteranie modlili się na piętrze ratusza „spokojnie i bezpiecznie”. [18](https://www.digitale-sammlungen.de/de/view/bsb10013932?page=393) Mieli kielich z 1623 roku z łacińskim napisem: Friedland daje Ci, Chryste, ten kielich, a Ty chroń wieczerzę i słowo. [17](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=3) Od 1730 do 1768 roku przychodzili tu także luteranie z Wielkopolski, bo tam niszczono im kościoły. [27](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n270)
+Luteranie modlili się na piętrze ratusza „spokojnie i bezpiecznie”. [18](https://www.digitale-sammlungen.de/de/view/bsb10013932?page=393) Mieli kielich z 1623 roku z łacińskim napisem: Friedland daje Ci, Chryste, ten kielich, a Ty chroń wieczerzę i słowo. [17](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=3) Od 1730 do 1768 roku przychodzili tu także luteranie z Wielkopolski, bo tam niszczono im kościoły. [27](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n270) 26 maja 1767 roku Debrzno i dziewiętnaście innych mniejszych miast podpisało w Gniewie wspólny akt. Obiecały poprzeć związek szlachty, która chciała przywrócić dawne prawa wyznań innych niż katolickie. Więcej o tym opowiada kronika [Człuchowa](https://adamzorib.github.io/czluchow/#pieczec1767). [343](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WJZXT7M7ZNKC3J5J2A42SNJGVSL4P4NG?issuepage=2)
 
 Katolicki kościół stał obok. Miasto płaciło jego proboszczowi sto florenów rocznie. W 1653 roku wizytator zapisał dlaczego: „bo całe miasto jest luterańskie”. [17](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=3)
 
@@ -1255,6 +1255,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **21 VIII 1723** — Król zabrania burzyć kościół w ratuszu. [18](https://www.digitale-sammlungen.de/de/view/bsb10013932?page=393)
 
 **26 VII 1750** — Pożar, dwadzieścia siedem domów. [18](https://www.digitale-sammlungen.de/de/view/bsb10013932?page=393)
+
+**26 V 1767** — Debrzno przystępuje w Gniewie do wspólnego aktu dwudziestu mniejszych miast. [343](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WJZXT7M7ZNKC3J5J2A42SNJGVSL4P4NG?issuepage=2)
 
 **1777** — Urzędnicy liczą domy, ludzi i sikawki. [81](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=376)
 
@@ -2726,6 +2728,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 342. [„Der Gesellige”, Grudziądz, nr 254, 30 X 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_254_232295/page/n4) · DE  
    Wiadomość z 27 października: ćwiczenia straży, wieża do wspinania, ceny prosiąt — Odczyt ze skanu · XII 2026
+
+343. [Reichs-Post-Reuter, Altona, 28 VII 1767](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WJZXT7M7ZNKC3J5J2A42SNJGVSL4P4NG?issuepage=2) · DE  
+   akt mniejszych miast Prus, dokończenie i spis pieczęci — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
