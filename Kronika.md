@@ -2005,7 +2005,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Wikimedia Commons, CC BY-SA 4.0. — Obejrzano obraz · XII 2026
 
 196. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
-   Indeks pruskich list strat: 308 wpisów z miejscem Pr. Friedland w powiecie Schlochau, 262 różne imiona z nazwiskiem, 58 ze słowem „tot”. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+   Indeks niemieckich list strat: 308 wpisów z miejscem Pr. Friedland w powiecie Schlochau, 262 różne imiona z nazwiskiem, 58 ze słowem „tot”. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 197. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich miejscowości z portalu. — Sprawdzono ze źródłem · XII 2026
