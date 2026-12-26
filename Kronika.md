@@ -490,7 +490,19 @@ Drzeworyt O. Ebla z berlińskiego pisma budowlanego. Tego kościoła już nie m
 
 23 kwietnia 1887 roku po długich rozmowach miasto oddało szkołę państwu. [58](https://archive.org/details/kpbc.umk.pl.1761_Programm_des_vollberechtiger_1888_001_242966) Najwięcej zrobił dla tego profesor Joseph Henneke. Uczył tu przez trzydzieści cztery lata, a przewodniczył też radzie miejskiej. [63](https://archive.org/details/kpbc.umk.pl.1783_Preusich_Friedland_Konigliches_Progymnasium_zu_1911_001_243534)
 
+Na początku sierpnia 1890 roku gazeta powtórzyła pogłoskę, że władze chcą zamknąć tę szkołę. Miała 120 uczniów, co roku mniej. Nie miała też najwyższej klasy, więc nie można tu było zdać matury. Autor wiadomości wolałby pełne gimnazjum. Jeśli to niemożliwe, to szkołę bez łaciny. [341](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_180_232223/page/n1) Szkoły nie zamknięto. W 1912 roku uczniowie nadal zdawali tu egzaminy. [64](https://archive.org/details/kpbc.umk.pl.1784_Konigliches_Progymnasium_zu_1912_001_237039)
+
 Szkolny woźny Friedrich Nitz był z zawodu murarzem. Budował ten gmach i okaleczył sobie przy tym rękę. Dostał więc posadę woźnego. Służył dwadzieścia dwa lata pod pięcioma dyrektorami. Umarł 2 września 1899 roku. [60](https://archive.org/details/kpbc.umk.pl.1773_Preusich_Friedland_Konigliches_Progymnasium_zu_1900_001_243524)
+
+### Dwieście litrów w dwie minuty
+
+Latem 1890 roku Debrzno miało ochotniczą straż pożarną, najpewniej całkiem nową. 13 lipca wysłannicy miasta pojechali do Wałcza, żeby zobaczyć tamtejszą straż. Strażacy z Wałcza pokazali im ćwiczenia. [339](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_163_232206/page/n1) Dziesięć dni później, 23 lipca, straż z Debrzna wypróbowała własną sikawkę. Przyszli budowniczy powiatowy Dohne i władze miasta. W dwie minuty sikawka dała dwieście litrów wody. [340](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_172_232215/page/n1)
+
+![Próba sikawki](assets/u_sikawka1890.webp)
+
+Wiadomość z Debrzna, po niemiecku Pr. Friedland, z 24 lipca 1890 roku. [340](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_172_232215/page/n1)
+
+W październiku gazeta napisała, że straż się przyjęła i ćwiczy już regularnie. Na dawnym szkolnym placu do gimnastyki zbudowano wieżę do nauki wspinania. W tej samej wiadomości jest o cenach. Za parę prosiąt płacono wcześniej 40 do 50 marek, a teraz połowę. Gazeta tłumaczyła to także ziemniakami. Zebrano ich mniej niż połowę tego, co rok wcześniej. [342](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_254_232295/page/n4)
 
 ### Wędka dla każdego mieszczanina
 
@@ -1277,6 +1289,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **23 IV 1887** — Szkołę przejmuje państwo. [58](https://archive.org/details/kpbc.umk.pl.1761_Programm_des_vollberechtiger_1888_001_242966)
 
 **23 XI 1887** — Nowy kościół na rynku. [42](https://www.digitale-sammlungen.de/de/view/bsb11452377?page=229)
+
+**23 VII 1890** — Ochotnicza straż próbuje własną sikawkę. [340](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_172_232215/page/n1)
+
+**VIII 1890** — Gazeta powtarza pogłoskę, że państwo zamknie szkołę. [341](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_180_232223/page/n1)
 
 **koniec 1890** — Właściciel ziemski próbuje wskoczyć koniem na stół bilardowy. [228](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_010_245421/page/n4)
 
@@ -2698,6 +2714,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 338. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 27 VIII 1942](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FRBEOZIIISYK4ZDPJPQYK3PCXH6F7TOX?issuepage=2) · DE  
    S. 2, ogłoszenie gestapo w Berlinie z 21 VIII o zabraniu majątku: Fritz Schnell. — Odczyt ze skanu · XII 2026
+
+339. [„Der Gesellige”, Grudziądz, nr 163, 16 VII 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_163_232206/page/n1) · DE  
+   Wiadomość z Wałcza z 14 lipca: goście z Debrzna oglądają tamtejszą straż pożarną — Odczyt ze skanu · XII 2026
+
+340. [„Der Gesellige”, Grudziądz, nr 172, 26 VII 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_172_232215/page/n1) · DE  
+   Wiadomość z 24 lipca: próba sikawki ochotniczej straży — Odczyt ze skanu · XII 2026
+
+341. [„Der Gesellige”, Grudziądz, nr 180, 5 VIII 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_180_232223/page/n1) · DE  
+   Wiadomość z 1 sierpnia: pogłoska o zamknięciu szkoły państwowej — Odczyt ze skanu · XII 2026
+
+342. [„Der Gesellige”, Grudziądz, nr 254, 30 X 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_254_232295/page/n4) · DE  
+   Wiadomość z 27 października: ćwiczenia straży, wieża do wspinania, ceny prosiąt — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
