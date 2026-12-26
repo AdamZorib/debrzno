@@ -956,6 +956,8 @@ W maju 1919 roku pokazano Niemcom projekt pokoju. Nowa granica miała biec na 
 
 28 czerwca podpisano traktat z inną granicą, dalej na wschód. [98](https://www.digitale-sammlungen.de/de/view/bsb00042820?page=162) Debrzno zostało w Niemczech. Śladu głosowania w mieście nie znaleźliśmy. Co ludzie tu o tym wiedzieli i co myśleli, też nie wiemy.
 
+Wzdłuż nowej granicy wyznaczono pas z osobnymi przepisami celnymi. W lipcu 1930 roku urzędowa gazeta opisała jego skraj. Szedł drogą od [Słupi](https://adamzorib.github.io/slupia/), potem wschodnim skrajem Debrzna i zachodnim skrajem wsi Dobrin, dziś Debrzno-Wieś. [357](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1) Miasto zostało więc poza pasem, a sąsiednia wieś znalazła się w środku.
+
 ### Pomnik, który miał tu trafić
 
 Toruń miał przejść do Polski. Na jego rynku stał pomnik cesarza Wilhelma. Niemieckie władze miasta postanowiły go zostawić, bo ufały, że toruńscy Polacy go nie ruszą. A jednak 18 października 1919 roku nagle zaczęto go rozbierać. Gazeta podała, dokąd ma trafić: do miasteczka, które zostaje w Niemczech, do Debrzna. [318](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NS43NV4A736IG5MVUWOJ6A6QT3WSVKSS?issuepage=7)
@@ -2816,6 +2818,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 356. [Kamienie pamięci w Berlinie, Rahel Segall](https://www.stolpersteine-berlin.de/de/sybelstr/35/rahel-segall) · DE  
    z domu Neumann, ur. 1875 w Debrznie; Theresienstadt, Auschwitz — Strona internetowa · XII 2026
+
+357. [Deutscher Reichsanzeiger, 22 VII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1) · DE  
+   S. 1: przebieg linii zamykającej celny pas graniczny. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
