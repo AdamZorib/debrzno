@@ -654,6 +654,8 @@ Po polsku: z powodu ogromnej plajty. „Viehhändler” to handlarz bydła. [26
 
 W sierpniu 1914 roku zaczęła się wojna. Trzej nauczyciele poszli na front. Ludwig Degener zginął 16 listopada pod Płockiem. Arthur Wenzel i Eugen Schmitt, ten od wędrówek, zaginęli. [67](https://archive.org/details/kpbc.umk.pl.1787_Konigliches_Progymnasium_zu_1915_001_237043) W niemieckich listach strat jest około 260 osób, przy których wpisano Debrzno. Przy pięćdziesięciu ośmiu stoi słowo „tot”, czyli „nie żyje”. [196](https://doi.org/10.5281/zenodo.18330751)
 
+1 października 1914 roku seminarium skończyło 50 lat. Wykształciło w tym czasie około 2000 nauczycieli. Najpierw planowano uroczystość. Potem uzgodniono, że zamiast tego będą dobrowolne składki. Miały być początkiem stypendium, z którego biedniejsi uczniowie mogliby wyjechać w podróż. Wybuchła wojna i święta nie było wcale. [268](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_251_168810/page/n5)
+
 W grudniu 1914 roku gazeta napisała o rodzinie Beiera, właściciela młyna parowego. Wszyscy trzej synowie poszli na wojnę, dwaj młodsi na ochotnika. Najmłodszy zginął w Rosji 3 grudnia. 21 grudnia przyszła wiadomość, że zginął tam także drugi. Najstarszy, odznaczony Krzyżem Żelaznym, leżał ciężko ranny w szpitalu. [258](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_301_168860/page/n4)
 
 W sali gimnastycznej seminarium urządzono lazaret. Na Boże Narodzenie 1914 roku szkoła wysłała na front pięćdziesiąt paczek. Do każdej włożono kartkę z adresem ucznia albo całej klasy. Klasy miały łacińskie nazwy: Quinta, Quarta. Niejeden kanonier wziął to za imię i wzruszony podziękował „kochanej pannie Quincie”. [67](https://archive.org/details/kpbc.umk.pl.1787_Konigliches_Progymnasium_zu_1915_001_237043)
@@ -663,6 +665,10 @@ W szkole brakowało nauczycieli. Łacinę i historię w Quarcie wziął katol
 ![„Liebes Fräulein Quinta”](assets/kwinta1915.webp)
 
 Szkolne sprawozdanie z pierwszej wojennej zimy. [67](https://archive.org/details/kpbc.umk.pl.1787_Konigliches_Progymnasium_zu_1915_001_237043)
+
+### Zgubione garnki
+
+W poniedziałek 7 grudnia 1914 roku wieczorem w mieście nagle zgasły lampy na acetylen. Do wtorku wieczorem awarii nie usunięto. [269](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_293_168852/page/n5) Piętnaście lat wcześniej też było ciemno, ale wtedy zabrakło karbidu. [245](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513407/page/n0) Teraz zawiodła główna rura pod ziemią. W kilku miejscach miała ona tak zwane garnki na wodę i przy jednym z nich miała tkwić przeszkoda. Nie dało się ich jednak szybko znaleźć. Znaki, które pokazywały, gdzie leżą, zniknęły. [269](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_293_168852/page/n5) Kiedy światło wróciło, nie wiemy.
 
 Na pocztówce z 1917 roku miasto leży w śniegu, a jezioro zamarzło. Nad dachami widać obie wieże: katolicką i wyższą, ewangelicką. [194](https://commons.wikimedia.org/wiki/File:Friedland_postcard_1917.jpg)
 
@@ -1107,6 +1113,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I 1914** — Umiera lotnik Remus, syn dawnego piekarza z rynku. [266](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_008_168560/page/n4)
 
 **V 1914** — Plotka o ucieczce handlarza bydła. Hodowcy szukają swoich pieniędzy. [267](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_122_168671/page/n1)
+
+**1 X 1914** — Seminarium ma 50 lat. Przez wojnę święta nie ma. [268](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_251_168810/page/n5)
+
+**7 XII 1914** — W mieście gasną lampy na acetylen. [269](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_293_168852/page/n5)
 
 **V–VI 1919** — Projekt pokoju oddaje miasto Polsce, traktat zostawia je Niemcom. [98](https://www.digitale-sammlungen.de/de/view/bsb00042820?page=162)
 
@@ -2179,6 +2189,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 267. [„Die Presse”, Toruń, nr 122, 1914](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_122_168671/page/n1) · DE  
    Wiadomość z Debrzna z 24 maja: upadek handlarza bydła — Odczyt ze skanu · XII 2026
+
+268. [„Die Presse”, Toruń, nr 251, 1914](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_251_168810/page/n5) · DE  
+   Wiadomość z Debrzna z 22 października: 50 lat seminarium nauczycielskiego — Odczyt ze skanu · XII 2026
+
+269. [„Die Presse”, Toruń, nr 293, 1914](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_293_168852/page/n5) · DE  
+   Wiadomość z Debrzna z 8 grudnia: awaria oświetlenia — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
