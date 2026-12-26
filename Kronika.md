@@ -18,7 +18,7 @@ Może miasto miało powstać gdzie indziej. Tak przypuszczał ksiądz Paul Pansk
 
 22 listopada 1354 roku wielki mistrz Winrich von Kniprode nadał prawa miejskie Debrznu. Dał mu 150 włók ziemi z jeziorami i łąkami. Osiem dostał [sołtys](https://adamzorib.github.io/czarne/slownik.html#wojt), sześć proboszcz, a cztery Ludwik z Anklam, za służbę. Piętnaście było wspólnych. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Z każdej włoki czynszowej mieszczanie oddawali co roku dziesięć korców zboża i dwie kury. Czynsz z łaźni dzielono na trzy części: dla Krzyżaków, sołtysa i miasta. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) O zboże będzie jeszcze spór. Trzysta lat później.
+Z każdej włoki czynszowej mieszczanie oddawali co roku dziesięć korców zboża i dwie kury. Czynsz z łaźni dzielono na trzy części: dla Krzyżaków, sołtysa i miasta. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W 1664 roku urzędnicy króla zapytali o to zboże. [26](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 ![„Unsir stat Fredeland”](assets/przywilej1354.webp)
 
@@ -42,7 +42,7 @@ Kaplica należała do szpitala, czyli przytułku dla ubogich i chorych. Działa
 
 Miasto prowadziło księgę sądową od około 1388 roku. W XIX wieku streścił ją rektor szkoły, Paul Brennecke. Dzięki niemu wiemy, że były trzy bramy: Wysoka, Młyńska i Rybacka. Od zachodu była furta zwana Lubloch. [17](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=3)
 
-Około 1400 roku Michał Bodek miał budę „przy szkole”. W 1484 roku zapisano nauczyciela Jana. W 1461 roku, w środku wojny, Gertruda Voith dała ćwierć słodowni na „światło palące się po wieczne czasy” w kościele. [17](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=3)
+Około 1400 roku Michał Bodek miał budę „przy szkole”. W 1461 roku, w środku wojny trzynastoletniej, Gertruda Voith dała ćwierć słodowni na „światło palące się po wieczne czasy” w kościele. W 1484 roku zapisano nauczyciela Jana. [17](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=3)
 
 Jest i taki wpis, z lat 1425–1431. Wójt kazał połamać kołem jakiegoś parobka. Kościoły dostały potem pięć starych grzywien na pamięć jego duszy. [17](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=3) Za co go skazano, zapis nie mówi.
 
@@ -50,7 +50,7 @@ Jest i taki wpis, z lat 1425–1431. Wójt kazał połamać kołem jakiegoś p
 
 25 czerwca 1410 roku komtur z Człuchowa pisał list z Debrzna. Stał z wojskiem na granicy. Trzy tygodnie później Krzyżacy przegrali pod Grunwaldem. [7](https://archive.org/details/voigt-geschichte-preussens.-bd.-7-1836)
 
-Debrzno zostało przy nich. W 1413 roku wielki mistrz Heinrich von Plauen podziękował miastu. Mieszczanie, napisał, „bronili się jak nieustraszeni, zacni ludzie”. Zwolnił ich „na wieczne dni” z czynszu za las Babusch, z którego już korzystali. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) O ten las też będzie jeszcze spór.
+Debrzno zostało przy nich. W 1413 roku wielki mistrz Heinrich von Plauen podziękował miastu. Mieszczanie, napisał, „bronili się jak nieustraszeni, zacni ludzie”. Zwolnił ich „na wieczne dni” z czynszu za las Babusch, z którego już korzystali. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W XVII wieku miasto broniło tego lasu przed sąsiadem z Gronowa. [18](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=3)
 
 ![Las Babusch „na wieczne dni”](assets/babusch1413.webp)
 
@@ -62,7 +62,7 @@ Wójtostwo można było odziedziczyć i sprzedać. W 1444 roku połowa przypa
 
 ### Co druga parcela pusta
 
-W 1446 roku miasto było w połowie puste. Krzyżacy policzyli 90 parceli. Mieszkano na 46. [8](https://doi.org/10.15762/ZH.2017.38) Dlaczego, spis nie mówi. Może przez wojny. W tym samym roku komtur z Człuchowa pisał o Związku Pruskim, czyli przymierzu szlachty i miast, które bały się o swoje prawa pod rządami Krzyżaków. Zapewniał, że Debrzno, Człuchów i Czarne wcale do niego nie należały. [365](https://archive.org/details/voigt-geschichte-preussens.-bd.-8-1838/page/n111/mode/1up)
+W 1446 roku miasto było w połowie puste. Krzyżacy policzyli 90 parceli. Mieszkano na 46. [8](https://doi.org/10.15762/ZH.2017.38) Dlaczego, spis nie mówi. Może przez wojny. W tym samym roku komtur z Człuchowa pisał o Związku Pruskim, czyli przymierzu szlachty i miast, które bały się o swoje prawa pod rządami Krzyżaków. Zapewniał, że Debrzno, Człuchów i Czarne wcale do niego nie należały. [364](https://archive.org/details/voigt-geschichte-preussens.-bd.-8-1838/page/n111/mode/1up)
 
 ### Wojna trzynastoletnia
 
@@ -76,7 +76,7 @@ Krzyżacy nie płacili swoim [zaciężnym](https://adamzorib.github.io/czarne/sl
 
 ### Miasto w zastawie
 
-19 lipca 1460 roku król Kazimierz oddał Debrzno w zastaw. Był winien 12 000 węgierskich florenów kasztelanowi z Nakła, Włodkowi, który trzymał dla niego zamek w [Człuchowie](https://adamzorib.github.io/czluchow/#dlug1460). Zapisał mu za to Człuchów, Chojnice, Debrzno, Czarne, Biały Bór i prawie czterdzieści wsi. Debrzno Włodek dostał tylko na papierze. Król sam przyznał w dokumencie, że Chojnice, Czarne i Debrzno zajmuje wróg. Obiecał oddać je Włodkowi, kiedy je odzyska. [366](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=437)
+19 lipca 1460 roku król Kazimierz oddał Debrzno w zastaw. Był winien 12 000 węgierskich florenów kasztelanowi z Nakła, Włodkowi, który trzymał dla niego zamek w [Człuchowie](https://adamzorib.github.io/czluchow/#dlug1460). Zapisał mu za to Człuchów, Chojnice, Debrzno, Czarne, Biały Bór i prawie czterdzieści wsi. Debrzno Włodek dostał tylko na papierze. Król sam przyznał w dokumencie, że Chojnice, Czarne i Debrzno zajmuje wróg. Obiecał oddać je Włodkowi, kiedy je odzyska. [365](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=437)
 
 ### Król pod murami
 
@@ -102,7 +102,7 @@ Cztery lata później mieszczanie zmienili zdanie. Latem 1466 roku król odzysk
 
 W książkach można przeczytać, że Debrzno wróciło do Krzyżaków już we wrześniu 1461 roku. [9](https://www.digitale-sammlungen.de/de/view/bsb11480763?page=34) To najpewniej pomyłka. Wtedy proboszcz i burmistrz wydali im inny Friedland, na wschodzie Prus. Dziś jest to Prawdinsk w Rosji. Już kronikarz z Gdańska dopisał, że chodzi o Friedland „im nidderlande”, czyli „w niższym kraju”. [12](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=596)
 
-„Słownik geograficzny” pisze też, że w 1464 roku krzyżacka załoga, której nie płacono, złupiła i spaliła Debrzno, a potem odeszła. [30](https://www.digitale-sammlungen.de/de/view/bsb11523032?page=437) To najpewniej ta sama pomyłka. Kronikarz z Gdańska opisał taki koniec tamtego drugiego Friedlandu, około marca 1466 roku. A jeszcze pod koniec 1465 roku załoga z Debrzna walczyła po stronie Krzyżaków pod Starogardem. [367](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=643)
+„Słownik geograficzny” pisze też, że w 1464 roku krzyżacka załoga, której nie płacono, złupiła i spaliła Debrzno, a potem odeszła. [30](https://www.digitale-sammlungen.de/de/view/bsb11523032?page=437) To najpewniej ta sama pomyłka. Kronikarz z Gdańska opisał taki koniec tamtego drugiego Friedlandu, około marca 1466 roku. A jeszcze pod koniec 1465 roku załoga z Debrzna walczyła po stronie Krzyżaków pod Starogardem. [366](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=643)
 
 ## 1466–1600 · Kto miał klucz do kościoła?
 
@@ -168,9 +168,9 @@ Theatrum Europaeum, wielka kronika wojen, o zdobyciu „miasteczka Friedland”
 
 ### Kielich z prośbą
 
-Luteranie modlili się na piętrze ratusza „spokojnie i bezpiecznie”. [19](https://www.digitale-sammlungen.de/de/view/bsb10013932?page=393) Mieli kielich z 1623 roku z łacińskim napisem: Friedland daje Ci, Chryste, ten kielich, a Ty chroń wieczerzę i słowo. [18](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=3) Od 1730 do 1768 roku przychodzili tu także luteranie z Wielkopolski, bo tam niszczono im kościoły. [28](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n270) 26 maja 1767 roku Debrzno i dziewiętnaście innych mniejszych miast podpisało w Gniewie wspólny akt. Obiecały poprzeć związek szlachty, która chciała przywrócić dawne prawa wyznań innych niż katolickie. Więcej o tym opowiada kronika [Człuchowa](https://adamzorib.github.io/czluchow/#pieczec1767). [350](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WJZXT7M7ZNKC3J5J2A42SNJGVSL4P4NG?issuepage=2)
+Luteranie modlili się na piętrze ratusza „spokojnie i bezpiecznie”. [19](https://www.digitale-sammlungen.de/de/view/bsb10013932?page=393) Mieli kielich z 1623 roku z łacińskim napisem: Friedland daje Ci, Chryste, ten kielich, a Ty chroń wieczerzę i słowo. [18](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=3) Katolicki kościół stał obok. Miasto płaciło jego proboszczowi sto florenów rocznie. W 1653 roku wizytator zapisał dlaczego: „bo całe miasto jest luterańskie”. [18](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=3)
 
-Katolicki kościół stał obok. Miasto płaciło jego proboszczowi sto florenów rocznie. W 1653 roku wizytator zapisał dlaczego: „bo całe miasto jest luterańskie”. [18](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=3)
+W XVIII wieku, w latach 1730–1768, przychodzili tu na nabożeństwa także luteranie z Wielkopolski, bo tam niszczono im kościoły. [28](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n270) 26 maja 1767 roku Debrzno i dziewiętnaście innych mniejszych miast podpisało w Gniewie wspólny akt. Obiecały poprzeć związek szlachty, która chciała przywrócić dawne prawa wyznań innych niż katolickie. Więcej o tym opowiada kronika [Człuchowa](https://adamzorib.github.io/czluchow/#pieczec1767). [350](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WJZXT7M7ZNKC3J5J2A42SNJGVSL4P4NG?issuepage=2)
 
 ### Ogień, ogień, dżuma
 
@@ -178,17 +178,17 @@ Już w 1620 roku, w czwartek po Wielkanocy, zapaliło się u rajcy Adama Are
 
 ### Folusz dla sukienników
 
-W Debrznie było wielu sukienników. Stara księga ich czeladników wymienia mistrzów od 1591 roku. Cech dwa razy prosił radę o zgodę na [folusz](https://adamzorib.github.io/czarne/slownik.html#folusz). W takim młynie ubijano utkane sukno, żeby było gęste. 3 lipca 1651 roku rada uznała, że folusz przyda się miastu. Kto przeszkadzałby robotnikom, miał zapłacić dziesięć dukatów. Pełna rada miała to jeszcze potwierdzić. Folusz stanął. 2 marca 1769 roku cech sprzedał go za 90 guldenów. Kupił go Christian Jaeger. Podpisał umowę, trzymając pióro, więc najpewniej nie umiał pisać. [18](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=3)
+W Debrznie było wielu sukienników. Stara księga ich czeladników wymienia mistrzów od 1591 roku. Cech dwa razy prosił radę o zgodę na folusz, czyli młyn, w którym ubijano utkane sukno, żeby było gęste. 3 lipca 1651 roku rada uznała, że folusz przyda się miastu. Kto przeszkadzałby robotnikom, miał zapłacić dziesięć dukatów. Pełna rada miała to jeszcze potwierdzić. Folusz stanął. 2 marca 1769 roku cech sprzedał go za 90 guldenów. Kupił go Christian Jaeger. Podpisał umowę, trzymając pióro, więc najpewniej nie umiał pisać. [18](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=3)
 
 ### Potop
 
-W 1655 roku Szwedzi wrócili. Generał Horn zajął Tucholę, Chojnice i Debrzno. W 1659 roku przez miasto szedł z wojskiem Adolf Jan, brat szwedzkiego króla. Ruszył z [Czarnego](https://adamzorib.github.io/czarne/miasto/) przez Debrzno do Człuchowa i Chojnic i zabrał stamtąd szwedzkie załogi. Stary rękopis z Debrzna dodaje, że od 1659 do 1666 roku miasto znosiło jeszcze polskie i inne wojska. Czasem stały tu długo. [368](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=567)
+W 1655 roku Szwedzi wrócili. Generał Horn zajął Tucholę, Chojnice i Debrzno. W 1659 roku przez miasto szedł z wojskiem Adolf Jan, brat szwedzkiego króla. Ruszył z [Czarnego](https://adamzorib.github.io/czarne/miasto/) przez Debrzno do Człuchowa i Chojnic i zabrał stamtąd szwedzkie załogi. Stary rękopis z Debrzna dodaje, że od 1659 do 1666 roku miasto znosiło jeszcze polskie i inne wojska. Czasem stały tu długo. [367](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=567)
 
 ### Kobieta, przy której zabrakło sędziów
 
 W 1658 roku sądzono w Debrznie Gertrudę Mettags, najpewniej o czary. Do sądu brakowało ławników. Sędzia Kirchoff dobrał więc trzech prostych mieszczan. Rada miejska zaskarżyła go do Człuchowa. [18](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=3)
 
-Zamek sędziego nie ukarał. Napisał jednak, że sprawa dotyczy ludzkiego życia i trzeba w niej „wiele namysłu”. Kazał dobrać lepszych sędziów. I sądzić bez zwłoki. [18](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=3) Wyroku nie znamy.
+Zamek sędziego nie ukarał. Napisał jednak, że sprawa dotyczy ludzkiego życia i trzeba w niej „wiele namysłu”. Kazał dobrać lepszych sędziów i sądzić bez zwłoki. [18](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=3) Wyroku nie znamy.
 
 ### Obowiązki dzwonnika
 
@@ -240,9 +240,9 @@ Rada dała mu za to parcelę wolną od podatków. W 1723 roku miał ją po nim
 
 Rada przypomina, jak kołodziej uratował przywileje miasta. [17](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=3)
 
-### 11 września 1697 roku
+### Wielki pożar 1697 roku
 
-Ogień wybuchł w południe. Wystarczyło mu półtorej godziny. [19](https://www.digitale-sammlungen.de/de/view/bsb10013932?page=393) Spłonęły dwa kościoły z pięcioma dzwonami, ratusz, szkoły i browary. Nową wieżę ratusza, w którym modlili się luteranie, skończono jedenaście miesięcy wcześniej. Ocalały trzy domy i, jak przysięgli mieszczanie, trzy browary. Pastor Froböse zapisał, czyje to domy: Jacoba Stargarda, Jürgena Snasego i kowala Erdmanna Boelckego. [18](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=3)
+11 września 1697 roku w południe wybuchł ogień. Miasto spłonęło w półtorej godziny. [19](https://www.digitale-sammlungen.de/de/view/bsb10013932?page=393) Spłonęły dwa kościoły z pięcioma dzwonami, ratusz, szkoły i browary. Nową wieżę ratusza, w którym modlili się luteranie, skończono jedenaście miesięcy wcześniej. Ocalały trzy domy i, jak przysięgli mieszczanie, trzy browary. Pastor Froböse zapisał, czyje to domy: Jacoba Stargarda, Jürgena Snasego i kowala Erdmanna Boelckego. [18](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=3)
 
 Miasto zapamiętało ten dzień. Jeszcze sześć lat później był dniem pokuty. [18](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=3) Datę odlano na wielkim dzwonie. „Spłonął cały Friedland oprócz trzech domów”. [27](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34961_300.67914581/page/n160)
 
@@ -298,7 +298,7 @@ Miasto, które tyle razy płonęło, trzymało 158 drewnianych sikawek. To mniej
 
 ### Sukno na jarmarku
 
-W mieście było siedem jarmarków w roku. Na każdym kupcy z Chojnic i skądinąd kupowali od trzech do czterech tysięcy sztuk sukna. [38](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89) Ilu sukienników mieszkało w samym mieście, nie wiemy na pewno. Urzędowe papiery z 1777 roku podają dziewięciu. [85](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=376) Pastor Goldbeck pisze, że rok później było ich pięćdziesięciu czterech. Taką samą liczbę podaje dla Hammersteinu, dziś Czarnego, a tam urzędnicy naliczyli pięćdziesięciu pięciu. Być może pomylił miasta. [38](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89) [85](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=376) Sukiennicy z Debrzna mieli własny folusz, czyli młyn do zagęszczania tkaniny. Król sprowadził tu dwanaście rodzin z Saksonii. [38](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89) Od 1786 roku w mieście stał batalion fizylierów, czyli lekkiej piechoty. [38](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89)
+W mieście było siedem jarmarków w roku. Na każdym kupcy z Chojnic i skądinąd kupowali od trzech do czterech tysięcy sztuk sukna. [38](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89) Ilu sukienników mieszkało w samym mieście, nie wiemy na pewno. Urzędowe papiery z 1777 roku podają dziewięciu. [85](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=376) Pastor Goldbeck pisze, że rok później było ich pięćdziesięciu czterech. Taką samą liczbę podaje dla Hammersteinu, dziś Czarnego, a tam urzędnicy naliczyli pięćdziesięciu pięciu. Być może pomylił miasta. [38](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89) [85](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=376) Goldbeck podaje też, że sukiennicy z Debrzna mieli własny folusz. [38](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89) Cech sprzedał jednak swój folusz już w 1769 roku. [18](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=3) Skąd ta różnica, nie wiemy. Król sprowadził tu dwanaście rodzin z Saksonii. [38](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89) Od 1786 roku w mieście stał batalion fizylierów, czyli lekkiej piechoty. [38](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89)
 
 Na wzgórzu były 223 domy, a niżej trzy jeziora z karpiami. Strumyk latem wysychał, a wiosną porywał drzewa z ogrodów. Pastor Goldbeck, który to opisał, wiedział nawet, skąd miasto ma las Babusch: od Krzyżaków, „za wierną służbę w czasie wojny”. [38](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89) W dokumencie z 1413 roku mowa jest jednak tylko o darowanym czynszu. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -332,7 +332,7 @@ W marcu 1794 roku ojciec i syn wracali nocą z workiem ziemniaków. Zabłąd
 
 ### Dwa tygodnie głodu
 
-W tym samym roku w Polsce wybuchło powstanie. Kosynierzy do Debrzna nie doszli, ale bano się ich. Z całej okolicy wywieziono zboże. Rodzina Klödena przez dwa tygodnie jadła samą kaszę jęczmienną na wodzie. Pod miastem znaleziono człowieka, który umarł z głodu. Miał w ustach sieczkę. [81](https://www.digitale-sammlungen.de/de/view/bsb11182382?page=74)
+W 1794 roku w Polsce wybuchło powstanie. Kosynierzy do Debrzna nie doszli, ale bano się ich. Z całej okolicy wywieziono zboże. Rodzina Klödena przez dwa tygodnie jadła samą kaszę jęczmienną na wodzie. Pod miastem znaleziono człowieka, który umarł z głodu. Miał w ustach sieczkę. [81](https://www.digitale-sammlungen.de/de/view/bsb11182382?page=74)
 
 Każdej bramy pilnowało dwóch poborców podatków. Chłopiec co rano patrzył, jak ojciec idzie na wartę. Gospodarz domu czekał na powstańców i odgrażał się lokatorom. Tak zapamiętał to Klöden, który o Polakach pisał z niechęcią. [81](https://www.digitale-sammlungen.de/de/view/bsb11182382?page=74)
 
@@ -370,7 +370,7 @@ W styczniu 1796 roku rodzina wyjechała. [84](https://www.digitale-sammlungen.
 
 Cech piekarzy powstał w Debrznie w 1742 roku. Pilnował, żeby nikt nie zarabiał kosztem kolegi. Kto pierwszy wyprzedał towar na rynku, musiał pomóc sprzedawać drugiemu. Dopóki stary chleb leżał, świeżego nie wolno było piec. Na liście mistrzów pierwszy stoi Jacob Blankenfeldt. [108](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/98/)
 
-Pod koniec stulecia składki płaciło już tylko dwóch mistrzów. O czwartym zapisano, że rozwiódł się i włóczy po świecie. W 1834 roku cech nie chciał i nie mógł zapłacić za leczenie chorego czeladnika. Przegrał w sądzie. W 1846 roku oddał na ten rachunek ostatnie trzy talary. [108](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/98/)
+Pod koniec stulecia składki płaciło już tylko dwóch mistrzów z pięciu. Trzeci wyjechał, czwarty rozwiódł się i włóczył po świecie, a piąty rzucił zawód. W 1834 roku cech nie chciał i nie mógł zapłacić za leczenie chorego czeladnika. Przegrał w sądzie. W 1846 roku oddał na ten rachunek ostatnie trzy talary. [108](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/98/)
 
 ### Złoto zaszyte w ubraniu
 
@@ -380,9 +380,9 @@ W nocy z 26 na 27 listopada zabili ją na poczcie pod Augsburgiem ludzie, z k
 
 ### Nocleg w drodze
 
-W styczniu 1813 roku resztki wojsk Napoleona uciekały z Rosji. Goniły je wojska rosyjskie. W tym samym czasie nowy pruski batalion szedł spod Grudziądza na Pomorze. Prowadził go major von Schutter. W Kamieniu Krajeńskim Prusacy spotkali marszałka Mortiera i kilkuset ludzi ze starej gwardii Napoleona. 17 stycznia o trzeciej nad ranem zaatakowali tam Kozacy, konni żołnierze rosyjskiego cara. [386](https://www.digitale-sammlungen.de/de/view/bsb10595465?page=9)
+W styczniu 1813 roku resztki wojsk Napoleona uciekały z Rosji. Goniły je wojska rosyjskie. W tym samym czasie nowy pruski batalion szedł spod Grudziądza na Pomorze. Prowadził go major von Schutter. W Kamieniu Krajeńskim Prusacy spotkali marszałka Mortiera i kilkuset ludzi ze starej gwardii Napoleona. 17 stycznia o trzeciej nad ranem zaatakowali tam Kozacy, konni żołnierze rosyjskiego cara. [385](https://www.digitale-sammlungen.de/de/view/bsb10595465?page=9)
 
-Major chciał po prostu iść dalej, do Debrzna. Uciekający Francuzi przepchnęli się jednak przez jego oddział. Prusacy musieli więc osłaniać ich odwrót. Kozacy jechali za nimi godzinę, ale nie zaatakowali. Batalion przenocował w Debrznie i 18 stycznia ruszył w dalszą drogę. [386](https://www.digitale-sammlungen.de/de/view/bsb10595465?page=9) Jak zapamiętali tę noc mieszkańcy, nie wiemy.
+Major chciał po prostu iść dalej, do Debrzna. Uciekający Francuzi przepchnęli się jednak przez jego oddział. Prusacy musieli więc osłaniać ich odwrót. Kozacy jechali za nimi godzinę, ale nie zaatakowali. Batalion przenocował w Debrznie i 18 stycznia ruszył w dalszą drogę. [385](https://www.digitale-sammlungen.de/de/view/bsb10595465?page=9) Jak zapamiętali tę noc mieszkańcy, nie wiemy.
 
 ### Spinki księdza i medale żołnierzy
 
@@ -396,7 +396,7 @@ Batalion ukląkł i jeszcze raz złożył przysięgę królowi. Pod wieczór of
 
 Około 1819 roku w mieście wciąż tkano sukno i płótno. [86](https://www.digitale-sammlungen.de/de/view/bsb10429262?page=619) W 1835 roku pisano, że miasto dalej żyje z tkania, ale sprzedaż sukna bardzo spadła. [39](https://www.digitale-sammlungen.de/de/view/bsb10013868?page=406) W 1839 i 1858 roku tkanie wciąż wymieniano w opisach. [87](https://www.digitale-sammlungen.de/de/view/bsb10778574?page=665) [41](https://www.digitale-sammlungen.de/de/view/bsb10014359?page=956) W spisie telefonów z 1914 roku nie ma ani jednej fabryki sukna. [101](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n231/mode/1up) Kiedy stanął ostatni warsztat, nie wiemy.
 
-### Zaraz po pierwszej w nocy
+### Nocny pożar w 1822 roku
 
 29 kwietnia 1822 roku, zaraz po pierwszej w nocy, zapaliło się w domu na tyłach podwórza. Ogień szedł bardzo szybko. Ludzi, którzy dopiero zasnęli, ledwo udało się dobudzić. Uciekali nadzy. Spłonęło dwanaście domów, a siedemdziesiąt osób straciło dach nad głową. Przepadły ubrania, chleb i ziarno na siew. Jednemu gospodarzowi spaliło się dziewiętnaście świń i osiem krów. [311](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YAFI4UMHLGICBCGGH26SAWMOV3QJRE5E?issuepage=9)
 
@@ -412,13 +412,13 @@ W lipcu pastor dziękował za dary z daleka. Dar przysłał pułkownik von Led
 
 W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki są nazwiska tych, którzy ją zamówili. Z Debrzna zrobiły to dwie strony: szkoła miejska i protokolant Bornemann. [220](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=29) Zamówiły ją też szkoły w [czterdziestu trzech wsiach](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) z naszego portalu.
 
-### Godzina
+### Pożar w czerwcu 1830 roku
 
 2 czerwca 1830 roku o wpół do pierwszej w nocy wybuchł pożar. Po godzinie nie było sześciu domów, pięćdziesięciu czterech stodół, trzydziestu sześciu stajni i ośmiu szop. Ludzie stracili chleb, ziarno na siew i bydło. [42](https://www.digitale-sammlungen.de/de/view/bsb10502749?page=816)
 
 ### Trzy domy na dzwonie
 
-W tym samym roku przelano wielki dzwon, ten z napisem o trzech ocalałych domach. Napis zostawiono. Kończył się słowami, że dzwon kupiono za datki parafian. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34961_300.67914581/page/n160/mode/1up) Czy przelano go z powodu nowego pożaru, nie wiemy.
+W 1830 roku przelano wielki dzwon, ten z napisem o trzech ocalałych domach. Napis zostawiono. Kończył się słowami, że dzwon kupiono za datki parafian. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34961_300.67914581/page/n160/mode/1up) Czy przelano go z powodu nowego pożaru, nie wiemy.
 
 ![Co było napisane na dzwonie](assets/dzwon1830.webp)
 
@@ -444,13 +444,13 @@ Siedział dziewiętnaście miesięcy. 17 lipca 1851 roku stanął w Chojnicach
 
 ### Burmistrz z innego Friedlandu
 
-W czerwcu 1857 roku gazeta z Berlina napisała o burmistrzu Schleglu z „Preuß. Friedland”. Sąd w Królewcu skazał go na trzy lata więzienia, bo w kasie brakowało 2220 talarów. [317](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X7YCZJQDUJ7GV2PGU4NFGRRK5FSZLDN4?issuepage=5) Wygląda to na wiadomość o Debrznie, ale gazeta pomyliła miasta. Schlegel był burmistrzem Friedlandu w Prusach Wschodnich. [382](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZ7UT3OQVPFTKLGXVLU7BQYQX7X35YKP?issuepage=4) Dziś to Prawdinsk w Rosji. W 1858 roku tamtejszy sąd zapowiedział licytację jego mebli, fortepianu i futra. [381](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MLSZPAFE7HYJ5ZIIH7F4VFINKFYXDY43?issuepage=4)
+W czerwcu 1857 roku gazeta z Berlina napisała o burmistrzu Schleglu z „Preuß. Friedland”. Sąd w Królewcu skazał go na trzy lata więzienia, bo w kasie brakowało 2220 talarów. [317](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X7YCZJQDUJ7GV2PGU4NFGRRK5FSZLDN4?issuepage=5) Wygląda to na wiadomość o Debrznie, ale gazeta pomyliła miasta. Schlegel był burmistrzem Friedlandu w Prusach Wschodnich. [381](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZ7UT3OQVPFTKLGXVLU7BQYQX7X35YKP?issuepage=4) Dziś to Prawdinsk w Rosji. W 1858 roku tamtejszy sąd zapowiedział licytację jego mebli, fortepianu i futra. [380](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MLSZPAFE7HYJ5ZIIH7F4VFINKFYXDY43?issuepage=4)
 
 ![Meble, fortepian i futro](assets/u_licytacja1858.webp)
 
-Sąd we Friedlandzie w Prusach Wschodnich sprzedaje rzeczy byłego burmistrza Schlegla. [381](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MLSZPAFE7HYJ5ZIIH7F4VFINKFYXDY43?issuepage=4)
+Sąd we Friedlandzie w Prusach Wschodnich sprzedaje rzeczy byłego burmistrza Schlegla. [380](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MLSZPAFE7HYJ5ZIIH7F4VFINKFYXDY43?issuepage=4)
 
-W Debrznie rządził kto inny. W 1846 roku burmistrzem był Kossak. [103](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=152) W 1856 roku wybrano na dwanaście lat Dannebauma, który studiował teologię. [102](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=150) Pomógł potem założyć miejską szkołę średnią. Zmarł 13 kwietnia 1890 roku, już na emeryturze. [62](https://archive.org/details/kpbc.umk.pl.1764_Programm_des_vollberechtiger_1891_001_242977) Ile zarabiał burmistrz, wiemy z 1872 roku: czterysta talarów rocznie. [93](https://www.digitale-sammlungen.de/de/view/bsb10937992?page=556)
+W Debrznie rządził kto inny. W 1846 roku burmistrzem był Kossak. [103](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=152) W 1856 roku wybrano na dwanaście lat Dannebauma, który studiował teologię. [102](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=150) Pomógł potem założyć miejską szkołę średnią. Zmarł 13 kwietnia 1890 roku, już na emeryturze. [62](https://archive.org/details/kpbc.umk.pl.1764_Programm_des_vollberechtiger_1891_001_242977)
 
 ### Dwudziestu baptystów
 
@@ -474,21 +474,21 @@ Inne miasta biły się o kolej. Debrzno też jej chciało, ale nie dostało. Mi
 
 ### Las, konie i cegły
 
-Miasto miało las Babusch jeszcze z czasów krzyżackich. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W latach sześćdziesiątych XIX wieku magistrat wystawiał tamtejsze drzewa na licytację. Na 9 grudnia 1864 roku zapowiedział sprzedaż około 500 dębów, które stały jeszcze na pniu. Kupcy mieli się zebrać w gospodzie Wendelera. [371](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q3F7TGRK2TITCQSNRMLBIKIGU6EVNKTW?issuepage=11) W styczniu 1867 roku miało pójść około 3500 sosen i 300 dębów, [372](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4SSO5DZFCPMZW5SJOYDXXYNTFNSYMJWB?issuepage=7) a w styczniu 1869 roku około 4000 sosen. [373](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SYQHDARNZUYP4TUO64EFJGSS5K53PJG6?issuepage=7) Ile drzew naprawdę ścięto, ogłoszenia nie mówią.
+Miasto miało las Babusch jeszcze z czasów krzyżackich. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W latach sześćdziesiątych XIX wieku magistrat wystawiał tamtejsze drzewa na licytację. Na 9 grudnia 1864 roku zapowiedział sprzedaż około 500 dębów, które stały jeszcze na pniu. Kupcy mieli się zebrać w gospodzie Wendelera. [370](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q3F7TGRK2TITCQSNRMLBIKIGU6EVNKTW?issuepage=11) W styczniu 1867 roku miało pójść około 3500 sosen i 300 dębów, [371](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4SSO5DZFCPMZW5SJOYDXXYNTFNSYMJWB?issuepage=7) a w styczniu 1869 roku około 4000 sosen. [372](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SYQHDARNZUYP4TUO64EFJGSS5K53PJG6?issuepage=7) Ile drzew naprawdę ścięto, ogłoszenia nie mówią.
 
 ![Pięćset dębów](assets/u_babdeby1864.webp)
 
-Magistrat ogłasza licytację dębów z lasu Babusch na 9 grudnia 1864 roku. [371](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q3F7TGRK2TITCQSNRMLBIKIGU6EVNKTW?issuepage=11)
+Magistrat ogłasza licytację dębów z lasu Babusch na 9 grudnia 1864 roku. [370](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q3F7TGRK2TITCQSNRMLBIKIGU6EVNKTW?issuepage=11)
 
-Część lasu wycięto wcześniej. Strona gminy podaje, że w 1861 roku założono tam folwark. [369](https://turystyka.debrzno.pl/palac-w-boboszewie/) W październiku 1867 roku rolnik z Babuscha ostrzegał w berlińskiej gazecie przed złymi nasionami buraków. Kupił je na próbę i nic dobrego z nich nie wyrosło. [370](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6VYVFCU7ZHNKIXFJQDLE42OPB3TXZIX2?issuepage=10) W październiku 1879 roku właścicielem majątku był Ferdinand von Schuckmann. [374](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XE3Y65MAT6F4DQVPYXM767F354OCEWOO?issuepage=9) Kiedy i za ile miasto oddało tę ziemię, nie wiemy. W sierpniu 1887 roku majątek miał Hugo Zander. Gazeta wymieniła go wtedy wśród zaręczonych. [404](https://www.deutsche-digitale-bibliothek.de/newspaper/item/URC2LRHN2KWOOOJPF6FX4TQNXG3Q2ZUX?issuepage=6)
+Część lasu wycięto wcześniej. Strona gminy podaje, że w 1861 roku założono tam folwark. [368](https://turystyka.debrzno.pl/palac-w-boboszewie/) W październiku 1867 roku rolnik z Babuscha ostrzegał w berlińskiej gazecie przed złymi nasionami buraków. Kupił je na próbę i nic dobrego z nich nie wyrosło. [369](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6VYVFCU7ZHNKIXFJQDLE42OPB3TXZIX2?issuepage=10) W październiku 1879 roku właścicielem majątku był Ferdinand von Schuckmann. [373](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XE3Y65MAT6F4DQVPYXM767F354OCEWOO?issuepage=9) Kiedy i za ile miasto oddało tę ziemię, nie wiemy. W sierpniu 1887 roku majątek miał Hugo Zander. Gazeta wymieniła go wtedy wśród zaręczonych. [403](https://www.deutsche-digitale-bibliothek.de/newspaper/item/URC2LRHN2KWOOOJPF6FX4TQNXG3Q2ZUX?issuepage=6)
 
-W 1895 roku działała tu cegielnia parowa. Miała cegły, dachówki i rury. [375](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A6GV7WA4UYRDFEKHQKGSHOWGJ2WCMVNV?issuepage=9) Majątek miał już wtedy najpewniej Fengler. Jesienią tego roku Fengler z Babuscha wszedł do zarządu nowej kasy pożyczkowej w Grunau, dziś [Starym Gronowie](https://adamzorib.github.io/stare-gronowo/). [405](https://www.deutsche-digitale-bibliothek.de/newspaper/item/36J4UM4F6RNSRFTQ7HGJL2AIJZFWO3DD?issuepage=14) W listopadzie 1905 roku sąd wpisał cegielnię do rejestru. Właścicielem majątku i cegielni był wtedy Wilhelm Fengler. [377](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CFROAM7G265HBPM5Y4LARLZZ5LZGZDFK?issuepage=31) Majątek hodował też konie. W sierpniu 1901 roku sprzedawał sześć do ośmiu koni roboczych i pięć źrebiąt, bo brakowało paszy i miejsca. [376](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4CVUUFSH5746UQSP2OQTRJRCTGACPKUZ?issuepage=11) W grudniu 1910 roku koni znowu było za dużo. [378](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4WBUW6NCOUT4AQNFW6BEZDKYT57W6ENW?issuepage=18)
+W 1895 roku działała tu cegielnia parowa. Miała cegły, dachówki i rury. [374](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A6GV7WA4UYRDFEKHQKGSHOWGJ2WCMVNV?issuepage=9) Majątek miał już wtedy najpewniej Fengler. Jesienią tego roku Fengler z Babuscha wszedł do zarządu nowej kasy pożyczkowej w Grunau, dziś [Starym Gronowie](https://adamzorib.github.io/stare-gronowo/). [404](https://www.deutsche-digitale-bibliothek.de/newspaper/item/36J4UM4F6RNSRFTQ7HGJL2AIJZFWO3DD?issuepage=14) W listopadzie 1905 roku sąd wpisał cegielnię do rejestru. Właścicielem majątku i cegielni był wtedy Wilhelm Fengler. [376](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CFROAM7G265HBPM5Y4LARLZZ5LZGZDFK?issuepage=31) Majątek hodował też konie. W sierpniu 1901 roku sprzedawał sześć do ośmiu koni roboczych i pięć źrebiąt, bo brakowało paszy i miejsca. [375](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4CVUUFSH5746UQSP2OQTRJRCTGACPKUZ?issuepage=11) W grudniu 1910 roku koni znowu było za dużo. [377](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4WBUW6NCOUT4AQNFW6BEZDKYT57W6ENW?issuepage=18)
 
 ![Konie na sprzedaż](assets/u_babkonie1901.webp)
 
-Majątek Babusch sprzedaje sześć do ośmiu koni i pięć źrebiąt. Brakuje paszy i miejsca. [376](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4CVUUFSH5746UQSP2OQTRJRCTGACPKUZ?issuepage=11)
+Majątek Babusch sprzedaje sześć do ośmiu koni i pięć źrebiąt. Brakuje paszy i miejsca. [375](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4CVUUFSH5746UQSP2OQTRJRCTGACPKUZ?issuepage=11)
 
-W styczniu 1914 roku gazeta podała, że Fengler sprzedał Babusch. Za 530 mórg, czyli ponad 130 hektarów, dostał 360 000 marek. Kupił je rolnik A. Zander ze [Strzeczony](https://adamzorib.github.io/strzeczona/), który wcześniej mieszkał w [Barkowie](https://adamzorib.github.io/barkowo/). [379](https://www.deutsche-digitale-bibliothek.de/newspaper/item/246BNXZO5MCFJPKPQB4C4JU24Q6UZKFA?issuepage=13) W maju sąd wpisał cegielnię na nazwisko Artura Zandera. [380](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K7GTX7LPRRMW5S5C3FKOUQFTVLN2L5DO?issuepage=19) Czy był krewnym Hugona, nie wiemy. Kalendarz na 1932 rok wymienia Zandera z Babuscha w wydziale powiatowym, czyli w zarządzie powiatu. [406](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/139/) Dawny Babusch to dziś Boboszewo.
+W styczniu 1914 roku gazeta podała, że Fengler sprzedał Babusch. Za 530 mórg, czyli ponad 130 hektarów, dostał 360 000 marek. Kupił je rolnik A. Zander ze [Strzeczony](https://adamzorib.github.io/strzeczona/), który wcześniej mieszkał w [Barkowie](https://adamzorib.github.io/barkowo/). [378](https://www.deutsche-digitale-bibliothek.de/newspaper/item/246BNXZO5MCFJPKPQB4C4JU24Q6UZKFA?issuepage=13) W maju sąd wpisał cegielnię na nazwisko Artura Zandera. [379](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K7GTX7LPRRMW5S5C3FKOUQFTVLN2L5DO?issuepage=19) Czy był krewnym Hugona, nie wiemy. Kalendarz na 1932 rok wymienia Zandera z Babuscha w wydziale powiatowym, czyli w zarządzie powiatu. [405](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/139/) Dawny Babusch to dziś Boboszewo.
 
 ### Bolesne dziecko miasta
 
@@ -506,21 +506,19 @@ W 1872 roku burmistrz dostawał czterysta talarów rocznie, dwaj policjanci st
 
 ### Dyrektor, który umiał budzić
 
-1 lipca 1876 roku dyrektorem seminarium został Georg Gotthardt Seeliger. Miał 34 lata. Pochodził ze Śląska. Studiował teologię, był pastorem, a potem pracował w seminariach nauczycielskich. Przed przyjazdem ożenił się po raz drugi, z Anną Ranke. Kierował szkołą ponad sześć lat. Uczyło się pod nim jedenaście kursów, czyli klas, niektóre tylko przez część nauki. [410](https://archive.org/details/pbc.gda.pl.Od_17240_8_1914/page/n21)
+1 lipca 1876 roku dyrektorem seminarium został Georg Gotthardt Seeliger. Miał 34 lata. Pochodził ze Śląska. Studiował teologię, był pastorem, a potem pracował w seminariach nauczycielskich. Przed przyjazdem ożenił się po raz drugi, z Anną Ranke. Kierował szkołą ponad sześć lat. Uczyło się pod nim jedenaście kursów, czyli klas, niektóre tylko przez część nauki. [409](https://archive.org/details/pbc.gda.pl.Od_17240_8_1914/page/n21)
 
 ![Dyrektor Georg Seeliger](assets/u_seeliger1914.webp)
 
-Portret z almanachu szkolnego na 1914 rok, wydrukowany już po śmierci Seeligera. Ma na nim 63 lata, więc zdjęcie powstało około 1905 roku. Seminarium w Debrznie kierował ponad dwadzieścia lat wcześniej. [410](https://archive.org/details/pbc.gda.pl.Od_17240_8_1914/page/n21)
+Portret z almanachu szkolnego na 1914 rok, wydrukowany już po śmierci Seeligera. Ma na nim 63 lata, więc zdjęcie powstało około 1905 roku. Seminarium w Debrznie kierował ponad dwadzieścia lat wcześniej. [409](https://archive.org/details/pbc.gda.pl.Od_17240_8_1914/page/n21)
 
-W 1914 roku jego życiorys wydrukował almanach szkolny z Gdańska. Autor chwalił lekcje Seeligera i napisał, że dyrektor przygotowywał je co do drobiazgu. Napisał też o jego wadzie. Seeliger byłby jeszcze większym nauczycielem i wychowawcą, gdyby „jego porywczy temperament nie spłatał mu niejednego złego figla”. Przykładów autor nie podał. [410](https://archive.org/details/pbc.gda.pl.Od_17240_8_1914/page/n21)
+W 1914 roku jego życiorys wydrukował almanach szkolny z Gdańska. Autor chwalił lekcje Seeligera i napisał, że dyrektor przygotowywał je co do drobiazgu. Napisał też o jego wadzie. Seeliger byłby jeszcze większym nauczycielem i wychowawcą, gdyby „jego porywczy temperament nie spłatał mu niejednego złego figla”. Przykładów autor nie podał. [409](https://archive.org/details/pbc.gda.pl.Od_17240_8_1914/page/n21)
 
-1 października 1882 roku Seeligera przeniesiono do seminarium w Alt-Döbern w Brandenburgii. Zmarł 18 maja 1913 roku. „Ten, który umiał obudzić wszystko, co śpi, jest teraz cichym człowiekiem”, napisano o nim w almanachu. [410](https://archive.org/details/pbc.gda.pl.Od_17240_8_1914/page/n21)
+1 października 1882 roku Seeligera przeniesiono do seminarium w Alt-Döbern w Brandenburgii. Zmarł 18 maja 1913 roku. „Ten, który umiał obudzić wszystko, co śpi, jest teraz cichym człowiekiem”, napisano o nim w almanachu. [409](https://archive.org/details/pbc.gda.pl.Od_17240_8_1914/page/n21)
 
 ### Strajk na porannej modlitwie
 
 W 1877 roku katoliccy chłopcy z nowej szkoły, tej z 1872 roku, przestali przychodzić na poranną modlitwę. Śpiewano na niej ze szkolnego śpiewnika, a teksty czytano z książki do nabożeństwa. Nauczyciel Hayn napisał, że „strajkowali”. Popierał ich proboszcz Konitzer. [94](https://www.digitale-sammlungen.de/de/view/bsb11350203?page=371) Państwo pruskie walczyło wtedy z Kościołem katolickim. Znamy tylko relację Hayna, a on stał po drugiej stronie sporu.
-
-Większość dzieci chodziła do zwykłej miejskiej szkoły. W 1887 roku uczyło się w niej 465 dzieci. Uczyło ich pięciu mężczyzn, jedna kobieta, Marie Bonin, i rektor. Rektor Max Droysen był z nich najmłodszy. Gdy się rodził, Heinrich Eggert był już od siedemnastu lat po seminarium. [196](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n89/mode/1up) Eggert odszedł na emeryturę 1 października 1894 roku. Przepracował w tej szkole pięćdziesiąt jeden lat bez przerwy. [231](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_232_247771/page/n5) Miasto nadało mu honorowe obywatelstwo. Zmarł 16 grudnia 1899 roku. [249](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_298_259543/page/n4) W wykazie z listopada 1900 roku do miasta doliczono szkołę na wybudowaniach, czyli przy gospodarstwach za miastem. Razem było siedem posad nauczycieli. [293](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
 
 ### Najmniejszy pierwszoklasista
 
@@ -534,7 +532,7 @@ W czerwcu 1882 roku cała szkoła pojechała wozami do [Czarnego](https://adam
 
 Szkoła zbierała też stare rzeczy. Rolnik Rieck przyniósł jej kulę armatnią, a uczeń Rübsamen 136 monet. Kotlarz Voss oddał papiery swojego cechu. [210](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929/page/n21)
 
-### Ogień o siódmej rano
+### Pożar i grypa w seminarium
 
 W kwietniu 1885 roku, najpewniej trzynastego, o siódmej rano zapaliło się seminarium nauczycielskie. Szkodę oceniono na 45 tysięcy marek. Ucierpiało też wielu uczniów. [43](https://www.digitale-sammlungen.de/de/view/bsb11463860?page=136) Spłonął dach, a najwyższe piętro z sypialniami wypaliło się w środku. Przy odbudowie drewniane schody na strych zastąpiono murowanymi. Dach znów pokryto łupkiem. [44](https://www.digitale-sammlungen.de/de/view/bsb11452612?page=182)
 
@@ -556,11 +554,15 @@ Drzeworyt O. Ebla z berlińskiego pisma budowlanego. Tego kościoła już nie m
 
 ### Szkoła przechodzi na państwo
 
-23 kwietnia 1887 roku po długich rozmowach miasto oddało szkołę państwu. [61](https://archive.org/details/kpbc.umk.pl.1761_Programm_des_vollberechtiger_1888_001_242966) Najwięcej zrobił dla tego profesor Joseph Henneke. Uczył tu przez trzydzieści cztery lata, a przewodniczył też radzie miejskiej. [67](https://archive.org/details/kpbc.umk.pl.1783_Preusich_Friedland_Konigliches_Progymnasium_zu_1911_001_243534)
+23 kwietnia 1887 roku po długich rozmowach miasto oddało szkołę państwu. [61](https://archive.org/details/kpbc.umk.pl.1761_Programm_des_vollberechtiger_1888_001_242966) Najwięcej zabiegał o to profesor Joseph Henneke. Uczył tu przez trzydzieści cztery lata, a przewodniczył też radzie miejskiej. [67](https://archive.org/details/kpbc.umk.pl.1783_Preusich_Friedland_Konigliches_Progymnasium_zu_1911_001_243534)
 
 Na początku sierpnia 1890 roku gazeta powtórzyła pogłoskę, że władze chcą zamknąć tę szkołę. Miała 120 uczniów, co roku mniej. Nie miała też najwyższej klasy, więc nie można tu było zdać matury. Autor wiadomości wolałby pełne gimnazjum. Jeśli to niemożliwe, to szkołę bez łaciny. [348](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_180_232223/page/n1) Szkoły nie zamknięto. W 1912 roku uczniowie nadal zdawali tu egzaminy. [68](https://archive.org/details/kpbc.umk.pl.1784_Konigliches_Progymnasium_zu_1912_001_237039)
 
 Szkolny woźny Friedrich Nitz był z zawodu murarzem. Budował ten gmach i okaleczył sobie przy tym rękę. Dostał więc posadę woźnego. Służył dwadzieścia dwa lata pod pięcioma dyrektorami. Umarł 2 września 1899 roku. [64](https://archive.org/details/kpbc.umk.pl.1773_Preusich_Friedland_Konigliches_Progymnasium_zu_1900_001_243524)
+
+### Zwykła miejska szkoła
+
+Większość dzieci chodziła do zwykłej miejskiej szkoły. W 1887 roku uczyło się w niej 465 dzieci. Uczyło ich pięciu mężczyzn, jedna kobieta, Marie Bonin, i rektor. Rektor Max Droysen był z nich najmłodszy. Gdy się rodził, Heinrich Eggert był już od siedemnastu lat po seminarium. [196](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n89/mode/1up) Eggert odszedł na emeryturę 1 października 1894 roku. Przepracował w tej szkole pięćdziesiąt jeden lat bez przerwy. [231](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_232_247771/page/n5) Miasto nadało mu honorowe obywatelstwo. Zmarł 16 grudnia 1899 roku. [249](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_298_259543/page/n4) W wykazie z listopada 1900 roku do miasta doliczono szkołę na wybudowaniach, czyli przy gospodarstwach za miastem. Razem było siedem posad nauczycieli. [293](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
 
 ### Dwieście litrów w dwie minuty
 
@@ -592,10 +594,6 @@ W styczniu 1891 roku śnieg zasypał drogi. Do Debrzna trudno było dojechać,
 
 Przed sądem stanął jednak on sam. Kierownik zeznał, że nic o tym nie wie. Sąd uznał, że Burchardt go obraził. Karano go już kiedyś za obrazę kolejarza. Dostał 60 marek kary, ponad dwa razy tyle, ile kosztowała lampa. [244](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_182_245752/page/n2)
 
-### Cieśla w sądzie
-
-W maju 1891 roku urzędowa gazeta podała skład nowego sądu rozjemczego w Człuchowie. Rozstrzygał on spory o renty dla starych i niezdolnych do pracy robotników. Zasiadali w nim ławnicy: dziesięciu od pracodawców i dziesięciu od ubezpieczonych. [351](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) Wśród ubezpieczonych był cieśla Johann Salchau z Debrzna. [351](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7)
-
 ### Nie ten nabój
 
 We wrześniu 1891 roku w Debrznie stały dwa bataliony piechoty. Jedzenie zdrożało już pod koniec sierpnia, bo kupowano tu na zapas dla żołnierzy i koni. [242](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_204_245775/page/n2) Za to na rynku grała orkiestra i były tańce. 11 września za [Uniechowem](https://adamzorib.github.io/uniechow/) ćwiczyły piechota, artyleria i ułani. Zwłaszcza młodzież w Debrznie dostała od tego gorączki, żartowała gazeta. [243](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_214_245786/page/n1)
@@ -620,7 +618,7 @@ Tej samej jesieni kilku mieszkańców prosiło powiat o pieniądze na studnię 
 
 Katolicy mieli kościół z drewna i gliny, z malowanym sufitem z desek. W 1883 roku jego stan był zły. W wieży tkwił kawałek średniowiecznego muru. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34961_300.67914581/page/n160/mode/1up) Parafia podaje, że stary kościół rozebrano w 1890 roku i modlono się w tymczasowej kaplicy, tam gdzie dziś stoi poczta. [195](https://debrzno-salezjanie.pl/historia-dziela/) Gazeta mówi co innego. W kwietniu 1891 roku budowniczy powiatowy obejrzał stary kościół. W piątek 24 kwietnia władze go zamknęły, a w niedzielę katolicy z Debrzna mieli mszę w [Strzeczonie](https://adamzorib.github.io/strzeczona/). [246](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_097_245541/page/n2) Rozebrano go więc najpewniej dopiero potem.
 
-O nowy parafia długo się spierała. Chciała dużego, a rząd się nie zgadzał. W kwietniu 1894 roku postanowił budować według własnego planu, bez oglądania się na protesty. [233](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_091_246863/page/n4) W maju, na trzeci dzień Zielonych Świąt, wikariusz generalny Lüdtke poświęcił kamień węgielny. Procesja szła z kaplicy na miejsce, gdzie stał stary kościół. Przyszli wierni z miasta i z pięciu wsi z kościołami filialnymi, a także urzędnicy i szkoły. [232](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_121_246893/page/n4) W sierpniu szukano już szklarza do okien. [47](https://www.digitale-sammlungen.de/de/view/bsb11452385?page=1014) Na sobotę 17 lipca 1897 roku zapowiedziano poświęcenie nowego kościoła. Przyjechał biskup Leon Redner z Pelplina. [383](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_166_264651/page/n1) 19 lipca pojechał z Debrzna dalej, do powiatu złotowskiego. [384](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_169_264654/page/n1) Parafia podaje 17 czerwca, [195](https://debrzno-salezjanie.pl/historia-dziela/) ale to najpewniej pomyłka o miesiąc. Ten kościół stoi do dziś. [139](https://pl.wikipedia.org/wiki/Debrzno)
+O nowy parafia długo się spierała. Chciała dużego, a rząd się nie zgadzał. W kwietniu 1894 roku postanowił budować według własnego planu, bez oglądania się na protesty. [233](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_091_246863/page/n4) W maju, na trzeci dzień Zielonych Świąt, wikariusz generalny Lüdtke poświęcił kamień węgielny. Procesja szła z kaplicy na miejsce, gdzie stał stary kościół. Przyszli wierni z miasta i z pięciu wsi z kościołami filialnymi, a także urzędnicy i szkoły. [232](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_121_246893/page/n4) W sierpniu szukano już szklarza do okien. [47](https://www.digitale-sammlungen.de/de/view/bsb11452385?page=1014) Na sobotę 17 lipca 1897 roku zapowiedziano poświęcenie nowego kościoła. Przyjechał biskup Leon Redner z Pelplina. [382](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_166_264651/page/n1) 19 lipca pojechał z Debrzna dalej, do powiatu złotowskiego. [383](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_169_264654/page/n1) Parafia podaje 17 czerwca, [195](https://debrzno-salezjanie.pl/historia-dziela/) ale to najpewniej pomyłka o miesiąc. Ten kościół stoi do dziś. [139](https://pl.wikipedia.org/wiki/Debrzno)
 
 ### Słowo o nafcie
 
@@ -650,7 +648,7 @@ Po polsku: sprawa milionowego spadku. Odpowiedź sądu z jesieni 1896 roku. [2
 
 ### Mur, którego nie wolno było rozebrać
 
-Około 1898 roku magistrat chciał rozebrać ostatnie resztki średniowiecznego muru po zachodniej stronie miasta. Władze odmówiły. Napisały, że to jedyna pamiątka po średniowieczu, i kazały miastu o mur dbać. [57](https://www.digitale-sammlungen.de/de/view/bsb12021498?page=346) Miasto się odwoływało. Chciało przy okazji poszerzyć ulicę przy murze i tłumaczyło, że tak będzie zdrowiej. W czerwcu 1900 roku gazeta z Berlina podała, że odmówił także minister. Najpilniejsza naprawa miała kosztować prawie tysiąc marek. [385](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XSW5CPFPWP4SQSYNG7YLSUZEA22AD7V4?issuepage=3) W czerwcu 1901 roku inna gazeta napisała, że minister dał na stary mur 500 marek, a miasto dołożyło 300 i postanowiło wykonać naprawę. [357](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_135_163707/page/n4) Miejskie opracowanie podaje, że prace zaczęły się już w lutym 1898 roku. [186](https://stowdeb.pl/historia-debrzna/) Gazety tego nie potwierdzają. Mur stoi do dziś.
+Około 1898 roku magistrat chciał rozebrać ostatnie resztki średniowiecznego muru po zachodniej stronie miasta. Władze odmówiły. Napisały, że to jedyna pamiątka po średniowieczu, i kazały miastu o mur dbać. [57](https://www.digitale-sammlungen.de/de/view/bsb12021498?page=346) Miasto się odwoływało. Chciało przy okazji poszerzyć ulicę przy murze i tłumaczyło, że tak będzie zdrowiej. W czerwcu 1900 roku gazeta z Berlina podała, że odmówił także minister. Najpilniejsza naprawa miała kosztować prawie tysiąc marek. [384](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XSW5CPFPWP4SQSYNG7YLSUZEA22AD7V4?issuepage=3) W czerwcu 1901 roku inna gazeta napisała, że minister dał na stary mur 500 marek, a miasto dołożyło 300 i postanowiło wykonać naprawę. [356](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_135_163707/page/n4) Miejskie opracowanie podaje, że prace zaczęły się już w lutym 1898 roku. [186](https://stowdeb.pl/historia-debrzna/) Gazety tego nie potwierdzają. Mur stoi do dziś.
 
 ![Mur, którego nie rozebrano](assets/mury1898.webp)
 
@@ -702,7 +700,7 @@ Niecałe dwa tygodnie później gazeta z Grudziądza napisała co innego. Badan
 
 ### Człowiek bez tytułu
 
-Debrzno miało dostać park miejski. Plan zrobił Georg Schnibbe z Gdańska. Ktoś nazwał go w wiadomości dyrektorem ogrodnictwa. W kwietniu 1900 roku Schnibbe poprosił o sprostowanie. Takiego tytułu nie ma. Ma też nadzieję, że jego pracom nie zaszkodzi, że robi je „człowiek bez tytułu”. [253](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_087_260186/page/n4) Czy park powstał według tego planu, nie wiemy.
+Debrzno miało dostać park miejski. Plan zrobił Georg Schnibbe z Gdańska. Ktoś nazwał go w wiadomości dyrektorem ogrodnictwa. W kwietniu 1900 roku Schnibbe poprosił o sprostowanie. Takiego tytułu nie ma. Ma też nadzieję, że jego pracom nie zaszkodzi, że robi je „człowiek bez tytułu”. [253](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_087_260186/page/n4) Park założono, kiedy burmistrzem był Berndt. [416](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_083_169703/page/n2) Czy według tego planu, nie wiemy.
 
 ### Dzwony bez głosu
 
@@ -710,7 +708,7 @@ W maju 1900 roku parafia ewangelicka postanowiła kupić nowe dzwony. Stare by
 
 ### Przegapione złote wesele
 
-W 1900 roku urząd zapytał robotnika Holznagla z Debrzna, kiedy brał ślub. Okazało się, że w lipcu minie sześćdziesiąt lat. Dziesięć lat wcześniej Holznaglowie mogli więc świętować złote wesele, ale o tym nie wiedzieli. Żyli w wielkiej biedzie. Mieli siedemnaścioro dzieci. [392](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AOEFVK7VDD7EYMUERYHJZGHJWLV6FNNQ?issuepage=10) Na sześćdziesiątą rocznicę cesarz przysłał im 30 marek. [393](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_160_260836/page/n2) Ich imion gazety nie podały.
+W 1900 roku urząd zapytał robotnika Holznagla z Debrzna, kiedy brał ślub. Okazało się, że w lipcu minie sześćdziesiąt lat. Dziesięć lat wcześniej Holznaglowie mogli więc świętować złote wesele, ale o tym nie wiedzieli. Żyli w wielkiej biedzie. Mieli siedemnaścioro dzieci. [391](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AOEFVK7VDD7EYMUERYHJZGHJWLV6FNNQ?issuepage=10) Na sześćdziesiątą rocznicę cesarz przysłał im 30 marek. [392](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_160_260836/page/n2) Ich imion gazety nie podały.
 
 ### Zegar w progimnazjum
 
@@ -728,23 +726,23 @@ W grudniu 1911 roku gazeta podała nową uchwałę radnych. Miasto chciało za
 
 ### Ile zarabia nauczycielka
 
-W grudniu 1902 roku miasto ustaliło nowe pensje podstawowe w szkole. Rektor miał dostawać 1800 marek rocznie, nauczyciel 1100, a nauczycielka 850. Do tego dochodził dodatek na mieszkanie: 350 marek dla rektora, 300 dla nauczyciela i 200 dla nauczycielki. [407](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_299_164282/page/n4)
+W grudniu 1902 roku miasto ustaliło nowe pensje podstawowe w szkole. Rektor miał dostawać 1800 marek rocznie, nauczyciel 1100, a nauczycielka 850. Do tego dochodził dodatek na mieszkanie: 350 marek dla rektora, 300 dla nauczyciela i 200 dla nauczycielki. [406](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_299_164282/page/n4)
 
 ![Pensje w miejskiej szkole](assets/u_nauczyciele1902.webp)
 
-Wiadomość z Debrzna z 17 grudnia 1902 roku: pensje rektora, nauczycieli i nauczycielek. [407](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_299_164282/page/n4)
+Wiadomość z Debrzna z 17 grudnia 1902 roku: pensje rektora, nauczycieli i nauczycielek. [406](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_299_164282/page/n4)
 
-Miasto chciało też wydać 32 000 marek na osobną szkołę dla dzieci z gospodarstw za miastem. [407](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_299_164282/page/n4) Jakaś szkoła przy takich gospodarstwach była już w 1900 roku. [293](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) Czy postawiono nową, nie wiemy.
+Miasto chciało też wydać 32 000 marek na osobną szkołę dla dzieci z gospodarstw za miastem. [406](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_299_164282/page/n4) Jakaś szkoła przy takich gospodarstwach była już w 1900 roku. [293](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) Czy postawiono nową, nie wiemy.
 
-W maju tego roku w seminarium zdawano drugi egzamin nauczycielski. Pierwszy raz w Prusach Zachodnich odbył się według nowych przepisów. Zdawało 29 osób, a zdały 24. [408](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_117_163953/page/n4) W czerwcu zmieniła właściciela apteka. Böhmer sprzedał ją aptekarzowi Markowi za 145 000 marek. [409](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_144_163995/page/n4)
+W maju 1902 roku w seminarium zdawano drugi egzamin nauczycielski. Pierwszy raz w Prusach Zachodnich odbył się według nowych przepisów. Zdawało 29 osób, a zdały 24. [407](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_117_163953/page/n4) W czerwcu zmieniła właściciela apteka. Böhmer sprzedał ją aptekarzowi Markowi za 145 000 marek. [408](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_144_163995/page/n4)
 
 ### Seminarzyści jadą do domu
 
-W lutym 1903 roku w Debrznie szerzył się dyfteryt, groźna choroba gardła. W seminarium nauczycielskim zachorowało czterech uczniów. Na czternaście dni zamknięto szkołę ćwiczeń, w której przyszli nauczyciele uczyli się prowadzić lekcje. [355](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_045_164136/page/n1) Choroba szła dalej przez miasto. Po kilku dniach zamknięto też seminarium, a uczniów wysłano do domów do 5 marca. [356](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_048_164141/page/n1) Ilu ludzi zachorowało w mieście, gazeta nie podała.
+W lutym 1903 roku w Debrznie szerzył się dyfteryt, groźna choroba gardła. W seminarium nauczycielskim zachorowało czterech uczniów. Na czternaście dni zamknięto szkołę ćwiczeń, w której przyszli nauczyciele uczyli się prowadzić lekcje. [354](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_045_164136/page/n1) Choroba szła dalej przez miasto. Po kilku dniach zamknięto też seminarium, a uczniów wysłano do domów do 5 marca. [355](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_048_164141/page/n1) Ilu ludzi zachorowało w mieście, gazeta nie podała.
 
 ![Seminarium zamknięte](assets/u_dyfteryt1903.webp)
 
-Cała wiadomość z Debrzna z 22 lutego 1903 roku. Uczniowie mieli wolne do 5 marca. [356](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_048_164141/page/n1)
+Cała wiadomość z Debrzna z 22 lutego 1903 roku. Uczniowie mieli wolne do 5 marca. [355](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_048_164141/page/n1)
 
 ### Tytuł od rządu Brazylii
 
@@ -752,9 +750,9 @@ Reinhold Nickse, syn lekarza, urodził się w Debrznie 18 lipca 1846 roku. Zda
 
 ### Mistrz budowlany i inżynier
 
-W grudniu 1904 roku sąd wpisał do rejestru firmę „Gebrüder Bergmann”, czyli „Bracia Bergmann”. Adolf był mistrzem budowlanym, a Otto inżynierem. [394](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SCJT5TF2ARGGLQ5Z6PVOAE5UTMLYULN3?issuepage=19) Może to ta rodzina, której w 1912 roku ktoś strzelił w okno.
+W grudniu 1904 roku sąd wpisał do rejestru firmę „Gebrüder Bergmann”, czyli „Bracia Bergmann”. Adolf był mistrzem budowlanym, a Otto inżynierem. [393](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SCJT5TF2ARGGLQ5Z6PVOAE5UTMLYULN3?issuepage=19) W marcu 1912 roku ktoś strzelił w okno domu Bergmannów koło parku miejskiego. Kula przebiła szybę i o mało nie trafiła pani Bergmann. [259](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_069_166554/page/n4) Czy to ta sama rodzina i czy znaleziono sprawcę, nie wiemy.
 
-We wrześniu 1907 roku wpisano spółkę, która miała w Debrznie budować maszyny, odlewać żelazo i prowadzić warsztat kotlarski. Miała też handlować maszynami i sprzętem. Kierował nią mistrz ciesielski Karl Timm. [395](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E6FV2P2IHM2B5ASKPGB2JBYKJ3NUNNZO?issuepage=16) Cztery lata później gazeta pisała o fabryce maszyn Markowskiego. Czy miała coś wspólnego z tą spółką, nie wiemy.
+We wrześniu 1907 roku wpisano spółkę, która miała w Debrznie budować maszyny, odlewać żelazo i prowadzić warsztat kotlarski. Miała też handlować maszynami i sprzętem. Kierował nią mistrz ciesielski Karl Timm. [394](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E6FV2P2IHM2B5ASKPGB2JBYKJ3NUNNZO?issuepage=16) Cztery lata później gazeta pisała o fabryce maszyn Markowskiego. Czy miała coś wspólnego z tą spółką, nie wiemy.
 
 ### Syn krawca i syn zegarmistrza
 
@@ -763,10 +761,6 @@ Zanim miasto otworzyło własną szkołę, trzeba było jechać do Chojnic albo 
 Do progimnazjum na miejscu chodzili potem nie tylko synowie urzędników. W tabelach zapisywano, kim jest ojciec i co chłopak chce robić. Karl Krowke, syn krawca, wybrał bank. Wilhelm i Fritz Teschke, synowie kowala, woleli pocztę. Erich Gerth, syn zegarmistrza, chciał zostać aptekarzem. [214](https://archive.org/details/kpbc.umk.pl.1775_Preusich_Friedland_Konigliches_Progymnasium_zu_1902_001_243526/page/n11) [215](https://archive.org/details/kpbc.umk.pl.1776_Preusich_Friedland_Konigliches_Progymnasium_zu_1904_001_243527/page/n11) [216](https://archive.org/details/kpbc.umk.pl.1777_Preusich_Friedland_Konigliches_Progymnasium_zu_1905_001_243528/page/n12)
 
 Profesor Henneke posłał do tej szkoły własnych synów. Joseph zdał egzamin końcowy w 1900 roku, a Werner w 1904, gdy miał piętnaście lat. [217](https://archive.org/details/kpbc.umk.pl.1773_Preusich_Friedland_Konigliches_Progymnasium_zu_1900_001_243524/page/n11) [215](https://archive.org/details/kpbc.umk.pl.1776_Preusich_Friedland_Konigliches_Progymnasium_zu_1904_001_243527/page/n11)
-
-### Telefon numer dwa jest na stacji
-
-W 1914 roku centrala w Debrznie obsługiwała także stację kolejową w Lipce. Numer drugi miała tam ekspedycja towarowa. Hotelarz Freyer z rynku miał siódemkę, a lekarz Ferchland ósemkę. Magistrat z policją dostał dopiero numer 44. Na liście jest też miejski wodociąg. [101](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n231/mode/1up) Był nowy. Miejskie opracowanie podaje, że wieżę ciśnień postawiono w 1908 roku, a kanalizację otwarto 28 maja 1910 roku. [186](https://stowdeb.pl/historia-debrzna/) Pierwsze kanały kładziono jednak już w 1899 roku, na wielu ulicach. W 1900 roku miała przyjść kolej na północną stronę rynku i ulicę Sądową. [251](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_085_260184/page/n1)
 
 ### Cyrkowcy i publiczność
 
@@ -832,9 +826,9 @@ W marcu 1912 roku ośmiu uczniów progimnazjum zdawało egzamin końcowy. Uda�
 
 23 maja 1912 roku dwudziestu trzech uczniów ruszyło na sześć i pół dnia w drogę. Przed wyjazdem poszli na próbę z pełnymi plecakami. Ugotowali zupę z grochu. Była przesolona, ale im smakowała. Potem przeszli pieszo z Kościerzyny przez Kartuzy do Gdańska. Spali w koszarach artylerii. W drodze na Hel dostali choroby morskiej, a jedną noc przespali na sianie nad oborą. Z Krynicy Morskiej popłynęli przez zalew do Kadyn, poszli do Elbląga i wrócili przez Malbork. Jedzenie i noclegi kosztowały każdego około sześciu marek. [69](https://archive.org/details/kpbc.umk.pl.1785_Konigliches_Progymnasium_zu_1913_001_237041)
 
-### Dziewięć głosów do ośmiu
+### Burmistrz i policjant tracą posady
 
-Burmistrz Berndt, który w 1900 roku otwierał drzwi nowej synagogi, stracił stanowisko. Zaczęło się we wrześniu 1910 roku. 5 września rano aresztowano miejskiego policjanta Jeschkego. Podejrzewano, że wziął dla siebie urzędowe pieniądze. [299](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_210_165337/page/n1) W tym samym miesiącu rada zajęła się prośbą burmistrza o emeryturę. Odmówiła, dopóki sprawa Jeschkego się nie skończy. [300](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_223_165354/page/n1) Potem władze rejencji na razie odsunęły Berndta od urzędu. [301](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_227_165358/page/n5) W październiku zastępował go już Hinz, urzędnik z magistratu w Grudziądzu. Wyznaczyły go te same władze. [302](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_246_165383/page/n5)
+Burmistrz Berndt, który w 1900 roku otwierał drzwi nowej synagogi, rządził od 1894 roku. [416](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_083_169703/page/n2) Pod koniec października 1905 roku landrat uroczyście wprowadził go na drugą kadencję. Potem mieszczanie i urzędnicy świętowali w hotelu Oloffa. [221](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549659/page/n1) Kłopoty zaczęły się we wrześniu 1910 roku. 5 września rano aresztowano miejskiego policjanta Jeschkego. Podejrzewano, że wziął dla siebie urzędowe pieniądze. [299](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_210_165337/page/n1) W tym samym miesiącu rada zajęła się prośbą burmistrza o emeryturę. Odmówiła, dopóki sprawa Jeschkego się nie skończy. [300](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_223_165354/page/n1) Potem władze rejencji na razie odsunęły Berndta od urzędu. [301](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_227_165358/page/n5) W październiku zastępował go już Hinz, urzędnik z magistratu w Grudziądzu. Wyznaczyły go te same władze. [302](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_246_165383/page/n5)
 
 22 czerwca 1911 roku sąd dyscyplinarny w Kwidzynie orzekł, że ma odejść bez prawa do emerytury. [256](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_035_166520/page/n8) Gazeta pisała o ciężkich przewinieniach w pracy, ale nie podała, o co chodziło. [258](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_066_166551/page/n5)
 
@@ -842,19 +836,17 @@ Posadę stracił też miejski policjant Jeschke. Napisał do rady miejskiej, że
 
 Obie sprawy o posadę trafiły do wyższego sądu w Berlinie. 6 lutego 1912 roku sąd zdecydował, że burmistrz i policjant tracą pracę na dobre. Berndt nie miał dostać emerytury. [256](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_035_166520/page/n8) Jeschke też nie, ale przez rok należały mu się trzy czwarte tej kwoty. [269](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_036_166521/page/n5) Za co zwolniono policjanta, gazeta nie napisała. Jak skończyła się sprawa pieniędzy z 1910 roku, też nie wiemy.
 
-Pod koniec marca 1912 roku słowami Jeschkego zajął się jeszcze sąd w Chojnicach. Były dwie sprawy o obrazę. W pierwszej chodziło o sekretarza miejskiego Patzwalda. Policjant mówił o nim, że wiele razy przysięgał fałszywie. Sąd uchylił wcześniejszy wyrok z Debrzna i uniewinnił Jeschkego. Czy zarzut był prawdziwy, gazeta nie napisała. Druga sprawa to najpewniej ta z sierpnia. Jeschke twierdził, że Patzwald i siedem innych osób wiedzieli o sprzeniewierzeniu burmistrza, a nie donieśli o tym, choć mieli taki obowiązek. Tu sąd zostawił karę z Debrzna: 150 marek. [277](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_078_166563/page/n4)
+Pod koniec marca 1912 roku słowami Jeschkego zajął się jeszcze sąd w Chojnicach. Były dwie sprawy o obrazę. W pierwszej chodziło o sekretarza miejskiego Patzwalda. Policjant mówił o nim, że wiele razy przysięgał fałszywie. Sąd uchylił wcześniejszy wyrok z Debrzna i uniewinnił Jeschkego. Czy zarzut był prawdziwy, gazeta nie napisała. Druga sprawa to najpewniej ta z sierpnia. Jeschke twierdził, że Patzwald i siedem innych osób wiedzieli o sprzeniewierzeniu burmistrza, a nie donieśli o tym, choć mieli taki obowiązek. Tu sąd zostawił karę z Debrzna: 150 marek. [277](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_078_166563/page/n4) W styczniu 1914 roku sekretarz miejski Patzwald miał zeznawać przeciw Kaatzowi, zawieszonemu burmistrzowi [Czarnego](https://adamzorib.github.io/czarne/miasto/#nastepca). Czy to ten sam człowiek, nie wiemy. [279](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_020_168572/page/n1)
 
-O sprzeniewierzeniach mówili Jeschke i jeden z radnych. Czy to za nie Berndt stracił urząd, gazeta nie napisała. Wyroku karnego w jego sprawie nie znaleźliśmy. Zmarł w Sopocie na przełomie marca i kwietnia 1916 roku, po długiej chorobie. Miał 55 lat. Gazeta przypomniała, że za jego czasów zbudowano rzeźnię i założono park miejski. O tym, że stracił urząd, nie napisała. [417](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_083_169703/page/n2)
-
-W styczniu 1914 roku sekretarz miejski Patzwald miał zeznawać w sądzie przeciw Kaatzowi, zawieszonemu burmistrzowi [Czarnego](https://adamzorib.github.io/czarne/miasto/#nastepca). [279](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_020_168572/page/n1) Gazeta nie napisała, z którego był miasta, więc nie wiemy, czy to ten sam człowiek.
+O sprzeniewierzeniach mówili Jeschke i jeden z radnych. Czy to za nie Berndt stracił urząd, gazeta nie napisała. Wyroku karnego w jego sprawie nie znaleźliśmy. Zmarł w Sopocie na przełomie marca i kwietnia 1916 roku, po długiej chorobie. Miał 55 lat. Gazeta przypomniała, że za jego czasów zbudowano rzeźnię i założono park miejski. O tym, że stracił urząd, nie napisała. [416](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_083_169703/page/n2)
 
 ![„Vor der Strafkammer”](assets/u_obraza1912.webp)
 
 Po polsku: przed izbą karną. „Polizeidiener” to miejski policjant, „Unterschlagung” to sprzeniewierzenie. [277](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_078_166563/page/n4)
 
-Burmistrzem chciało zostać wielu. Do 24 kwietnia zgłosiło się aż 141 kandydatów. [260](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_098_166583/page/n5) 14 czerwca 1912 roku radni wybrali doktora Matza. Dostał dziewięć głosów, a Georg Dauter osiem. [261](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_141_166626/page/n4) 23 lipca landrat von Mach uroczyście wprowadził nowego burmistrza na urząd. [262](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_173_166658/page/n5)
+### Stu czterdziestu jeden kandydatów
 
-W marcu tego samego roku ktoś strzelił w okno domu Bergmannów koło parku miejskiego. Kula przebiła szybę i o mało nie trafiła pani Bergmann. [259](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_069_166554/page/n4) Czy znaleziono sprawcę, nie wiemy.
+Na miejsce Berndta było wielu chętnych. Do 24 kwietnia 1912 roku zgłosiło się aż 141 kandydatów. [260](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_098_166583/page/n5) 14 czerwca 1912 roku radni wybrali doktora Matza. Dostał dziewięć głosów, a Georg Dauter osiem. [261](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_141_166626/page/n4) 23 lipca landrat von Mach uroczyście wprowadził nowego burmistrza na urząd. [262](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_173_166658/page/n5)
 
 ### Wikary i redaktorzy
 
@@ -868,7 +860,7 @@ We wrześniu 1912 roku Aeltermann został proboszczem w Mierzeszynie pod Gdań
 
 W piątek 13 września 1912 roku za [Uniechowem](https://adamzorib.github.io/uniechow/) skończyła się ćwiczebna bitwa. Zaraz potem do Debrzna przyjechał następca tronu Wilhelm. Nikt się go nie spodziewał. Zatrzymał się w hotelu „Preußischer Hof”, czyli „Dwór Pruski”. Ludzie wiwatowali tak burzliwie, że gazeta uznała to za trochę natrętne.
 
-Książę przyjął sędziwego superintendenta Barkowskiego, czyli pastora, który kierował całym okręgiem kościelnym. Żona pastora wręczyła mu bukiet róż. Wilhelm wypytywał o piękny kościół na rynku i o parafię. W sobotę o siódmej rano wyjechał. [268](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1) Barkowski był superintendentem od sierpnia 1894 roku, a już wcześniej był tu pastorem. Kiedy obejmował urząd, miasto ozdobiono flagami i kwiatami. [224](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_191_247443/page/n2) To on w 1886 roku wygłosił ostatnie kazanie w starym kościele. Pracował w Debrznie od 1882 roku. [418](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_006_169485/page/n5)
+Książę przyjął sędziwego superintendenta Barkowskiego, czyli pastora, który kierował całym okręgiem kościelnym. Żona pastora wręczyła mu bukiet róż. Wilhelm wypytywał o piękny kościół na rynku i o parafię. W sobotę o siódmej rano wyjechał. [268](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1) Barkowski był superintendentem od sierpnia 1894 roku. [224](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_191_247443/page/n2)
 
 ### Fajerwerki dla cesarza
 
@@ -892,6 +884,8 @@ Latem 1913 roku bractwo strzeleckie wybierało króla. Kupiec Leibholz strzela�
 
 Wiadomość z 1 listopada 1913 roku: cesarzowa przyjęła tytuł i dała bractwu srebrny medal. [271](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_260_168506/page/n4)
 
+### Sześćset lat miasta
+
 2 i 3 sierpnia 1913 roku Debrzno świętowało sześćsetlecie miasta. W Parku Schillera odsłonięto przy tej okazji nowy pomnik wojenny. [264](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_182_168428/page/n5) Skąd wzięto rok 1313, gazeta nie napisała. Najstarsza zachowana wiadomość o Debrznie pochodzi z 1346 roku.
 
 ### Ostatnie dwie lekcje
@@ -908,17 +902,21 @@ Po polsku: wypadek lotnika. „Flügelbruch” to pęknięcie skrzydła. Dwa ost
 
 ### „Ogromna plajta”
 
-W maju 1914 roku w Debrznie było duże poruszenie. Mówiono, że handlarz bydła uciekł i zostawił długi. Codziennie przyjeżdżali ludzie, żeby ratować swoje pieniądze, ale na próżno. Stracić mieli hodowcy, wielcy i mali gospodarze, niektórzy po 20 i 30 tysięcy marek. Gazety z Berlina podały, że to Max Joseph, który miał też duży interes w Berlinie. Jego długi miały wynosić ponad ćwierć miliona marek. [274](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_122_168671/page/n1) Czy ktoś odzyskał pieniądze, nie wiemy. 4 czerwca 1914 roku sąd w Debrznie wykreślił z rejestru firmę „Max Joseph”. [396](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FDCHTVQ2F3DHLUL3APPFCILJFYONNQII?issuepage=28)
+W maju 1914 roku w Debrznie było duże poruszenie. Mówiono, że handlarz bydła uciekł i zostawił długi. Codziennie przyjeżdżali ludzie, żeby ratować swoje pieniądze, ale na próżno. Stracić mieli hodowcy, wielcy i mali gospodarze, niektórzy po 20 i 30 tysięcy marek. Gazety z Berlina podały, że to Max Joseph, który miał też duży interes w Berlinie. Jego długi miały wynosić ponad ćwierć miliona marek. [274](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_122_168671/page/n1) Czy ktoś odzyskał pieniądze, nie wiemy. 4 czerwca 1914 roku sąd w Debrznie wykreślił z rejestru firmę „Max Joseph”. [395](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FDCHTVQ2F3DHLUL3APPFCILJFYONNQII?issuepage=28)
 
 ![„Wegen einer Riesenpleite”](assets/u_plajta1914.webp)
 
 Po polsku: z powodu ogromnej plajty. „Viehhändler” to handlarz bydła. [274](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_122_168671/page/n1)
 
+### Telefon numer dwa jest na stacji
+
+W 1914 roku centrala w Debrznie obsługiwała także stację kolejową w Lipce. Numer drugi miała tam ekspedycja towarowa. Hotelarz Freyer z rynku miał siódemkę, a lekarz Ferchland ósemkę. Magistrat z policją dostał dopiero numer 44. Na liście jest też miejski wodociąg. [101](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n231/mode/1up) Był nowy. Miejskie opracowanie podaje, że wieżę ciśnień postawiono w 1908 roku, a kanalizację otwarto 28 maja 1910 roku. [186](https://stowdeb.pl/historia-debrzna/) Pierwsze kanały kładziono jednak już w 1899 roku, na wielu ulicach. W 1900 roku miała przyjść kolej na północną stronę rynku i ulicę Sądową. [251](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_085_260184/page/n1)
+
 ### „Kochana panna Quinta”
 
-W sierpniu 1914 roku zaczęła się wojna. Trzej nauczyciele poszli na front. Ludwig Degener zginął 16 listopada pod Płockiem. Arthur Wenzel i Eugen Schmitt, ten od wędrówek, zaginęli. [71](https://archive.org/details/kpbc.umk.pl.1787_Konigliches_Progymnasium_zu_1915_001_237043) W niemieckich listach strat jest około 260 osób, przy których wpisano Debrzno. Przy pięćdziesięciu ośmiu stoi słowo „tot”, czyli „nie żyje”. [203](https://doi.org/10.5281/zenodo.18330751)
+W sierpniu 1914 roku zaczęła się wojna. Trzej nauczyciele poszli na front. Ludwig Degener zginął 16 listopada pod Płockiem. Arthur Wenzel i Eugen Schmitt zaginęli. Schmitt prowadził wcześniej uczniowskie wędrówki. [71](https://archive.org/details/kpbc.umk.pl.1787_Konigliches_Progymnasium_zu_1915_001_237043) W niemieckich listach strat jest około 260 osób, przy których wpisano Debrzno. Przy pięćdziesięciu ośmiu stoi słowo „tot”, czyli „nie żyje”. [203](https://doi.org/10.5281/zenodo.18330751)
 
-1 października 1914 roku seminarium skończyło 50 lat. Wykształciło w tym czasie około 2000 nauczycieli. Najpierw planowano uroczystość. [275](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_251_168810/page/n5) W almanachu szkolnym ktoś zapraszał na nią dawnych uczniów: „Do zobaczenia w zdrowiu w naszej kochanej starej szkole”. [411](https://archive.org/details/pbc.gda.pl.Od_17240_8_1914/page/n139) Potem uzgodniono, że zamiast uroczystości będą dobrowolne składki. Miały być początkiem stypendium, z którego biedniejsi uczniowie mogliby wyjechać w podróż. Wybuchła wojna i święta nie było wcale. [275](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_251_168810/page/n5)
+1 października 1914 roku seminarium skończyło 50 lat. Wykształciło w tym czasie około 2000 nauczycieli. Najpierw planowano uroczystość. [275](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_251_168810/page/n5) W almanachu szkolnym ktoś zapraszał na nią dawnych uczniów: „Do zobaczenia w zdrowiu w naszej kochanej starej szkole”. [410](https://archive.org/details/pbc.gda.pl.Od_17240_8_1914/page/n139) Potem uzgodniono, że zamiast uroczystości będą dobrowolne składki. Miały być początkiem stypendium, z którego biedniejsi uczniowie mogliby wyjechać w podróż. Wybuchła wojna i święta nie było wcale. [275](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_251_168810/page/n5)
 
 W grudniu 1914 roku gazeta napisała o rodzinie Beiera, właściciela młyna parowego. Wszyscy trzej synowie poszli na wojnę, dwaj młodsi na ochotnika. Najmłodszy zginął w Rosji 3 grudnia. 21 grudnia przyszła wiadomość, że zginął tam także drugi. Najstarszy, odznaczony Krzyżem Żelaznym, leżał ciężko ranny w szpitalu. [265](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_301_168860/page/n4)
 
@@ -926,7 +924,7 @@ Pod koniec grudnia 1914 roku dwunastu uczniów najstarszej klasy seminarium zda
 
 W sali gimnastycznej seminarium urządzono lazaret. Na Boże Narodzenie 1914 roku szkoła wysłała na front pięćdziesiąt paczek. Do każdej włożono kartkę z adresem ucznia albo całej klasy. Klasy miały łacińskie nazwy: Quinta, Quarta. Niejeden kanonier wziął to za imię i wzruszony podziękował „kochanej pannie Quincie”. [71](https://archive.org/details/kpbc.umk.pl.1787_Konigliches_Progymnasium_zu_1915_001_237043)
 
-W szkole brakowało nauczycieli. Łacinę i historię w Quarcie wziął katolicki proboszcz Hundrieser, następca Konitzera. [71](https://archive.org/details/kpbc.umk.pl.1787_Konigliches_Progymnasium_zu_1915_001_237043) Spotkamy go jeszcze w lutym 1945 roku.
+W szkole brakowało nauczycieli. Łacinę i historię w Quarcie wziął katolicki proboszcz Hundrieser, następca Konitzera. [71](https://archive.org/details/kpbc.umk.pl.1787_Konigliches_Progymnasium_zu_1915_001_237043)
 
 ![„Liebes Fräulein Quinta”](assets/kwinta1915.webp)
 
@@ -940,7 +938,7 @@ W poniedziałek 7 grudnia 1914 roku wieczorem w mieście nagle zgasły lampy 
 
 Po polsku: tak zwane garnki na wodę. [276](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_293_168852/page/n5)
 
-### Trzy domy przy rynku
+### Pożar przy rynku w 1915 roku
 
 W lutym 1915 roku na poddaszu domu kupca Barza przy rynku wybuchł pożar. Ogień szybko przeszedł na sąsiednie domy kupców H. Benskiego i D. Waltera. Potem zajęła się drewniana szopa kowala Bulitty, pełna słomy i siana. Domy wypaliły się całkiem. Uratowano bardzo niewiele. Podobno zaczęło się od wybuchu lampy naftowej. [281](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_048_168923/page/n1)
 
@@ -956,37 +954,37 @@ Pocztówka z 1917 roku. [201](https://commons.wikimedia.org/wiki/File:Friedlan
 
 ### Za słaby na polisę
 
-5 stycznia 1916 roku pastor Barkowski, superintendent, obchodził pięćdziesiąt lat pracy. Trwała wojna, więc święto było skromne. W kościele ewangelickim odprawiono nabożeństwo. Kazanie wygłosił Reinhard z Gdańska, generalny superintendent, czyli zwierzchnik pastorów w całej prowincji. Tego dnia wręczył też Barkowskiemu pruski Order Czerwonego Orła. [418](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_006_169485/page/n5)
+5 stycznia 1916 roku pastor Barkowski, superintendent, obchodził pięćdziesiąt lat pracy. Trwała wojna, więc święto było skromne. W kościele ewangelickim odprawiono nabożeństwo. Kazanie wygłosił Reinhard z Gdańska, generalny superintendent, czyli zwierzchnik pastorów w całej prowincji. Tego dnia wręczył też Barkowskiemu pruski Order Czerwonego Orła. [417](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_006_169485/page/n5)
 
-Gazeta opisała też jego życie. Urodził się w 1842 roku w Prusach Wschodnich. Kierował szkołami w dwóch miastach, potem był pastorem w powiecie złotowskim. Do Debrzna przyszedł w 1882 roku. Gazeta podaje, że superintendentem mianowano go w 1892 roku. Uroczyście wprowadzono go na ten urząd w sierpniu 1894 roku. [224](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_191_247443/page/n2) Gdy miał dwadzieścia kilka lat, nie dostał ubezpieczenia na życie. Uznano, że jest za słaby. W dniu jubileuszu miał 73 lata. [418](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_006_169485/page/n5)
+Gazeta opisała też jego życie. Urodził się w 1842 roku w Prusach Wschodnich. Kierował szkołami w dwóch miastach, potem był pastorem w powiecie złotowskim. Do Debrzna przyszedł w 1882 roku. Gazeta podaje, że superintendentem mianowano go w 1892 roku. Uroczyście wprowadzono go na ten urząd w sierpniu 1894 roku. Miasto ozdobiono wtedy flagami i kwiatami. [224](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_191_247443/page/n2) W 1912 roku przyjął go następca tronu. [268](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1) Gdy miał dwadzieścia kilka lat, nie dostał ubezpieczenia na życie. Uznano, że jest za słaby. W dniu jubileuszu miał 73 lata. [417](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_006_169485/page/n5)
 
-2 lipca tego samego roku Barkowscy świętowali złote wesele. Dostali medal, a z miasta i z okręgu kościelnego przyszło wiele życzeń. Gazeta chwaliła także żonę pastora. Od 34 lat pomagała w Debrznie potrzebującym. [419](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_155_169790/page/n6) Jej imienia nie podała.
+2 lipca 1916 roku Barkowscy świętowali złote wesele. Dostali medal, a z miasta i z okręgu kościelnego przyszło wiele życzeń. Gazeta chwaliła także żonę pastora. Od 34 lat pomagała w Debrznie potrzebującym. [418](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_155_169790/page/n6) Jej imienia nie podała.
 
 ### Pożar przed Wielkanocą
 
-W sobotę 22 kwietnia 1916 roku wieczorem spłonęły dwa sąsiednie domy. Jeden należał do kupca Leo Picha, drugi do mistrza Hensla, który wyrabiał noże. Wiał silny wiatr i zajęły się już domy obok. Uratowała je ochotnicza straż pożarna. [420](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_100_169735/page/n1)
+W sobotę 22 kwietnia 1916 roku wieczorem spłonęły dwa sąsiednie domy. Jeden należał do kupca Leo Picha, drugi do mistrza Hensla, który wyrabiał noże. Wiał silny wiatr i zajęły się już domy obok. Uratowała je ochotnicza straż pożarna. [419](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_100_169735/page/n1)
 
 ### Krawcy znowu razem
 
-W XVI wieku krawcy z Debrzna mieli cech. W czasie pierwszej wojny światowej założyli spółdzielnię. Statut uchwalono 28 lipca 1916 roku. Mieli razem kupować materiały i narzędzia i razem przyjmować zamówienia. W zarządzie byli mistrzowie Ernst Rutz, Albert Ueckert i August Pergande. [397](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PJEGRZBXH4JRF36JAX5XTPM5EYMUDRGR?issuepage=13) Trzy tygodnie wcześniej taką samą spółkę założyli krawcy w [Białym Borze](https://adamzorib.github.io/bialy-bor/#krawcy1916). [398](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CRWM3366ZJJKJUMGCGOLQHBAXWLC4J7L?issuepage=17) Dlaczego akurat wtedy, rejestr nie mówi.
+W XVI wieku krawcy z Debrzna mieli cech. W czasie pierwszej wojny światowej założyli spółdzielnię. Statut uchwalono 28 lipca 1916 roku. Mieli razem kupować materiały i narzędzia i razem przyjmować zamówienia. W zarządzie byli mistrzowie Ernst Rutz, Albert Ueckert i August Pergande. [396](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PJEGRZBXH4JRF36JAX5XTPM5EYMUDRGR?issuepage=13) Trzy tygodnie wcześniej taką samą spółkę założyli krawcy w [Białym Borze](https://adamzorib.github.io/bialy-bor/#krawcy1916). [397](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CRWM3366ZJJKJUMGCGOLQHBAXWLC4J7L?issuepage=17) Dlaczego akurat wtedy, rejestr nie mówi.
 
 ### Kasza do Berlina
 
-Erich Berndt miał majątek Wolfsgrube koło Debrzna. Nie szło mu tam najlepiej. Zamienił więc majątek na młyn w Kamieniu Krajeńskim. Tam też szybko popadł w długi. Jeszcze przed wojną sąd ogłosił upadłość Berndta, a młyn trzeba było sprzedać. [434](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_010_169978/page/n1)
+Erich Berndt miał majątek Wolfsgrube koło Debrzna. Nie szło mu tam najlepiej. Zamienił więc majątek na młyn w Kamieniu Krajeńskim. Tam też szybko popadł w długi. Jeszcze przed wojną sąd ogłosił upadłość Berndta, a młyn trzeba było sprzedać. [433](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_010_169978/page/n1)
 
-Gdy wybuchła wojna, nie miał pracy. Dostał ją w starostwie w Tucholi. W końcu kierował tam urzędem, który kupował i rozdzielał zboże dla całego powiatu. Kontrolował też młyny. Setki cetnarów zajętego jęczmienia kazał przerobić na kaszę na własny rachunek. Sprzedawał ją do Berlina po 92 marki za cetnar. Latem 1916 roku wykryto nielegalny handel zbożem między Berlinem a Prusami Zachodnimi. Wkrótce potem Berndta aresztowano. [434](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_010_169978/page/n1)
+Gdy wybuchła wojna, nie miał pracy. Dostał ją w starostwie w Tucholi. W końcu kierował tam urzędem, który kupował i rozdzielał zboże dla całego powiatu. Kontrolował też młyny. Setki cetnarów zajętego jęczmienia kazał przerobić na kaszę na własny rachunek. Sprzedawał ją do Berlina po 92 marki za cetnar. Latem 1916 roku wykryto nielegalny handel zbożem między Berlinem a Prusami Zachodnimi. Wkrótce potem Berndta aresztowano. [433](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_010_169978/page/n1)
 
-Sprawa trwała w Chojnicach dwa dni. Część świadków nie chciała mówić, żeby nie obciążyć samych siebie. [434](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_010_169978/page/n1) 9 stycznia 1917 roku Berndt dostał rok więzienia i wysoką grzywnę. Skazano go za nielegalny handel zbożem, branie łapówek i zbyt wysokie ceny. [435](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_096_170070/page/n5) Jedna wiadomość podaje 78 450 marek, a druga ponad 88 000. [434](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_010_169978/page/n1) [435](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_096_170070/page/n5) Odwołał się. Twierdził, że nie był urzędnikiem, więc nie można go karać za łapówki. W kwietniu gazeta podała, że Sąd Rzeszy odrzucił to odwołanie. [435](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_096_170070/page/n5)
+Sprawa trwała w Chojnicach dwa dni. Część świadków nie chciała mówić, żeby nie obciążyć samych siebie. [433](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_010_169978/page/n1) 9 stycznia 1917 roku Berndt dostał rok więzienia i wysoką grzywnę. Skazano go za nielegalny handel zbożem, branie łapówek i zbyt wysokie ceny. [434](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_096_170070/page/n5) Jedna wiadomość podaje 78 450 marek, a druga ponad 88 000. [433](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_010_169978/page/n1) [434](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_096_170070/page/n5) Odwołał się. Twierdził, że nie był urzędnikiem, więc nie można go karać za łapówki. W kwietniu gazeta podała, że Sąd Rzeszy odrzucił to odwołanie. [434](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_096_170070/page/n5)
 
 ![Sprawa Berndta](assets/u_berndt1917.webp)
 
-Wiadomość z Chojnic z 24 kwietnia 1917 roku. Sąd Rzeszy odrzucił odwołanie Ericha Berndta. [435](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_096_170070/page/n5)
+Wiadomość z Chojnic z 24 kwietnia 1917 roku. Sąd Rzeszy odrzucił odwołanie Ericha Berndta. [434](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_096_170070/page/n5)
 
 Takie samo nazwisko miał burmistrz Debrzna, usunięty z urzędu w 1912 roku. Czy byli rodziną, nie wiemy.
 
 ### Aptekarz z Kłodzka
 
-W grudniu 1917 roku gazeta podała, że apteka Pod Orłem ma nowego właściciela. Doktor Loose sprzedał ją aptekarzowi Karlowi Strecke z Kłodzka. Nowy właściciel miał ją przejąć najpóźniej 1 marca 1918 roku. [436](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_300_170293/page/n1) Ceny gazeta nie podała. W 1902 roku aptekę w Debrznie sprzedano za 145 000 marek. Czy to ta sama apteka, nie wiemy.
+W grudniu 1917 roku gazeta podała, że apteka Pod Orłem ma nowego właściciela. Doktor Loose sprzedał ją aptekarzowi Karlowi Strecke z Kłodzka. Nowy właściciel miał ją przejąć najpóźniej 1 marca 1918 roku. [435](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_300_170293/page/n1) Ceny gazeta nie podała. W 1902 roku aptekę w Debrznie sprzedano za 145 000 marek. Czy to ta sama apteka, nie wiemy.
 
 ## 1772–1940 · Za wodą
 
@@ -1018,13 +1016,13 @@ Koniec ogłoszenia gminy żydowskiej z Debrzna w gazecie z 11 marca 1873 rok
 
 ### Szyby w kwietniu
 
-W marcu 1900 roku zamordowano w Chojnicach ucznia gimnazjum. Sprawcy nigdy nie znaleziono. Antysemici, czyli wrogowie Żydów, rozgłaszali, że to Żydzi. To było [kłamstwo](https://adamzorib.github.io/czluchow/#rok1900). Przez nie w wielu miastach napadano na Żydów, także w Debrznie. W niedzielę 22 kwietnia wieczorem na ulice wyszedł wielki tłum. W domach Żydów wybito bardzo dużo okien. Żydzi nie mogli bezpiecznie wyjść sami na ulicę. Trwało to do późnej nocy, a policja ledwo zdołała rozpędzić ludzi. Już w poprzednie wieczory mocno uszkodzono synagogę i dom przedpogrzebowy. [387](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_096_260195/page/n1) [388](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOO5BBMXA2U3MJA2EK7FFYVGXD42EFX?issuepage=7) Tej samej nocy tłum atakował domy Żydów w [Czarnem](https://adamzorib.github.io/czarne/miasto/#noce).
+W marcu 1900 roku zamordowano w Chojnicach ucznia gimnazjum. Sprawcy nigdy nie znaleziono. Antysemici, czyli wrogowie Żydów, rozgłaszali, że to Żydzi. To było [kłamstwo](https://adamzorib.github.io/czluchow/#rok1900). Przez nie w wielu miastach napadano na Żydów, także w Debrznie. W niedzielę 22 kwietnia wieczorem na ulice wyszedł wielki tłum. W domach Żydów wybito bardzo dużo okien. Żydzi nie mogli bezpiecznie wyjść sami na ulicę. Trwało to do późnej nocy, a policja ledwo zdołała rozpędzić ludzi. Już w poprzednie wieczory mocno uszkodzono synagogę i dom przedpogrzebowy. [386](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_096_260195/page/n1) [387](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOO5BBMXA2U3MJA2EK7FFYVGXD42EFX?issuepage=7) Tej samej nocy tłum atakował domy Żydów w [Czarnem](https://adamzorib.github.io/czarne/miasto/#noce).
 
 ![Wiadomość z 23 kwietnia](assets/u_kwiec1900gaz.webp)
 
-Gazeta z Grudziądza pisze o rozruchach w Debrznie i o oknach wybitych w domach Żydów. [387](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_096_260195/page/n1)
+Gazeta z Grudziądza pisze o rozruchach w Debrznie i o oknach wybitych w domach Żydów. [386](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_096_260195/page/n1)
 
-W poniedziałek przysłano dwóch żandarmów z innych miejscowości. [387](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_096_260195/page/n1) Mieli zostać podobno cztery tygodnie. [389](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6MIMQ4D64X5AOCUT6QCUASAEQNWM442C?issuepage=7) W Debrznie wychodziła wtedy gazeta „Hammersteiner Anzeiger”. Napisała, że zajścia w okolicy wywołało podburzanie przez antysemitów. Wiemy o tym z ich własnej gazety, która się z tym kłóciła. [390](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JXAB3HSOMRXA7J5HVRSPRHC4FSYVHLXC?issuepage=6) Czy kogoś w Debrznie ukarano, nie wiemy.
+W poniedziałek przysłano dwóch żandarmów z innych miejscowości. [386](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_096_260195/page/n1) Mieli zostać podobno cztery tygodnie. [388](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6MIMQ4D64X5AOCUT6QCUASAEQNWM442C?issuepage=7) W Debrznie wychodziła wtedy gazeta „Hammersteiner Anzeiger”. Napisała, że zajścia w okolicy wywołało podburzanie przez antysemitów. Wiemy o tym z ich własnej gazety, która się z tym kłóciła. [389](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JXAB3HSOMRXA7J5HVRSPRHC4FSYVHLXC?issuepage=6) Czy kogoś w Debrznie ukarano, nie wiemy.
 
 ### Szyby w czerwcu
 
@@ -1032,11 +1030,11 @@ W nocy z 11 na 12 czerwca 1900 roku ktoś wybił kamieniami wiele szyb w syn
 
 ### Odwołany jarmark
 
-W lipcu 1900 roku miał być w Debrznie jarmark. Władze go odwołały, bo bały się nowych rozruchów. Odwołały też jarmark w Tucholi. Gazeta antysemitów pisała o stratach rzemieślników i handlarzy. [391](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UTXJYT5LC7ZCXXBU26U5WIOJFDVBZYGK?issuepage=1) W tym samym miesiącu gazeta z Bawarii podała, że w Debrznie znowu napadnięto na Żydów i wybito szyby w ich mieszkaniach. [124](https://www.digitale-sammlungen.de/de/view/bsb12042258?page=39) Którego dnia to było, nie napisała.
+W lipcu 1900 roku miał być w Debrznie jarmark. Władze go odwołały, bo bały się nowych rozruchów. Odwołały też jarmark w Tucholi. Gazeta antysemitów pisała o stratach rzemieślników i handlarzy. [390](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UTXJYT5LC7ZCXXBU26U5WIOJFDVBZYGK?issuepage=1) W tym samym miesiącu gazeta z Bawarii podała, że w Debrznie znowu napadnięto na Żydów i wybito szyby w ich mieszkaniach. [124](https://www.digitale-sammlungen.de/de/view/bsb12042258?page=39) Którego dnia to było, nie napisała.
 
 ### Klucz do nowych drzwi
 
-20 września 1900 roku poświęcono nową synagogę. Najpierw pożegnano starą. Śpiewał chór kobiet, a przemawiał rabin Walter z Bydgoszczy. Potem w uroczystym pochodzie przeszli do nowej. Podano klucz burmistrzowi Berndtowi i to on otworzył drzwi. Na koniec spotkano się w hotelu Schliewego. [50](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513873) Pod koniec października 1905 roku landrat uroczyście wprowadził Berndta na drugą kadencję. Potem mieszczanie i urzędnicy świętowali w hotelu Oloffa. [221](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549659/page/n1)
+20 września 1900 roku poświęcono nową synagogę. Najpierw pożegnano starą. Śpiewał chór kobiet, a przemawiał rabin Walter z Bydgoszczy. Potem w uroczystym pochodzie przeszli do nowej. Podano klucz burmistrzowi Berndtowi i to on otworzył drzwi. Na koniec spotkano się w hotelu Schliewego. [50](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513873)
 
 ![Czerwiec i wrzesień](assets/synagoga1900.webp)
 
@@ -1052,7 +1050,7 @@ Wtedy związek niemieckich Żydów poskarżył się ministrowi handlu. Minister 
 
 ### Listopad 1938
 
-W 1925 roku mieszkało tu jeszcze 118 Żydów. [74](https://de.wikipedia.org/wiki/Debrzno) W 1937 roku żydowski związek pomocy wciąż wymieniał tutejszą gminę. [412](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZJF3N7GT2GUSWHFOIAUD6HB2CQSVTZF?issuepage=22) W listopadzie 1938 roku zniszczono synagogę i sklepy. Kilku mężczyzn zabrano do obozu Sachsenhausen. Na początku 1940 roku wywieziono pozostałych, najpierw do Piły, potem dalej. Jedno opracowanie podaje marzec. [77](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen) Według zestawienia z kwietnia 1940 roku Żydów z całej rejencji zebrano w Pile już 21 lutego. 11 marca 165 osób wywieziono stamtąd do obozu przejściowego w Poznaniu. [358](https://www.statistik-des-holocaust.de/list_ger_brb_schneidemuehl.html) Listy ludzi zabranych z Debrzna nie znaleźliśmy. Stary cmentarz leżał między miastem a Dobrinem. [77](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen)
+W 1925 roku mieszkało tu jeszcze 118 Żydów. [74](https://de.wikipedia.org/wiki/Debrzno) W 1937 roku żydowski związek pomocy wciąż wymieniał tutejszą gminę. [411](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZJF3N7GT2GUSWHFOIAUD6HB2CQSVTZF?issuepage=22) W listopadzie 1938 roku zniszczono synagogę i sklepy. Kilku mężczyzn zabrano do obozu Sachsenhausen. Na początku 1940 roku wywieziono pozostałych, najpierw do Piły, potem dalej. Jedno opracowanie podaje marzec. [77](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen) Według zestawienia z kwietnia 1940 roku Żydów z całej rejencji zebrano w Pile już 21 lutego. 11 marca 165 osób wywieziono stamtąd do obozu przejściowego w Poznaniu. [357](https://www.statistik-des-holocaust.de/list_ger_brb_schneidemuehl.html) Listy ludzi zabranych z Debrzna nie znaleźliśmy. Stary cmentarz leżał między miastem a Dobrinem. [77](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen)
 
 Troje mieszkańców znamy z gazety dla Żydów, która wychodziła pod nadzorem władz. W lipcu 1939 roku podała, że Adolf i Johanna Lachotzke z Debrzna obchodzą srebrne wesele. [342](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZK27O44MO4AZVHNV3GQSVK4QWDCR7S34?issuepage=13) Najpewniej więc wciąż tu mieszkali, osiem miesięcy po zniszczeniu synagogi. W druku mają dopisane imiona Israel i Sara. Nie nosili ich wcześniej. Dopisywać je Żydom kazały wtedy władze.
 
@@ -1060,29 +1058,29 @@ W październiku ta sama gazeta wymieniła Valerię Borchardt. 30 września sko�
 
 ### Pod Lublin
 
-W lutym 1940 roku niemiecka policja wywiozła Żydów ze Szczecina i okolic pod Lublin. Na liście jest Valeria Borchardt ze Szczecina, urodzona we wrześniu 1869 roku. To najpewniej ta sama kobieta, której w gazecie składano życzenia. Zgadzają się imię, nazwisko, rok i miasto, a innej Valerii Borchardt na liście nie ma. Nie zgadza się dzień urodzin: gazeta podaje 30 września, [343](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VX2GU3L3UEWHTH4SJGTXYCSLJ5VDKR5P?issuepage=3) lista 23. Valeria trafiła do getta w Głusku. Zmarła tam 20 listopada 1941 roku. Miała 72 lata. [359](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html)
+W lutym 1940 roku niemiecka policja wywiozła Żydów ze Szczecina i okolic pod Lublin. Na liście jest Valeria Borchardt ze Szczecina, urodzona we wrześniu 1869 roku. To najpewniej ta sama kobieta, której w gazecie składano życzenia. Zgadzają się imię, nazwisko, rok i miasto, a innej Valerii Borchardt na liście nie ma. Nie zgadza się dzień urodzin: gazeta podaje 30 września, [343](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VX2GU3L3UEWHTH4SJGTXYCSLJ5VDKR5P?issuepage=3) lista 23. Valeria trafiła do getta w Głusku. Zmarła tam 20 listopada 1941 roku. Miała 72 lata. [358](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html)
 
-Tym samym transportem wywieziono troje ludzi urodzonych w Debrznie. Hedwig Freud z domu Kann była wdową z Wolina i miała 62 lata. Rosalia Goldemann, sześćdziesięcioletnia, mieszkała w Szczecinie. Lothar Nathan był ogrodnikiem. Miał osiemnaście lat. Rok później Hedwig i Lothar byli w getcie w Piaskach, a Rosalia w Bełżycach. Co stało się z nimi potem, lista nie mówi. [359](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html)
+Tym samym transportem wywieziono troje ludzi urodzonych w Debrznie. Hedwig Freud z domu Kann była wdową z Wolina i miała 62 lata. Rosalia Goldemann, sześćdziesięcioletnia, mieszkała w Szczecinie. Lothar Nathan był ogrodnikiem. Miał osiemnaście lat. Rok później Hedwig i Lothar byli w getcie w Piaskach, a Rosalia w Bełżycach. Co stało się z nimi potem, lista nie mówi. [358](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html)
 
 ### Nazwiska, które znamy
 
-Znamy los kilku osób, które urodziły się w Debrznie i mieszkały potem w Berlinie. Siegfried Lewy miał sześćdziesiąt pięć lat, kiedy w listopadzie 1942 roku wywieziono go do Theresienstadt. W maju 1944 roku zabrano go do Auschwitz. [117](https://www.bundesarchiv.de/gedenkbuch/de1106545)
+Znamy los kilku osób, które urodziły się w Debrznie i mieszkały potem w Berlinie. Siegfried Lewy miał sześćdziesiąt pięć lat, kiedy w listopadzie 1942 roku wywieziono go do Theresienstadt, czyli getta w Terezinie. W maju 1944 roku zabrano go do Auschwitz. [117](https://www.bundesarchiv.de/gedenkbuch/de1106545)
 
-Hans Leibholz urodził się tu w 1912 roku, a Liselott Leibholz w 1920. 12 stycznia 1943 roku wywieziono ich do Auschwitz tego samego dnia co matkę Hansa, Laurę. Laura pochodziła z Człuchowa. Hansa i Liselott zamordowano tam tego samego dnia, 22 lutego. [126](https://www.stolpersteine-berlin.de/de/danckelmannstr/44/hans-leibholz) [127](https://www.stolpersteine-berlin.de/de/danckelmannstr/44/lieselott-leibholz) [128](https://www.stolpersteine-berlin.de/en/danckelmannstr/44/laura-leibholz) Przed domem w Berlinie, gdzie mieszkali, leżą trzy kamienie z ich imionami. [129](https://www.berlin.de/aktuell/ausgaben/2011/dezember/suchanzeigen/artikel.223820.php)
+Hans Leibholz urodził się tu w 1912 roku, a Liselott Leibholz w 1920. 12 stycznia 1943 roku wywieziono do Auschwitz ich oboje i matkę Hansa, Laurę, która pochodziła z Człuchowa. Hansa i Liselott zamordowano tam 22 lutego. [126](https://www.stolpersteine-berlin.de/de/danckelmannstr/44/hans-leibholz) [127](https://www.stolpersteine-berlin.de/de/danckelmannstr/44/lieselott-leibholz) [128](https://www.stolpersteine-berlin.de/en/danckelmannstr/44/laura-leibholz) Przed domem w Berlinie, gdzie mieszkali, leżą trzy kamienie z ich imionami. [129](https://www.berlin.de/aktuell/ausgaben/2011/dezember/suchanzeigen/artikel.223820.php)
 
-Max Rapp, rocznik 1900, trafił do Theresienstadt w sierpniu 1943 roku. Uznano go za zaginionego. [130](https://www.berlin.de/ba-lichtenberg/auf-einen-blick/freizeit/kultur/museum/wissenswertes/persoenlichkeiten/gedenkbuch/) Ta lista na pewno nie jest pełna.
+Max Rapp, rocznik 1900, trafił do Theresienstadt w sierpniu 1943 roku. Uznano go za zaginionego. [130](https://www.berlin.de/ba-lichtenberg/auf-einen-blick/freizeit/kultur/museum/wissenswertes/persoenlichkeiten/gedenkbuch/)
 
 Dwa nazwiska znaleźliśmy w niemieckim dzienniku urzędowym. Flora Weiß, z domu Borchardt, urodziła się w Debrznie w 1892 roku. W lutym 1940 roku odebrano jej niemieckie obywatelstwo, razem z Salomonem Weiß, najpewniej mężem, i osiemnastoletnią Elisabeth, najpewniej córką. [344](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3GHJANFT5SFU3CPZ5UJEA374PLBVKIUX?issuepage=2) Fritz Schnell, rocznik 1898, mieszkał w Berlinie. 21 sierpnia 1942 roku gestapo ogłosiło, że państwo zabiera jego majątek. [345](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FRBEOZIIISYK4ZDPJPQYK3PCXH6F7TOX?issuepage=2) Co się z nimi stało, nie wiemy.
 
-Sara Borchardt urodziła się w Debrznie 19 stycznia 1863 roku. Ostatnio mieszkała w Radinkendorf koło Beeskow. [352](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5ZUICO6BE7L6J4L5DPIJ4UIBYMER3HXN?issuepage=1) Gestapo przetrzymywało tam Żydów, których wypędzono z ich miejscowości. [354](https://www.uni-potsdam.de/de/juedische-friedhoefe/beeskow/geschichte-der-gemeinde) Na początku października 1942 roku wywieziono ją do Theresienstadt. Zmarła tam 17 października. Miała 79 lat. [353](https://www.holocaust.cz/en/database-of-victims/victim/6916-sara-borchardt/) Cztery dni później urzędowa gazeta wydrukowała listę Żydów, którym państwo zabierało cały majątek. Jest na niej Sara i jest Pauline Baum, [352](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5ZUICO6BE7L6J4L5DPIJ4UIBYMER3HXN?issuepage=1) czyli [Paula Baum z Nowej Wsi](https://adamzorib.github.io/nowa-wies/#baum1941). Czy Sara była krewną Flory Weiß, nie wiemy.
+Sara Borchardt urodziła się w Debrznie 19 stycznia 1863 roku. Ostatnio mieszkała w Radinkendorf koło Beeskow. [351](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5ZUICO6BE7L6J4L5DPIJ4UIBYMER3HXN?issuepage=1) Gestapo przetrzymywało tam Żydów, których wypędzono z ich miejscowości. [353](https://www.uni-potsdam.de/de/juedische-friedhoefe/beeskow/geschichte-der-gemeinde) Na początku października 1942 roku wywieziono ją do Theresienstadt. Zmarła tam 17 października. Miała 79 lat. [352](https://www.holocaust.cz/en/database-of-victims/victim/6916-sara-borchardt/) Cztery dni później urzędowa gazeta wydrukowała listę Żydów, którym państwo zabierało cały majątek. Jest na niej Sara i jest Pauline Baum, [351](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5ZUICO6BE7L6J4L5DPIJ4UIBYMER3HXN?issuepage=1) czyli [Paula Baum z Nowej Wsi](https://adamzorib.github.io/nowa-wies/#baum1941). Czy Sara była krewną Flory Weiß, nie wiemy.
 
 ### Wydany na ulicy
 
-Erich Gross urodził się w Debrznie w 1894 roku. Miał tu hurtownię, sklep spożywczy i fabrykę likierów. W 1936 roku wyjechał do Berlina, bo prześladowano go jako Żyda. Tam zmuszono go do pracy. Od listopada 1942 roku się ukrywał. Ktoś rozpoznał go na ulicy i wydał. 6 marca 1943 roku wywieziono go do Auschwitz, a potem do obozu w Sangershausen. Według świadków zginął w marcu 1945 roku, kiedy więźniów pędzono z obozu nad Bałtyk. Jego żona Gertrud przeżyła w ukryciu. [360](https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/stolpersteine/artikel.179613.php)
+Erich Gross urodził się w Debrznie w 1894 roku. Miał tu hurtownię, sklep spożywczy i fabrykę likierów. W 1936 roku wyjechał do Berlina, bo prześladowano go jako Żyda. Tam zmuszono go do pracy. Od listopada 1942 roku się ukrywał. Ktoś rozpoznał go na ulicy i wydał. 6 marca 1943 roku wywieziono go do Auschwitz, a potem do obozu w Sangershausen. Według świadków zginął w marcu 1945 roku, kiedy więźniów pędzono z obozu nad Bałtyk. Jego żona Gertrud przeżyła w ukryciu. [359](https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/stolpersteine/artikel.179613.php)
 
-Theodor Gross, też kupiec, był o rok starszy. Po pogromie w listopadzie 1938 roku trzymano go sześć tygodni w obozie Sachsenhausen. W październiku 1941 roku wywieziono go z Berlina do getta w Łodzi. 24 maja 1942 roku zamordowano go w Chełmnie nad Nerem. [361](https://www.stolpersteine-berlin.de/de/havelstrasse/1/theodor-gross) Bertha Jonass z domu Gross, urodzona w grudniu 1894 roku, była w tym samym transporcie do Auschwitz co Erich. Tam ją zamordowano. [362](https://www.stolpersteine-berlin.de/de/dresdener-strasse/19/bertha-jonass) Czy ci troje byli rodziną, nie wiemy.
+Theodor Gross, też kupiec, był o rok starszy. Po pogromie w listopadzie 1938 roku trzymano go sześć tygodni w obozie Sachsenhausen. W październiku 1941 roku wywieziono go z Berlina do getta w Łodzi. 24 maja 1942 roku zamordowano go w Chełmnie nad Nerem. [360](https://www.stolpersteine-berlin.de/de/havelstrasse/1/theodor-gross) Bertha Jonass z domu Gross, urodzona w grudniu 1894 roku, była w tym samym transporcie do Auschwitz co Erich. Tam ją zamordowano. [361](https://www.stolpersteine-berlin.de/de/dresdener-strasse/19/bertha-jonass) Czy ci troje byli rodziną, nie wiemy.
 
-Rahel Segall z domu Neumann urodziła się w Debrznie w 1875 roku. W lipcu 1942 roku wywieziono ją z Berlina do getta w Terezinie, a 16 maja 1944 roku do Auschwitz i tam zamordowano. Jej męża Johannesa zamordowano w Treblince 19 września 1942 roku. [363](https://www.stolpersteine-berlin.de/de/sybelstr/35/rahel-segall)
+Rahel Segall z domu Neumann urodziła się w Debrznie w 1875 roku. W lipcu 1942 roku wywieziono ją z Berlina do getta w Terezinie, a 16 maja 1944 roku do Auschwitz i tam zamordowano. Jej męża Johannesa zamordowano w Treblince 19 września 1942 roku. [362](https://www.stolpersteine-berlin.de/de/sybelstr/35/rahel-segall) Ta lista na pewno nie jest pełna.
 
 ## 1918–1945 · Miasto pod granicą
 
@@ -1094,7 +1092,7 @@ W maju 1919 roku pokazano Niemcom projekt pokoju. Nowa granica miała biec na 
 
 28 czerwca podpisano traktat z inną granicą, dalej na wschód. [104](https://www.digitale-sammlungen.de/de/view/bsb00042820?page=162) Debrzno zostało w Niemczech. Śladu głosowania w mieście nie znaleźliśmy. Co ludzie tu o tym wiedzieli i co myśleli, też nie wiemy.
 
-Wzdłuż nowej granicy wyznaczono pas z osobnymi przepisami celnymi. W lipcu 1930 roku urzędowa gazeta opisała jego skraj. Szedł drogą od [Słupi](https://adamzorib.github.io/slupia/), potem wschodnim skrajem Debrzna i zachodnim skrajem wsi Dobrin, dziś Debrzno-Wieś. [364](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1) Miasto zostało więc poza pasem, a sąsiednia wieś znalazła się w środku.
+Wzdłuż nowej granicy wyznaczono pas z osobnymi przepisami celnymi. W lipcu 1930 roku urzędowa gazeta opisała jego skraj. Szedł drogą od [Słupi](https://adamzorib.github.io/slupia/), potem wschodnim skrajem Debrzna i zachodnim skrajem wsi Dobrin, dziś Debrzno-Wieś. [363](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1) Miasto zostało więc poza pasem, a sąsiednia wieś znalazła się w środku.
 
 ### Pomnik, który miał tu trafić
 
@@ -1104,9 +1102,9 @@ Czy pomnik tu dojechał i gdzie stanął, nie wiemy.
 
 ### Oddział z Człuchowa
 
-W sierpniu 1921 roku gazeta podała, że spółdzielnia handlowa z [Człuchowa](https://adamzorib.github.io/czluchow/#spoldzielnie1926) ma oddział w Debrznie. Kupowała hurtem rzeczy potrzebne w gospodarstwach i sprzedawała je po trochu. Zbywała też plony swoich członków. W zarządzie był nauczyciel z Debrzna, Arnold Giese. [399](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CPXG5HXVDMBG4TO5SOYF6Y4ON6PF5G26?issuepage=17)
+W sierpniu 1921 roku gazeta podała, że spółdzielnia handlowa z [Człuchowa](https://adamzorib.github.io/czluchow/#spoldzielnie1926) ma oddział w Debrznie. Kupowała hurtem rzeczy potrzebne w gospodarstwach i sprzedawała je po trochu. Zbywała też plony swoich członków. W zarządzie był nauczyciel z Debrzna, Arnold Giese. [398](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CPXG5HXVDMBG4TO5SOYF6Y4ON6PF5G26?issuepage=17)
 
-Pięć lat później spółdzielnia popadła w kłopoty. W maju 1926 roku sąd w Człuchowie objął spółdzielnię nadzorem, żeby uniknąć upadłości. Prosił o to zarząd. Należał do niego wtedy Karl Winter, właściciel majątku w Debrznie. [400](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IWKVWQBNNZV4OW6STM2EM2UPSIPOOJ6C?issuepage=35) Pod koniec sierpnia zarząd sam poprosił o koniec nadzoru. [401](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3XMM5GWZW6ESWX766G5SXJYWL3W437GS?issuepage=16) 2 września ogłoszono upadłość. [402](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRCHNKO3YBHJE6UVKXXZPLMYBG35BXSE?issuepage=17) Co się stało z oddziałem w Debrznie, nie wiemy.
+Pięć lat później spółdzielnia popadła w kłopoty. W maju 1926 roku sąd w Człuchowie objął spółdzielnię nadzorem, żeby uniknąć upadłości. Prosił o to zarząd. Należał do niego wtedy Karl Winter, właściciel majątku w Debrznie. [399](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IWKVWQBNNZV4OW6STM2EM2UPSIPOOJ6C?issuepage=35) Pod koniec sierpnia zarząd sam poprosił o koniec nadzoru. [400](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3XMM5GWZW6ESWX766G5SXJYWL3W437GS?issuepage=16) 2 września ogłoszono upadłość. [401](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRCHNKO3YBHJE6UVKXXZPLMYBG35BXSE?issuepage=17) Co się stało z oddziałem w Debrznie, nie wiemy.
 
 ### Obraza burmistrza
 
@@ -1120,9 +1118,11 @@ Rodzina miała sklep ze szkłem i porcelaną. Należał do Siegismunda Hirschfe
 
 5 maja 1937 roku sąd wykreślił firmę Hirschfeldów. Tego samego dnia wpisał nową, Paula Nimza: szkło, porcelana i sprzęty kuchenne. [332](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZRLTWB57OUXOIY5YJTETSJXMHDWVIQK5?issuepage=25) [333](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5LNDKOCVVPRBVC47VZ5Z6VI6L7YNLLGO?issuepage=26) Czy Nimz przejął ten sam sklep i na jakich warunkach, nie wiemy.
 
+### Pożar hotelu „Preußischer Hof”
+
 W maju 1925 roku gazeta podała, że spłonął hotel „Preußischer Hof”, razem z salą i sceną. Zostały mury. Trzy straże uratowały ludzi i dużą część rzeczy. [334](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VMN3FBF2HT6O7GXKNB2LXU6R5EIVQ5RG?issuepage=3) W hotelu o tej nazwie nocował w 1912 roku następca tronu.
 
-### Dziewięcioro dzieci
+### Szkoły w 1927 roku
 
 1 maja 1927 roku do miejskiej szkoły chodziło 369 dzieci: 276 ewangelickich, 84 katolickie i dziewięcioro żydowskich. Uczyły się razem. [113](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up) Jedenaście lat później w mieście nie było już synagogi. [77](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen) Co się stało z tą dziewiątką, nie wiemy.
 
@@ -1142,7 +1142,7 @@ Jezioro miejskie, zdjęcie z tego samego kalendarza. [107](https://www.digitale
 
 ### Kapcie ze Szczecina
 
-21 listopada 1929 roku o wpół do piątej po południu sąd w Debrznie ogłosił upadłość wdowy, która handlowała butami. Zażądała tego fabryka wyrobów z filcu ze Szczecina. Wysłała do Debrzna kapcie i nie dostała za nie 198 marek i 45 fenigów. Wdowa przyznała, że nie może zapłacić. [403](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HXSLQFGQF4RJEQXSCJRLQ5EA52G3RR27?issuepage=28) Nazwiska nie podajemy.
+21 listopada 1929 roku o wpół do piątej po południu sąd w Debrznie ogłosił upadłość wdowy, która handlowała butami. Zażądała tego fabryka wyrobów z filcu ze Szczecina. Wysłała do Debrzna kapcie i nie dostała za nie 198 marek i 45 fenigów. Wdowa przyznała, że nie może zapłacić. [402](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HXSLQFGQF4RJEQXSCJRLQ5EA52G3RR27?issuepage=28) Nazwiska nie podajemy.
 
 ### Sześć i pół miliona za pociąg
 
@@ -1154,11 +1154,13 @@ Druk niemieckiego parlamentu o kolei Lipka–Debrzno–Biskupnica. [105](https:
 
 ### Odczyt w strzelnicy
 
-21 kwietnia 1929 roku w nowej strzelnicy zebrał się Deutscher Ostbund. Był to związek, który chciał cofnąć nową granicę z Polską. Nauczyciel mówił o Gdańsku i „korytarzu”, czyli o polskim Pomorzu. Zebrani uchwalili też protest przeciw polskim szkołom w Niemczech. [114](https://archive.org/details/dlibra.bibliotekaelblaska.pl.19.14449605) Jak miasto głosowało w wyborach, nie wiemy. W kalendarzu na 1932 rok burmistrzem jest doktor Stangneth. [112](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/141/) W 1939 roku był nim Hermann Götze. [340](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UPIEFJRWH3WO655ZVTFSZRRYVZQDEIK5?issuepage=30) Kiedy się zmienili, nie wiemy.
+21 kwietnia 1929 roku w nowej strzelnicy zebrał się Deutscher Ostbund. Był to związek, który chciał cofnąć nową granicę z Polską. Nauczyciel mówił o Gdańsku i „korytarzu”, czyli o polskim Pomorzu. Zebrani uchwalili też protest przeciw polskim szkołom w Niemczech. [114](https://archive.org/details/dlibra.bibliotekaelblaska.pl.19.14449605) Jak miasto głosowało w wyborach, nie wiemy. W kalendarzach na lata 1928, 1931 i 1932 burmistrzem jest doktor Stangneth. [109](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/163/) [111](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/170/) [112](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/141/) Kiedy zastąpił go Hermann Götze, nie wiemy.
+
+### Pastor Will i rady kościelne
 
 Latem 1933 roku, kilka miesięcy po dojściu Hitlera do władzy, w pruskim Kościele ewangelickim rządził państwowy komisarz. Rozwiązał wszystkie wybrane rady kościelne. W każdej prowincji wyznaczył swojego pełnomocnika. W naszej został nim superintendent Will z Debrzna. [336](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PKNUQITMFJA55IX4T2DR2EUGGDQFEEBV?issuepage=3) W grudniu 1919 roku gazeta podała, że przechodzi tu z Grudziądza na pierwszego pastora. [335](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NTH5HPC6B3GOPYKD5JQVOX2G4JWTBE6K?issuepage=5) Czy popierał nazistów i jak długo był pełnomocnikiem, nie wiemy.
 
-### Wełna z królika
+### Karnawał w radiu i króliki angorskie
 
 We wtorek 9 lutego 1937 roku, w ostatki, ogólnoniemieckie radio miało nadać o 22.20 audycję z Debrzna: „Karnawał na pograniczu”. [337](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DXIZZXUUGFG7AMIQPH67GV4TMP4AGPZG?issuepage=18) Znamy tylko program. Czego słuchacze naprawdę się dowiedzieli, nie wiemy.
 
@@ -1190,43 +1192,43 @@ We wrześniu 1944 roku w okręgu Debrzna było 92 francuskich jeńców. [118](
 
 ### Na własną rękę
 
-Na początku 1945 roku mieszkańcy uciekali na zachód „na łeb, na szyję” i „na własną rękę”. [75](https://www.schlochau.de/kreis-schlochau/staedte/pr-friedland) 13 lutego rano kazano opuścić miasto. [413](https://archive.org/details/courage_202505) Samego rozkazu nie widzieliśmy. Nie znaleźliśmy też wspomnień żadnego mieszkańca, który stąd uciekał. Mamy za to dziennik kobiety, która zatrzymała się tu w drodze.
+Na początku 1945 roku mieszkańcy uciekali na zachód „na łeb, na szyję” i „na własną rękę”. [75](https://www.schlochau.de/kreis-schlochau/staedte/pr-friedland) 13 lutego rano kazano opuścić miasto. [412](https://archive.org/details/courage_202505) Samego rozkazu nie widzieliśmy. Nie znaleźliśmy też wspomnień żadnego mieszkańca, który stąd uciekał. Mamy za to dziennik kobiety, która zatrzymała się tu w drodze.
 
 Niemiecki Czerwony Krzyż wydał po wojnie listę zaginionych. Są na niej trzej mężczyźni z Debrzna, którzy służyli w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny. Dwaj uczyli w szkole średniej: Walter Dreger, 52 lata, i Carl Stappen, rocznik 1890. Ślad po obu urywa się w marcu 1945 roku w Szczecinku. Trzeci to szewc Hermann Krumrey, 58 lat. Zaginął w styczniu w Połczynie. [208](https://archive.org/details/vc-vermiss/page/n4)
 
 ### Dziennik z cudzego domu
 
-Kobieta spod Bydgoszczy uciekała na zachód z małymi dziećmi i z rodziną męża. Jechali dużym wozem pod plandeką. 26 stycznia 1945 roku, w śnieżycy, dotarli do Debrzna. Zamieszkali u Willa, właściciela tartaku. Kobieta zapisywała, co się dzieje. Niemieckie pismo „Courage” wydrukowało ten dziennik po latach i podpisało: Anita M. [413](https://archive.org/details/courage_202505)
+Kobieta spod Bydgoszczy uciekała na zachód z małymi dziećmi i z rodziną męża. Jechali dużym wozem pod plandeką. 26 stycznia 1945 roku, w śnieżycy, dotarli do Debrzna. Zamieszkali u Willa, właściciela tartaku. Kobieta zapisywała, co się dzieje. Niemieckie pismo „Courage” wydrukowało ten dziennik po latach i podpisało: Anita M. [412](https://archive.org/details/courage_202505)
 
-29 stycznia po południu w mieście zaczęła się strzelanina. Było widać pożary. Następnego dnia około ósmej do domu weszli dwaj radzieccy żołnierze. Jeden podciągnął Anicie rękaw i zabrał jej zegarek. Potem przez cały dzień ulicą szło wojsko: konie, wozy, działa i czołgi. Żołnierze wchodzili do domu, przewracali wszystko i brali, co chcieli. Zabrali też konie. Rodzinie nic nie zrobili. „Głaszczą dzieci, biorą je na ręce”, zapisała Anita. [413](https://archive.org/details/courage_202505)
+29 stycznia po południu w mieście zaczęła się strzelanina. Było widać pożary. Następnego dnia około ósmej do domu weszli dwaj radzieccy żołnierze. Jeden podciągnął Anicie rękaw i zabrał jej zegarek. Potem przez cały dzień ulicą szło wojsko: konie, wozy, działa i czołgi. Żołnierze wchodzili do domu, przewracali wszystko i brali, co chcieli. Zabrali też konie. Rodzinie nic nie zrobili. „Głaszczą dzieci, biorą je na ręce”, zapisała Anita. [412](https://archive.org/details/courage_202505)
 
-31 stycznia około dziewiątej znów padły strzały. Anita wyjrzała przez okno i zobaczyła niemieckich żołnierzy. Powiedzieli jej, że właśnie przyjechała dywizja z Kurlandii, czyli z zachodniej Łotwy. [413](https://archive.org/details/courage_202505) O powrocie Niemców pisze też polska gazeta z 1970 roku. Według niej 30 stycznia w tych stronach była radziecka kawaleria, a 31 stycznia ruszyło niemieckie przeciwnatarcie. Gazeta wymienia 32. dywizję piechoty i odzyskanie Debrzna. [150](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Dzień później rektor Giese opowiedział, co się stało w mieście. Byli zabici. Tuż obok zniszczono dwa domy. Ilu ludzi zginęło i kim byli, dziennik nie mówi. [413](https://archive.org/details/courage_202505)
+31 stycznia około dziewiątej znów padły strzały. Anita wyjrzała przez okno i zobaczyła niemieckich żołnierzy. Powiedzieli jej, że właśnie przyjechała dywizja z Kurlandii, czyli z zachodniej Łotwy. [412](https://archive.org/details/courage_202505) O powrocie Niemców pisze też polska gazeta z 1970 roku. Według niej 30 stycznia w tych stronach była radziecka kawaleria, a 31 stycznia ruszyło niemieckie przeciwnatarcie. Gazeta wymienia 32. dywizję piechoty i odzyskanie Debrzna. [150](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Dzień później rektor Giese opowiedział, co się stało w mieście. Byli zabici. Tuż obok zniszczono dwa domy. Ilu ludzi zginęło i kim byli, dziennik nie mówi. [412](https://archive.org/details/courage_202505)
 
-Przez następne dwa tygodnie front stał blisko. Urząd wydawał zaświadczenia na mięso, chleb i mleko, a masła nie było. 13 lutego rano rodzina usłyszała, że Rosjanie przełamali front i trzeba wyjechać z Debrzna. Zabrali ją żołnierze, którzy wieźli amunicję do [Barkowa](https://adamzorib.github.io/barkowo/). Trzy dni później Anita wróciła na rowerze, bo szukała woźnicy. W mieście nie było prawie nikogo. „To martwe miasto jest wstrząsające”, zapisała. [413](https://archive.org/details/courage_202505) Dalszy ciąg jej drogi jest na stronie [Luty 1945](https://adamzorib.github.io/czarne/luty-1945.html).
+Przez następne dwa tygodnie front stał blisko. Urząd wydawał zaświadczenia na mięso, chleb i mleko, a masła nie było. 13 lutego rano rodzina usłyszała, że Rosjanie przełamali front i trzeba wyjechać z Debrzna. Zabrali ją żołnierze, którzy wieźli amunicję do [Barkowa](https://adamzorib.github.io/barkowo/). Trzy dni później Anita wróciła na rowerze, bo szukała woźnicy. W mieście nie było prawie nikogo. „To martwe miasto jest wstrząsające”, zapisała. [412](https://archive.org/details/courage_202505) Dalszy ciąg jej drogi jest na stronie [Luty 1945](https://adamzorib.github.io/czarne/luty-1945.html).
 
 ### Czterdzieści minut
 
 20 lutego 1945 roku front stał już pod miastem. [73](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) [72](http://militera.lib.ru/h/zavialov_kalyadin/04.html) Po niemieckiej stronie walczyły między innymi dwie jednostki SS. [72](http://militera.lib.ru/h/zavialov_kalyadin/04.html) 24 lutego Rosjanie strzelali z dział przez czterdzieści minut. Potem ruszyli. Jednym z punktów, z których zaczęli, był folwark Babusch pod miastem. Wkrótce zajęli miasto. [72](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
 
-Niemiecka Wikipedia, za książką z 1974 roku, podaje inną datę, 20 lutego. Pisze też, że Rosjanie wchodzili tu już 29 stycznia i zostali odparci. [74](https://de.wikipedia.org/wiki/Debrzno) To samo wynika z dziennika Anity M., pisanego na miejscu. [413](https://archive.org/details/courage_202505) O odbiciu miasta przez Niemców pisała także polska gazeta w 1970 roku. [150](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Trzymamy się 24 lutego. Tego dnia ruszyło radzieckie natarcie, a miasto zajęto wkrótce potem. [72](http://militera.lib.ru/h/zavialov_kalyadin/04.html) Ten sam dzień podaje polska gazeta z 1985 roku. [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3440) Opracowanie domu kultury pisze o 26 lutego. [186](https://stowdeb.pl/historia-debrzna/)
+Niemiecka Wikipedia, za książką z 1974 roku, podaje inną datę, 20 lutego. Pisze też, że Rosjanie weszli tu już 29 stycznia i zostali odparci. [74](https://de.wikipedia.org/wiki/Debrzno) Trzymamy się 24 lutego. Tego dnia ruszyło radzieckie natarcie, a miasto zajęto wkrótce potem. [72](http://militera.lib.ru/h/zavialov_kalyadin/04.html) Ten sam dzień podaje polska gazeta z 1985 roku. [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3440) Opracowanie domu kultury pisze o 26 lutego. [186](https://stowdeb.pl/historia-debrzna/)
 
 Jest jeszcze depesza z Moskwy z 26 lutego. Podaje, że miasto zajęto „wczoraj”, czyli 25 lutego. [120](https://archive.org/details/sim_stars-and-stripes_1945-02-27_1_196) Miasto padło więc najpewniej 24 albo 25 lutego.
 
 ### Ile zniszczono?
 
-Każdy podaje co innego. Połowa budynków zniszczona albo uszkodzona. [75](https://www.schlochau.de/kreis-schlochau/staedte/pr-friedland) Siedemdziesiąt procent. [74](https://de.wikipedia.org/wiki/Debrzno) Polskie gazety pisały o sześćdziesięciu procentach albo o „ponad 75”. [150](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3341) Miejskie opracowania rozdzielają: osiemdziesiąt procent starego miasta i czterdzieści reszty. [186](https://stowdeb.pl/historia-debrzna/) [174](https://debrzno.pl/miasto/miasto-i-gmina/historia-miasta/) Kto to liczył i jak, nikt nie pisze. Pewne jest jedno. Z rynku prawie nic nie zostało. [175](https://turystyka.debrzno.pl/rynek-starego-miasta/)
+Każdy podaje co innego. Połowa budynków zniszczona albo uszkodzona. [75](https://www.schlochau.de/kreis-schlochau/staedte/pr-friedland) Siedemdziesiąt procent. [74](https://de.wikipedia.org/wiki/Debrzno) Polskie gazety pisały o sześćdziesięciu procentach albo o „ponad 75”. [150](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3341) Miejskie opracowania rozdzielają: osiemdziesiąt procent starego miasta i czterdzieści reszty. [186](https://stowdeb.pl/historia-debrzna/) [174](https://debrzno.pl/miasto/miasto-i-gmina/historia-miasta/) Kto to liczył i jak, nikt nie pisze. Na pewno z rynku prawie nic nie zostało. [175](https://turystyka.debrzno.pl/rynek-starego-miasta/)
 
 Opracowanie domu kultury tłumaczy to jednym radzieckim działem. Stało na wzgórzu koło dzisiejszej poczty i miało stamtąd całe stare miasto jak na dłoni. [186](https://stowdeb.pl/historia-debrzna/)
 
 ### Kto podpalił?
 
-Nie wiemy. Jest niemiecki meldunek wojskowy z 14 lutego 1945 roku. Według niego Rosjanie, gdy pierwszy raz weszli do miasta w końcu stycznia, rozstrzelali tu i we wsi Ziskau większość mężczyzn, a domy obrabowali i podpalili. Strzelali do uciekających kobiet i dzieci. Meldunek pisze też o gwałtach. [139](https://pl.wikipedia.org/wiki/Debrzno) To papier jednej z walczących armii. Znamy go tylko z cytatu w Wikipedii, wziętego z książki rosyjskiego autora. W dzienniku Anity M. z tych samych dni są pożary, rabunki, zabici i dwa zniszczone domy. O rozstrzelaniu większości mężczyzn Anita nie pisze. Siedziała jednak w domu i widziała tylko kawałek miasta. [413](https://archive.org/details/courage_202505)
+Nie wiemy. Jest niemiecki meldunek wojskowy z 14 lutego 1945 roku. Według niego Rosjanie, gdy pierwszy raz weszli do miasta w końcu stycznia, rozstrzelali tu i we wsi Ziskau większość mężczyzn, a domy obrabowali i podpalili. Strzelali do uciekających kobiet i dzieci. Meldunek pisze też o gwałtach. [139](https://pl.wikipedia.org/wiki/Debrzno) To papier jednej z walczących armii. Znamy go tylko z cytatu w Wikipedii, wziętego z książki rosyjskiego autora. W dzienniku Anity M. z tych samych dni są pożary, rabunki, zabici i dwa zniszczone domy. O rozstrzelaniu większości mężczyzn Anita nie pisze. Siedziała jednak w domu i widziała tylko kawałek miasta. [412](https://archive.org/details/courage_202505)
 
-### Trzydzieści jeden lat
+### Śmierć proboszcza Hundriesera
 
 27 lutego 1945 roku radzieccy żołnierze zastrzelili bez powodu katolickiego proboszcza, księdza Pawła Hundriesera. Jego wikary, Herbert Michalik, zmarł 26 kwietnia w obozie pod Kopiejskiem na Uralu. [173](https://czasopisma.uksw.edu.pl/index.php/s/article/download/12376/10695/23338)
 
-Proboszcz był w Debrznie od dawna. Uczył tu religii od 8 stycznia 1914 roku. [70](https://archive.org/details/kpbc.umk.pl.1786_Konigliches_Progymnasium_zu_1914_001_237042) Wcześniej był proboszczem w [Polnicy](https://adamzorib.github.io/polnica/#wiec1911). Już wtedy, 28 grudnia 1911 roku, otwierał w Debrznie zebranie partii Centrum przed wyborami. [272](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_001_166469/page/n3) Kiedy zaczęła się pierwsza wojna, zastąpił nauczycieli, którzy poszli na front. [71](https://archive.org/details/kpbc.umk.pl.1787_Konigliches_Progymnasium_zu_1915_001_237043) Jego nazwisko stoi też w kalendarzach na lata 1928 i 1931. [109](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/163/) [111](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/170/) Najpewniej to ciągle ten sam człowiek.
+Proboszcz był w Debrznie od dawna. Uczył tu religii od 8 stycznia 1914 roku. [70](https://archive.org/details/kpbc.umk.pl.1786_Konigliches_Progymnasium_zu_1914_001_237042) Wcześniej był proboszczem w [Polnicy](https://adamzorib.github.io/polnica/#wiec1911). Już wtedy, 28 grudnia 1911 roku, otwierał w Debrznie zebranie partii Centrum przed wyborami. [272](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_001_166469/page/n3) W czasie pierwszej wojny uczył też łaciny i historii. [71](https://archive.org/details/kpbc.umk.pl.1787_Konigliches_Progymnasium_zu_1915_001_237043) Jego nazwisko stoi też w kalendarzach na lata 1928 i 1931. [109](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/163/) [111](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/170/) Najpewniej to ciągle ten sam człowiek.
 
 ### Koniec dużego kościoła
 
@@ -1250,9 +1252,15 @@ Dwaj listonosze jeździli na rowerach do Człuchowa i z powrotem, razem czterd
 
 ### Dziurki na maszynie do szycia
 
-Zaraz po wojnie nie wszystkie znaczki pocztowe miały ząbki i cięto je nożyczkami. Pierwszy naczelnik poczty w Debrznie, Tadeusz Tyczyński, opowiadał, że robił w arkuszu dziurki na maszynie do szycia. [421](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67424)
+Zaraz po wojnie nie wszystkie znaczki pocztowe miały ząbki i cięto je nożyczkami. Naczelnik Tyczyński opowiadał, że robił w arkuszu dziurki na maszynie do szycia. [420](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67424)
 
-W 2002 roku powtórzył to gazecie miejscowy zbieracz znaczków, który prowadził w szkole koło. Przez ponad dwadzieścia lat układał z uczniami zbiór o dawnej poczcie w okolicy, a niektóre rzeczy pochodziły z rozbieranych starych domów. Zbiór dostał medale w Wiedniu i Amsterdamie. Najmłodsza była w nim koperta z początku lat dziewięćdziesiątych. Ceny rosły wtedy tak szybko, że poczta nie nadążała z drukiem znaczków i opłatę dopisano słowami. [421](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67424)
+W 2002 roku powtórzył to gazecie miejscowy zbieracz znaczków, który prowadził w szkole koło. Przez ponad dwadzieścia lat układał z uczniami zbiór o dawnej poczcie w okolicy, a niektóre rzeczy pochodziły z rozbieranych starych domów. Zbiór dostał medale w Wiedniu i Amsterdamie. Najmłodsza była w nim koperta z początku lat dziewięćdziesiątych. Ceny rosły wtedy tak szybko, że poczta nie nadążała z drukiem znaczków i opłatę dopisano słowami. [420](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67424)
+
+### Skąd przyjechali?
+
+W 1946 roku w mieście mieszkało 1347 osób. Przed wojną było ich prawie trzy razy tyle. [139](https://pl.wikipedia.org/wiki/Debrzno) [74](https://de.wikipedia.org/wiki/Debrzno) Do parafii trafili dawni robotnicy przymusowi, ludzie wracający z Niemiec, Belgii i Francji, przesiedleńcy ze wschodu i osadnicy z centralnej Polski. Zostało też kilka rodzin miejscowych. Od 21 sierpnia 1945 roku był tu znowu proboszcz, ksiądz Jan Schultz. Na stronie parafii jego nazwisko zapisano „Schulz”. [173](https://czasopisma.uksw.edu.pl/index.php/s/article/download/12376/10695/23338) [195](https://debrzno-salezjanie.pl/historia-dziela/)
+
+Nowe życie urządzano w starych ścianach. W mieszkaniu pastora otwarto ośrodek zdrowia i izbę porodową, a w dawnym domu gminy ewangelickiej kino. [186](https://stowdeb.pl/historia-debrzna/)
 
 ### Cztery nazwy w jednym numerze
 
@@ -1268,23 +1276,17 @@ Urzędnicy uczyli się powoli. W marcu 1947 roku jeden numer dziennika wojewó
 
 Niemieckie zakłady, które przejęło państwo. Dziennik wojewódzki z 29 marca 1947 roku. [153](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up)
 
-### Cztery stacje benzynowe
+### Pięć stacji benzynowych
 
-Ten sam dziennik wydrukował listę niemieckich zakładów, które przejęło państwo. W Debrznie był browar, cztery warsztaty i cztery stacje benzynowe. Dwie z nich stały przy placu pocztowym. [153](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up) [155](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n50/mode/1up) [154](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up) To spis własności. Czy ktoś tam wtedy tankował, nie wiemy.
+W marcu 1947 roku szczeciński dziennik wojewódzki wydrukował listę niemieckich zakładów, które przejmowało państwo. W Debrznie był browar, [155](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n50/mode/1up) cztery warsztaty [153](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up) oraz dwie fabryki mebli i wozów. [414](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up) Było też pięć stacji benzynowych. Dwie stały przy placu pocztowym, [154](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up) a jedna, Ottona Zisemera, w rynku. [414](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up) To spis własności. Czy ktoś tam wtedy tankował, nie wiemy.
 
 ### Do kogo należały warsztaty
 
-Ta lista to „wykaz przedsiębiorstw przechodzących na własność Państwa”. Właściciele mogli w ciągu trzydziestu dni zgłosić sprzeciw. [415](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up) Nazwiska właścicieli są często przekręcone. Wiele z nich da się sprawdzić w książce telefonicznej z 1942 roku. [416](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1363/mode/1up)
+Ta lista to „wykaz przedsiębiorstw przechodzących na własność Państwa”. Właściciele mogli w ciągu trzydziestu dni zgłosić sprzeciw. [414](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up) Nazwiska właścicieli są często przekręcone. Wiele z nich da się sprawdzić w książce telefonicznej z 1942 roku. [415](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1363/mode/1up)
 
-Mleczarnia „Weiera” to mleczarnia parowa E. Weyera przy Schulstraße. „Bollt” to ślusarz Otto Boldt. Franz „Fertke” to może krewny J. Fedtkego, który naprawiał maszyny. Franz Lach sprzedawał rowery przy Hindenburgstraße 15. Paul Lenz, właściciel fabryki mebli i wozów, w książce jest mistrzem stolarskim. [415](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up) [416](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1363/mode/1up) Do czterech stacji benzynowych trzeba doliczyć piątą, Ottona Zisemera, w rynku. [415](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up)
+Mleczarnia „Weiera” to mleczarnia parowa E. Weyera przy Schulstraße. „Bollt” to ślusarz Otto Boldt. Franz „Fertke” to może krewny J. Fedtkego, który naprawiał maszyny. Franz Lach sprzedawał rowery przy Hindenburgstraße 15. Paul Lenz, właściciel fabryki mebli i wozów, w książce jest mistrzem stolarskim. [414](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up) [415](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1363/mode/1up)
 
-Wykaz z połowy marca podaje w mieście dwa młyny elektryczne, „Edmanna” i Karla Stolza. [414](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) Pierwszy to najpewniej Gottlieb Erdmann z młyna przy Steinborner Straße 2. W książce jest jeszcze Ernst Meiffert z młyna miejskiego. [416](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1363/mode/1up) W wykazie „Majferd Ernst” stoi wiersz niżej, przy wiatraku w [Koczale](https://adamzorib.github.io/koczala/#wykaz1947). [414](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) Może ktoś pomylił wiersze.
-
-### Skąd przyjechali?
-
-W 1946 roku w mieście mieszkało 1347 osób. Przed wojną było ich prawie trzy razy tyle. [139](https://pl.wikipedia.org/wiki/Debrzno) [74](https://de.wikipedia.org/wiki/Debrzno) Do parafii trafili dawni robotnicy przymusowi, ludzie wracający z Niemiec, Belgii i Francji, przesiedleńcy ze wschodu i osadnicy z centralnej Polski. Zostało też kilka rodzin miejscowych. Od 21 sierpnia 1945 roku był tu znowu proboszcz, ksiądz Jan Schultz. Na stronie parafii jego nazwisko zapisano „Schulz”. [173](https://czasopisma.uksw.edu.pl/index.php/s/article/download/12376/10695/23338) [195](https://debrzno-salezjanie.pl/historia-dziela/)
-
-Nowe życie urządzano w starych ścianach. W mieszkaniu pastora otwarto ośrodek zdrowia i izbę porodową, a w dawnym domu gminy ewangelickiej kino. [186](https://stowdeb.pl/historia-debrzna/)
+Wykaz z połowy marca podaje w mieście dwa młyny elektryczne, „Edmanna” i Karla Stolza. [413](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) Pierwszy to najpewniej Gottlieb Erdmann z młyna przy Steinborner Straße 2. W książce jest jeszcze Ernst Meiffert z młyna miejskiego. [415](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1363/mode/1up) W wykazie „Majferd Ernst” stoi wiersz niżej, przy wiatraku w [Koczale](https://adamzorib.github.io/koczala/#wykaz1947). [413](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) Może ktoś pomylił wiersze.
 
 ### Akcja „Wisła”
 
@@ -1302,7 +1304,7 @@ Na wieży kościoła wojsko założyło lampy ostrzegawcze, żeby żaden samolot
 
 ### Pięćset lat po królu
 
-W 1961 roku naprawiono mury i wmurowano w nie tablicę. Przypomina, że w 1461 roku zdobył miasto Kazimierz Jagiellończyk. [186](https://stowdeb.pl/historia-debrzna/) Większość mieszkańców miasta żyła tu wtedy najwyżej szesnaście lat.
+W 1961 roku naprawiono mury i wmurowano w nie tablicę. Przypomina, że w 1461 roku zdobył miasto Kazimierz Jagiellończyk. [186](https://stowdeb.pl/historia-debrzna/)
 
 ### Króliki dla Belgii
 
@@ -1310,9 +1312,9 @@ W 1964 roku otwarto w Debrznie ubojnię królików dla całego województwa. 
 
 ### „Dajcie pracę kobietom”
 
-W 1965 roku w Debrznie mieszkało prawie cztery tysiące ludzi. Dziesięć budynków groziło zawaleniem, a mimo to żyło w nich piętnaście rodzin. Miasto prosiło „Demet”, swój jedyny zakład przemysłowy: „dajcie pracę kobietom”. Zakład odpowiadał: damy, jeśli przyznacie nam chociaż kilka mieszkań. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66091)
+W 1959 roku człuchowskie zakłady drzewne otworzyły w Debrznie filię. W 1962 roku powstał z niej zakład „Demet”, który robił metalowe wyroby dla przemysłu elektronicznego. „Przyszliśmy chyba w dziesięciu”, wspominał jeden z pierwszych pracowników. [148](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66291) [149](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66589) Siedemnaście osób skończyło przy pracy szkołę podstawową. [149](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66589)
 
-Zakład był młody. W 1959 roku człuchowskie zakłady drzewne otworzyły w Debrznie filię. W 1962 roku powstał z niej „Demet”, który robił metalowe wyroby dla przemysłu elektronicznego. „Przyszliśmy chyba w dziesięciu”, wspominał jeden z pierwszych pracowników. [148](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66291) [149](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66589) W 1970 roku pracowało tam 240 osób. [150](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Siedemnaście skończyło przy pracy szkołę podstawową. [149](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66589)
+W 1965 roku w Debrznie mieszkało prawie cztery tysiące ludzi. Dziesięć budynków groziło zawaleniem, a mimo to żyło w nich piętnaście rodzin. Miasto prosiło „Demet”, swój jedyny zakład przemysłowy: „dajcie pracę kobietom”. Zakład odpowiadał: damy, jeśli przyznacie nam chociaż kilka mieszkań. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66091) W 1970 roku „Demet” miał 240 pracowników. [150](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 ### Przewodniczący jak ziemniak
 
@@ -1320,7 +1322,7 @@ W 1965 roku opowiadano w Debrznie taki żart. Przewodniczący rady jest jak z
 
 ### Miasto oddaje wsiom ziemię
 
-1 stycznia 1969 roku miasto straciło ponad trzy tysiące hektarów. Jedenaście wsi i osad, między innymi Boboszewo i Strzeszyn, przestało być jego częścią. [157](https://eli.gov.pl/api/acts/DU/1968/331/text/O/D19680331.pdf) Boboszewo leży tam, gdzie był miejski las Babusch, w 1413 roku zwolniony z czynszu w nagrodę za wierność. Z czterech tysięcy hektarów zostało niecałe siedemset. [156](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
+1 stycznia 1969 roku miasto straciło ponad trzy tysiące hektarów. Jedenaście wsi i osad, między innymi Boboszewo i Strzeszyn, przestało być jego częścią. [157](https://eli.gov.pl/api/acts/DU/1968/331/text/O/D19680331.pdf) Boboszewo leży tam, gdzie był miejski las Babusch. Z czterech tysięcy hektarów zostało niecałe siedemset. [156](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
 
 ![Z czterech tysięcy hektarów](assets/rocznik1970.webp)
 
@@ -1328,7 +1330,7 @@ Debrzno w liczbach, 1966–1970. W 1968 roku nagle maleje powierzchnia. [156]
 
 ### Mistrz gospodarności
 
-Za 1970 rok Debrzno wygrało wojewódzki konkurs na najlepiej prowadzone małe miasto. [151](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70798) Dostało sześćset tysięcy złotych. [152](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71011) W mieście było wtedy 3557 ludzi, 678 telewizorów, pięć taksówek i ani jednego mieszkania z gazem z sieci. [156](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) Telewizorów było tu dużo już wcześniej. W 1967 roku gazeta podała, że w 1965 roku Debrzno miało ich najwięcej na tysiąc mieszkańców ze wszystkich miast województwa koszalińskiego. Dlaczego, nie próbowała zgadywać. [422](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66717)
+Za 1970 rok Debrzno wygrało wojewódzki konkurs na najlepiej prowadzone małe miasto. [151](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70798) Dostało sześćset tysięcy złotych. [152](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71011) W mieście było wtedy 3557 ludzi, 678 telewizorów, pięć taksówek i ani jednego mieszkania z gazem z sieci. [156](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) Telewizorów było tu dużo już wcześniej. W 1967 roku gazeta podała, że w 1965 roku Debrzno miało ich najwięcej na tysiąc mieszkańców ze wszystkich miast województwa koszalińskiego. Dlaczego, nie próbowała zgadywać. [421](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66717)
 
 ### Wianek z lipowej dzieży
 
@@ -1338,15 +1340,15 @@ Jej specjalność to ciasto drożdżowe w kształcie wianka, z białym serem i
 
 ### Namiot nad jeziorem
 
-W sierpniu 1971 roku gazeta opisała małżeństwo z Warszawy, które rozbiło na kilka dni namiot nad jeziorem w Debrznie. Ich syn zaprzyjaźnił się z harcerzami z pobliskiej stanicy i nie chciał wyjeżdżać. Rodzice chwalili spokój, bo innych turystów prawie nie było. Nad wodą stały pomosty i skocznia, a w świetlicy można było kupić bułkę albo herbatę. [423](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71142)
+W sierpniu 1971 roku gazeta opisała małżeństwo z Warszawy, które rozbiło na kilka dni namiot nad jeziorem w Debrznie. Ich syn zaprzyjaźnił się z harcerzami z pobliskiej stanicy i nie chciał wyjeżdżać. Rodzice chwalili spokój, bo innych turystów prawie nie było. Nad wodą stały pomosty i skocznia, a w świetlicy można było kupić bułkę albo herbatę. [422](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71142)
 
-Narzekali na jarzyny i owoce. „Piła jest blisko Wałcza. Tam kupowałam jabłka ładniejsze i o kilka złotych tańsze. Dlaczego?”, pytała pani z Warszawy. [423](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71142)
+Narzekali na jarzyny i owoce. „Piła jest blisko Wałcza. Tam kupowałam jabłka ładniejsze i o kilka złotych tańsze. Dlaczego?”, pytała pani z Warszawy. [422](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71142)
 
 ### Firanki spięte agrafkami
 
-W październiku 1973 roku gazeta opisała list z Debrzna o przecenach w sklepach gminnej spółdzielni. Czytelniczka pisała, że sklepy są wtedy zamknięte, a w środku „nasze panie, zatrudnione w biurach” przebierają odzież i „nawet firanki agrafkami spinają”. Do sprzedaży miało trafiać następnego dnia to, co było gorsze i droższe. [424](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73398)
+W październiku 1973 roku gazeta opisała list z Debrzna o przecenach w sklepach gminnej spółdzielni. Czytelniczka pisała, że sklepy są wtedy zamknięte, a w środku „nasze panie, zatrudnione w biurach” przebierają odzież i „nawet firanki agrafkami spinają”. Do sprzedaży miało trafiać następnego dnia to, co było gorsze i droższe. [423](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73398)
 
-Inspekcja handlowa sprawdziła jeden sklep i niczego takiego nie stwierdziła. Znalazła tylko towary bez cen. Gazeta zauważyła, że podczas kontroli trudno zaprosić znajomych i spiąć firanki. Dodała jednak, że ma wiele takich sygnałów i nie chodzi o jeden sklep ani jedno miasto. [424](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73398)
+Inspekcja handlowa sprawdziła jeden sklep i niczego takiego nie stwierdziła. Znalazła tylko towary bez cen. Gazeta zauważyła, że podczas kontroli trudno zaprosić znajomych i spiąć firanki. Dodała jednak, że ma wiele takich sygnałów i nie chodzi o jeden sklep ani jedno miasto. [423](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73398)
 
 ### Osiemset hektarów
 
@@ -1358,13 +1360,13 @@ W piątek 22 marca 1985 roku reporter szukał w Debrznie chleba. W sklepie n
 
 ### Kołowrotki chodzą po domach
 
-W 1984 roku koło gospodyń z Debrzna zaprosiło na jeden dzień gospodynie z Parchowa, jako pierwsze w województwie, jak podała gazeta. Goście obejrzeli Izbę Pamiątek Gospodarskich z krosnami, żarnami, masielnicami i kołowrotkami. „Nasze kołowrotki z izby nie stoją bezczynnie. Jesienią krążą po domach z rąk do rąk”, mówiła przewodnicząca. Wiosną 1985 roku kobiety z Debrzna pojechały z rewizytą do Parchowa. [425](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3513)
+W 1984 roku koło gospodyń z Debrzna zaprosiło na jeden dzień gospodynie z Parchowa, jako pierwsze w województwie, jak podała gazeta. Goście obejrzeli Izbę Pamiątek Gospodarskich z krosnami, żarnami, masielnicami i kołowrotkami. „Nasze kołowrotki z izby nie stoją bezczynnie. Jesienią krążą po domach z rąk do rąk”, mówiła przewodnicząca. Wiosną 1985 roku kobiety z Debrzna pojechały z rewizytą do Parchowa. [424](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3513)
 
-Na początku 1985 roku z pomysłu koła powstał też zespół, w którym kobiety śpiewały i grały. W kwietniu ćwiczył do pierwszego występu, ale nie miał jeszcze nazwy. Gazeta prosiła czytelników o propozycje. [426](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3356)
+Na początku 1985 roku z pomysłu koła powstał też zespół, w którym kobiety śpiewały i grały. W kwietniu ćwiczył do pierwszego występu, ale nie miał jeszcze nazwy. Gazeta prosiła czytelników o propozycje. [425](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3356)
 
 ### Dwa kina
 
-W 1986 roku w Debrznie działały dwa kina, „Klubowe” i „Pionier”. [194](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3568) Większy Człuchów nie miał wtedy ani jednego stałego. Gazeta stawiała mu za wzór Debrzno i Czarne. [185](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3470) W 1970 roku, gdy miasto miało 3557 mieszkańców, kina miały tu 37 i pół tysiąca widzów. To ponad dziesięć wizyt na osobę. [156](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) Kiedy oba kina zamknięto, nie wiemy. Około 2000 roku nie było już ani jednego. [186](https://stowdeb.pl/historia-debrzna/) Nowe, małe kino urządzono w 2018 roku. [178](http://rewitalizacja.debrzno.pl/)
+W 1986 roku w Debrznie działały dwa kina, „Klubowe” i „Pionier”. [194](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3568) Większy Człuchów nie miał wtedy ani jednego stałego. Gazeta stawiała mu za wzór Debrzno i Czarne. [185](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3470) W 1970 roku kina miały tu 37 i pół tysiąca widzów. To ponad dziesięć wizyt na osobę. [156](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) Kiedy oba kina zamknięto, nie wiemy. Około 2000 roku nie było już ani jednego. [186](https://stowdeb.pl/historia-debrzna/) Nowe, małe kino urządzono w 2018 roku. [178](http://rewitalizacja.debrzno.pl/)
 
 ### Oczyszczalnia w dwóch województwach
 
@@ -1382,19 +1384,19 @@ Na pożegnaniu opowiadano legendę. Miejsce na lotnisko wybrała podobno córka 
 
 Miejska biblioteka dostała po żołnierzach dwadzieścia dwa tysiące książek. [184](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67378) W 2009 roku część lotniska kupiono pod ośrodek rajdowy. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468) W 2010 roku ścigało się tam pięćdziesiąt pięć załóg. [193](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82659) Zapowiadano tory i hotele, ale o gotowym ośrodku nic nie znaleźliśmy. W 2025 roku sąsiednia gmina Lipka uchwaliła plan dla tego terenu. [192](https://mpzp24.pl/miejscowe-plany-zagospodarowania-przestrzennego/wielkopolskie/pow-zlotowski/gm-lipka/52476-mpzp-debrzno-teren-po-bylej-jednostce-wojskowej-xiii9925)
 
-### Dwanaście milionów i dwanaście milionów
+### Przyjaźń z Weinbach
 
 Od 1992 roku Debrzno przyjaźni się z niemieckim Weinbach. Zaczął to mieszkaniec tamtej gminy, który pochodził z Uniechowa. [74](https://de.wikipedia.org/wiki/Debrzno) [164](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67440) W 2003 roku reporter, który pojechał tam z delegacją z Debrzna, porównał budżety obu gmin. Oba wynosiły dwanaście milionów. Tylko że jeden w euro, a drugi w złotych. [165](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74545)
 
 ### Rzeczka
 
-W 1352 roku rzeczka przy mieście nazywała się Dobernicz. [1](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10102_300.167990010/page/n13) Dziś to Debrzynka. W 2000 roku miejscowe stowarzyszenie dostało piętnaście tysięcy złotych na urządzenie jej doliny. Miały powstać szlaki, ławki i wiaty. [160](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59876) Z Austrii przyjechał młyn, w którym zboże mielą kamienie. [161](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67384) W 2005 roku stowarzyszenie dostało pierwszą nagrodę w Polsce za „zielone biuro”. [169](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81966)
+Rzeczka, którą w XIV wieku nazywano Dobernicz, to dziś Debrzynka. W 2000 roku miejscowe stowarzyszenie dostało piętnaście tysięcy złotych na urządzenie jej doliny. Miały powstać szlaki, ławki i wiaty. [160](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59876) Z Austrii przyjechał młyn, w którym zboże mielą kamienie. [161](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67384) W 2005 roku stowarzyszenie dostało pierwszą nagrodę w Polsce za „zielone biuro”. [169](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81966)
 
 ### Wygrywa ten, kto jedzie wolniej
 
-W sierpniu 2000 roku na pierwszy zlot motocykli nad jezioro Żuczek przyjechało stu sześćdziesięciu miłośników takich maszyn. Był tam też konkurs wolnej jazdy. [427](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59876) Wygrywa w nim ten, kto jedzie wolniej. Rok później w finale stara polska WFM pokonała japońską yamahę. Potem kierowcy zamienili się motocyklami i WFM znowu była lepsza. [428](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67604)
+W sierpniu 2000 roku na pierwszy zlot motocykli nad jezioro Żuczek przyjechało stu sześćdziesięciu miłośników takich maszyn. Był tam też konkurs wolnej jazdy. [426](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59876) Wygrywa w nim ten, kto jedzie wolniej. Rok później w finale stara polska WFM pokonała japońską yamahę. Potem kierowcy zamienili się motocyklami i WFM znowu była lepsza. [427](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67604)
 
-W 2009 roku na dziesiąty zlot przyjechało około tysiąca stu motocykli i na kilkadziesiąt minut zablokowały ulice w środku miasta. Organizatorzy przyznali, że więcej ludzi nad jeziorem się nie zmieści. [429](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82451)
+W 2009 roku na dziesiąty zlot przyjechało około tysiąca stu motocykli i na kilkadziesiąt minut zablokowały ulice w środku miasta. Organizatorzy przyznali, że więcej ludzi nad jeziorem się nie zmieści. [428](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82451)
 
 ### Tysiąc osób na jednym zdjęciu
 
@@ -1410,9 +1412,9 @@ Na Wielkanoc 2006 roku na wieży kościoła zagrały nowe zegary. Jeden podarow
 
 ### Dwie tarcze
 
-Na początku 2007 roku znawcy wojska mówili, że dawne lotnisko pod Debrznem najlepiej nadaje się na bazę amerykańskich rakiet, część tarczy antyrakietowej. Kilka miesięcy wcześniej Amerykanie prowadzili tam badania geologiczne. Burmistrz liczył na pracę i ruch w sklepach. Większość mieszkańców, którzy rozmawiali z telewizją TVN24, też widziała więcej zysków niż strat. [431](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82039) Przez kilka miesięcy przyjeżdżały tu ekipy telewizyjne z całego świata. [433](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82276) W czerwcu reporter nie znalazł już w Debrznie i okolicy ani jednego zwolennika tego planu, a ochroniarz z lotniska w bazę nie wierzył. „Fabryk to miało tu powstać już chyba z pięć”, powiedział. [432](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82057) Pod koniec roku gazeta podała, że baza ma stanąć w Redzikowie koło Słupska. [433](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82276)
+Na początku 2007 roku znawcy wojska mówili, że dawne lotnisko pod Debrznem najlepiej nadaje się na bazę amerykańskich rakiet, część tarczy antyrakietowej. Kilka miesięcy wcześniej Amerykanie prowadzili tam badania geologiczne. Burmistrz liczył na pracę i ruch w sklepach. Większość mieszkańców, którzy rozmawiali z telewizją TVN24, też widziała więcej zysków niż strat. [430](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82039) Przez kilka miesięcy przyjeżdżały tu ekipy telewizyjne z całego świata. [432](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82276) W czerwcu reporter nie znalazł już w Debrznie i okolicy ani jednego zwolennika tego planu, a ochroniarz z lotniska w bazę nie wierzył. „Fabryk to miało tu powstać już chyba z pięć”, powiedział. [431](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82057) Pod koniec roku gazeta podała, że baza ma stanąć w Redzikowie koło Słupska. [432](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82276)
 
-Gazeta przypomniała, że jedna „Tarcza” już tu była. Tak nazwano ćwiczenia wojsk Układu Warszawskiego w 1976 roku. W jednostce pod miastem byli wtedy żołnierze z Czechosłowacji i NRD. Miejscowy zbieracz znaczków miał po nich chustę z emblematami i kartę, którą poczta wojskowa ostemplowała we wrześniu 1976 roku. [430](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82041)
+Gazeta przypomniała, że jedna „Tarcza” już tu była. Tak nazwano ćwiczenia wojsk Układu Warszawskiego w 1976 roku. W jednostce pod miastem byli wtedy żołnierze z Czechosłowacji i NRD. Miejscowy zbieracz znaczków miał po nich chustę z emblematami i kartę, którą poczta wojskowa ostemplowała we wrześniu 1976 roku. [429](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82041)
 
 ### Baszta Czarownic
 
@@ -1456,7 +1458,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1446** — Z 90 parceli zajętych jest 46. [8](https://doi.org/10.15762/ZH.2017.38)
 
-**19 VII 1460** — Król zapisuje miasto w zastaw Włodkowi, kasztelanowi z Nakła. [366](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=437)
+**19 VII 1460** — Król zapisuje miasto w zastaw Włodkowi, kasztelanowi z Nakła. [365](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=437)
 
 **1 IX 1461** — Po ośmiu dniach oblężenia miasto poddaje się królowi. [12](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=596)
 
@@ -1480,7 +1482,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **3 VII 1651** — Rada przychyla się do prośby sukienników o folusz. [18](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=3)
 
-**1655** — Szwedzki generał Horn zajmuje miasto. [368](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=567)
+**1655** — Szwedzki generał Horn zajmuje miasto. [367](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=567)
 
 **31 X 1658** — Zamek w Człuchowie o procesie Gertrudy Mettags. [18](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=3)
 
@@ -1512,7 +1514,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XI 1809** — Śmierć Dorothei Blankenfeld pod Augsburgiem. [123](https://www.digitale-sammlungen.de/de/view/bsb10396391?page=146)
 
-**17/18 I 1813** — Pruski batalion nocuje w mieście po spotkaniu z Kozakami. [386](https://www.digitale-sammlungen.de/de/view/bsb10595465?page=9)
+**17/18 I 1813** — Pruski batalion nocuje w mieście po spotkaniu z Kozakami. [385](https://www.digitale-sammlungen.de/de/view/bsb10595465?page=9)
 
 **9 I 1815** — Batalion Landwehry dostaje medale za wojnę z Napoleonem. [310](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5YYU6AYJWHZIWHGSPQRLTXYBYTNIIORZ?issuepage=9)
 
@@ -1530,13 +1532,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 X 1864** — Seminarium nauczycielskie. [97](https://www.digitale-sammlungen.de/de/view/bsb10014936?page=229)
 
-**9 XII 1864** — Zapowiedziana licytacja około 500 dębów z lasu Babusch. [371](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q3F7TGRK2TITCQSNRMLBIKIGU6EVNKTW?issuepage=11)
+**9 XII 1864** — Zapowiedziana licytacja około 500 dębów z lasu Babusch. [370](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q3F7TGRK2TITCQSNRMLBIKIGU6EVNKTW?issuepage=11)
 
 **1 X 1872** — Miasto otwiera własną szkołę. [70](https://archive.org/details/kpbc.umk.pl.1786_Konigliches_Progymnasium_zu_1914_001_237042)
 
 **11 III 1873** — Gmina żydowska odpowiada w gazecie członkowi magistratu. [320](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YYN6DTRD3KNXZNDFWX5C63B4ACSHFHIO?issuepage=7)
 
-**1 VII 1876** — Georg Seeliger zostaje dyrektorem seminarium. [410](https://archive.org/details/pbc.gda.pl.Od_17240_8_1914/page/n21)
+**1 VII 1876** — Georg Seeliger zostaje dyrektorem seminarium. [409](https://archive.org/details/pbc.gda.pl.Od_17240_8_1914/page/n21)
 
 **IV 1885** — Pożar seminarium. [43](https://www.digitale-sammlungen.de/de/view/bsb11463860?page=136)
 
@@ -1550,13 +1552,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **koniec 1890** — Właściciel ziemski próbuje wskoczyć koniem na stół bilardowy. [235](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_010_245421/page/n4)
 
-**23 I 1891** — Śnieg utrudnia dojazd. Jajka drogie jak nigdy. [245](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_021_245432/page/n1)
-
-**12 II 1891** — Kupiec Burchardt skarży się na kierownika pociągu i staje przed sądem. [244](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_182_245752/page/n2)
-
 **24 IV 1891** — Władze zamykają stary kościół katolicki. [246](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_097_245541/page/n2)
-
-**V 1891** — Cieśla Salchau jest ławnikiem w sądzie do spraw rent. [351](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7)
 
 **IX 1891** — Dwa bataliony w mieście. Wypadek z karabinem. [243](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_214_245786/page/n1)
 
@@ -1572,7 +1568,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **III 1896** — Sąd wzywa wyrobnika Hinza w sprawie milionowego spadku. [294](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_066_257570/page/n1)
 
-**17 VII 1897** — Na ten dzień zapowiedziano poświęcenie nowego kościoła katolickiego. [383](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_166_264651/page/n1)
+**17 VII 1897** — Na ten dzień zapowiedziano poświęcenie nowego kościoła katolickiego. [382](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_166_264651/page/n1)
 
 **ok. 1898** — Władze nie pozwalają rozebrać murów. [57](https://www.digitale-sammlungen.de/de/view/bsb12021498?page=346)
 
@@ -1581,8 +1577,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **31 VIII 1898** — Towarzystwo rowerzystów ma piętnastu członków. [240](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_205_259263/page/n1)
 
 **30 IX 1898** — Gazeta: z Debrzna można już zadzwonić do Człuchowa i Białego Boru. [282](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
-
-**X 1898** — Kupcy postanawiają nie dawać prezentów. [237](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_242_259303/page/n1)
 
 **4 VII 1899** — Rada zamawia oświetlenie gazem. [247](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_157_259402/page/n4)
 
@@ -1596,17 +1590,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IV 1900** — Autor planu parku prostuje, że nie jest dyrektorem. [253](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_087_260186/page/n4)
 
-**22 IV 1900** — Tłum wybija okna w domach Żydów. [387](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_096_260195/page/n1)
+**22 IV 1900** — Tłum wybija okna w domach Żydów. [386](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_096_260195/page/n1)
 
 **V 1900** — Parafia ewangelicka postanawia kupić nowe dzwony. [254](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_117_260224/page/n8)
 
 **11/12 VI 1900** — W nocy ktoś wybija szyby w synagodze. [49](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_136_260243)
 
-**VI 1900** — Gazeta: także minister nie pozwala rozebrać muru. [385](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XSW5CPFPWP4SQSYNG7YLSUZEA22AD7V4?issuepage=3)
+**VI 1900** — Gazeta: także minister nie pozwala rozebrać muru. [384](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XSW5CPFPWP4SQSYNG7YLSUZEA22AD7V4?issuepage=3)
 
-**VII 1900** — Jarmark odwołany ze strachu przed rozruchami. [391](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UTXJYT5LC7ZCXXBU26U5WIOJFDVBZYGK?issuepage=1)
+**VII 1900** — Jarmark odwołany ze strachu przed rozruchami. [390](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UTXJYT5LC7ZCXXBU26U5WIOJFDVBZYGK?issuepage=1)
 
-**VII 1900** — Holznaglowie są małżeństwem od sześćdziesięciu lat. [393](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_160_260836/page/n2)
+**VII 1900** — Holznaglowie są małżeństwem od sześćdziesięciu lat. [392](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_160_260836/page/n2)
 
 **17 IX 1900** — Manewry pod miastem, szkoły mają wolne. [250](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_220_260897/page/n4)
 
@@ -1614,27 +1608,25 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1902** — Gazeta opisuje karę dla ucznia, który poszedł na nabożeństwo. [322](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7WU5E6B2PIX7Q2DMLXAT3KFG2SQYMCXY?issuepage=15)
 
-**XII 1902** — Nowe pensje nauczycieli i plan szkoły poza miastem. [407](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_299_164282/page/n4)
+**XII 1902** — Nowe pensje nauczycieli i plan szkoły poza miastem. [406](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_299_164282/page/n4)
 
-**II 1903** — Dyfteryt. Seminarzystów wysłano do domów. [356](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_048_164141/page/n1)
+**II 1903** — Dyfteryt. Seminarzystów wysłano do domów. [355](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_048_164141/page/n1)
 
 **II 1903** — Minister pozwala żydowskim uczniom opuszczać lekcje w święta. [324](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N4SYEHAZAMPHNLIQXLIQR5YP36W3GTCB?issuepage=2)
 
-**27 XI 1905** — Sąd wpisuje do rejestru cegielnię parową w Babuschu. [377](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CFROAM7G265HBPM5Y4LARLZZ5LZGZDFK?issuepage=31)
+**27 XI 1905** — Sąd wpisuje do rejestru cegielnię parową w Babuschu. [376](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CFROAM7G265HBPM5Y4LARLZZ5LZGZDFK?issuepage=31)
 
 **V 1906** — Radni uchwalają budowę preparandy. [222](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592159/page/n1)
 
 **X 1906** — Radni chcą dać grunt pod kolej. [223](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592420/page/n1)
 
-**7 IX 1907** — Sąd wpisuje spółkę, która ma budować maszyny. [395](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E6FV2P2IHM2B5ASKPGB2JBYKJ3NUNNZO?issuepage=16)
+**7 IX 1907** — Sąd wpisuje spółkę, która ma budować maszyny. [394](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E6FV2P2IHM2B5ASKPGB2JBYKJ3NUNNZO?issuepage=16)
 
 **XII 1909** — Miasto planuje kolej elektryczną do Lipki. [297](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_002_165027/page/n4)
 
 **VII 1910** — Cyrkowcy biją się z publicznością. [298](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_166_165293/page/n5)
 
 **IX 1910** — Aresztowanie policjanta Jeschkego. Burmistrz Berndt zostaje na razie odsunięty. [299](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_210_165337/page/n1) [301](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_227_165358/page/n5)
-
-**XI 1910** — Na polu kwitnie mak, choć spadł już śnieg. [304](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_276_165424/page/n4)
 
 **IV 1911** — Gazeta drukuje nowy przepis z Debrzna: młodsi niż szesnaście lat nie mogą palić na ulicach. [284](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_087_166183/page/n1)
 
@@ -1648,11 +1640,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **28 IX 1911** — Pożar przy Poststraße. Handlarz Westphal, który tam mieszka, jest wtedy z żoną na jarmarku. [288](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_230_166386/page/n5)
 
-**X 1911** — Kornik niszczy lasy koło miasta. [289](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_255_166411/page/n4)
-
 **XII 1911** — Radni chcą dać 170 000 marek na kolej do Lipki. [290](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_293_166455/page/n4)
-
-**XII 1911** — Gazeta opowiada, jak w Debrznie kury upiły się winem. [291](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_285_166447/page/n8)
 
 **6 II 1912** — Sąd w Berlinie potwierdza zwolnienie burmistrza Berndta. [256](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_035_166520/page/n8)
 
@@ -1672,13 +1660,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2–3 VIII 1913** — Miasto świętuje sześćsetlecie. [264](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_182_168428/page/n5)
 
-**I 1914** — Gazeta podaje, że Fengler sprzedał Babusch za 360 000 marek. [379](https://www.deutsche-digitale-bibliothek.de/newspaper/item/246BNXZO5MCFJPKPQB4C4JU24Q6UZKFA?issuepage=13)
+**I 1914** — Gazeta podaje, że Fengler sprzedał Babusch za 360 000 marek. [378](https://www.deutsche-digitale-bibliothek.de/newspaper/item/246BNXZO5MCFJPKPQB4C4JU24Q6UZKFA?issuepage=13)
 
 **I 1914** — Umiera lotnik Remus, syn dawnego piekarza z rynku. [273](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_008_168560/page/n4)
 
 **V 1914** — Plotka o ucieczce handlarza bydła. Hodowcy szukają swoich pieniędzy. [274](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_122_168671/page/n1)
 
-**4 VI 1914** — Sąd wykreśla firmę „Max Joseph”. [396](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FDCHTVQ2F3DHLUL3APPFCILJFYONNQII?issuepage=28)
+**4 VI 1914** — Sąd wykreśla firmę „Max Joseph”. [395](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FDCHTVQ2F3DHLUL3APPFCILJFYONNQII?issuepage=28)
 
 **1 X 1914** — Seminarium ma 50 lat. Przez wojnę święta nie ma. [275](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_251_168810/page/n5)
 
@@ -1688,31 +1676,31 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **II 1915** — Wypalają się trzy domy przy rynku. [281](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_048_168923/page/n1)
 
-**5 I 1916** — Pięćdziesiąt lat pracy pastora Barkowskiego. [418](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_006_169485/page/n5)
+**5 I 1916** — Pięćdziesiąt lat pracy pastora Barkowskiego. [417](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_006_169485/page/n5)
 
-**22 IV 1916** — Płoną domy Picha i Hensla. [420](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_100_169735/page/n1)
+**22 IV 1916** — Płoną domy Picha i Hensla. [419](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_100_169735/page/n1)
 
-**2 VII 1916** — Złote wesele Barkowskich. [419](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_155_169790/page/n6)
+**2 VII 1916** — Złote wesele Barkowskich. [418](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_155_169790/page/n6)
 
-**28 VII 1916** — Krawcy zakładają spółdzielnię. [397](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PJEGRZBXH4JRF36JAX5XTPM5EYMUDRGR?issuepage=13)
+**28 VII 1916** — Krawcy zakładają spółdzielnię. [396](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PJEGRZBXH4JRF36JAX5XTPM5EYMUDRGR?issuepage=13)
 
-**9 I 1917** — Erich Berndt, dawny właściciel Wolfsgrube, dostaje rok więzienia za handel zajętym zbożem. [435](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_096_170070/page/n5)
+**9 I 1917** — Erich Berndt, dawny właściciel Wolfsgrube, dostaje rok więzienia za handel zajętym zbożem. [434](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_096_170070/page/n5)
 
-**XII 1917** — Gazeta podaje, że aptekę Pod Orłem kupił Karl Strecke z Kłodzka. [436](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_300_170293/page/n1)
+**XII 1917** — Gazeta podaje, że aptekę Pod Orłem kupił Karl Strecke z Kłodzka. [435](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_300_170293/page/n1)
 
 **V–VI 1919** — Projekt pokoju oddaje miasto Polsce, traktat zostawia je Niemcom. [104](https://www.digitale-sammlungen.de/de/view/bsb00042820?page=162)
 
 **18 X 1919** — W Toruniu rozbierają pomnik cesarza. Ma trafić do Debrzna. [325](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NS43NV4A736IG5MVUWOJ6A6QT3WSVKSS?issuepage=7)
 
-**VIII 1921** — Spółdzielnia handlowa z Człuchowa ma oddział w Debrznie. [399](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CPXG5HXVDMBG4TO5SOYF6Y4ON6PF5G26?issuepage=17)
+**VIII 1921** — Spółdzielnia handlowa z Człuchowa ma oddział w Debrznie. [398](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CPXG5HXVDMBG4TO5SOYF6Y4ON6PF5G26?issuepage=17)
 
 **1924** — Koniec seminarium. [75](https://www.schlochau.de/kreis-schlochau/staedte/pr-friedland)
 
 **12 IV 1925** — Kupiec Hirschfeld i jego syn giną w wypadku pod Człuchowem. [327](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EE4MVHZCD7EJHRGSKDMMGX4YOSP5RAMB?issuepage=6)
 
-**2 IX 1926** — Upadłość spółdzielni handlowej z Człuchowa. [402](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRCHNKO3YBHJE6UVKXXZPLMYBG35BXSE?issuepage=17)
+**V 1925** — Płonie hotel „Preußischer Hof”. [334](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VMN3FBF2HT6O7GXKNB2LXU6R5EIVQ5RG?issuepage=3)
 
-**21 XI 1929** — Upadłość z powodu niezapłaconych kapci. [403](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HXSLQFGQF4RJEQXSCJRLQ5EA52G3RR27?issuepage=28)
+**2 IX 1926** — Upadłość spółdzielni handlowej z Człuchowa. [401](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRCHNKO3YBHJE6UVKXXZPLMYBG35BXSE?issuepage=17)
 
 **1930** — Rząd podaje parlamentowi koszt kolei. [105](https://www.digitale-sammlungen.de/de/view/bsb00000126?page=954) Linia nie powstanie. [75](https://www.schlochau.de/kreis-schlochau/staedte/pr-friedland)
 
@@ -1722,19 +1710,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **25/26 VIII 1939** — W nocy odwołano atak na Polskę. Część wojska trzeba było zawrócić. [125](https://archive.org/details/heinz-guderian-erinnerungen-eines-soldaten-1960)
 
-**13 II 1940** — Ze Szczecina pod Lublin wywieziono Valerię Borchardt, dawną mieszkankę Debrzna. [359](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html)
+**13 II 1940** — Ze Szczecina pod Lublin wywieziono Valerię Borchardt, dawną mieszkankę Debrzna. [358](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html)
 
-**21 II 1940** — W Pile zebrano Żydów z całej rejencji. Dla Debrzna jedno opracowanie podaje marzec. [358](https://www.statistik-des-holocaust.de/list_ger_brb_schneidemuehl.html) [77](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen)
+**21 II 1940** — W Pile zebrano Żydów z całej rejencji. Dla Debrzna jedno opracowanie podaje marzec. [357](https://www.statistik-des-holocaust.de/list_ger_brb_schneidemuehl.html) [77](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen)
 
-**20 XI 1941** — Valeria Borchardt umiera w getcie w Głusku. [359](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html)
+**20 XI 1941** — Valeria Borchardt umiera w getcie w Głusku. [358](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html)
 
-**17 X 1942** — W getcie w Terezinie umiera Sara Borchardt, urodzona w Debrznie. [353](https://www.holocaust.cz/en/database-of-victims/victim/6916-sara-borchardt/)
+**17 X 1942** — W getcie w Terezinie umiera Sara Borchardt, urodzona w Debrznie. [352](https://www.holocaust.cz/en/database-of-victims/victim/6916-sara-borchardt/)
 
-**6 III 1943** — Do Auschwitz wywieziono Ericha Grossa, kupca z Debrzna. [360](https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/stolpersteine/artikel.179613.php)
+**6 III 1943** — Do Auschwitz wywieziono Ericha Grossa, kupca z Debrzna. [359](https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/stolpersteine/artikel.179613.php)
 
-**29–31 I 1945** — Radzieckie wojsko wchodzi do miasta. 31 stycznia wracają Niemcy. [413](https://archive.org/details/courage_202505) [74](https://de.wikipedia.org/wiki/Debrzno)
+**29–31 I 1945** — Radzieckie wojsko wchodzi do miasta. 31 stycznia wracają Niemcy. [412](https://archive.org/details/courage_202505) [74](https://de.wikipedia.org/wiki/Debrzno)
 
-**13 II 1945** — Kazano opuścić miasto. [413](https://archive.org/details/courage_202505)
+**13 II 1945** — Kazano opuścić miasto. [412](https://archive.org/details/courage_202505)
 
 **24 II 1945** — Radzieckie natarcie. Miasto zajęto tego dnia albo wkrótce potem. [72](http://militera.lib.ru/h/zavialov_kalyadin/04.html) [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3440) [120](https://archive.org/details/sim_stars-and-stripes_1945-02-27_1_196)
 
@@ -1744,7 +1732,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **12 XI 1946** — Rozporządzenie o nazwie Debrzno, ogłoszone w grudniu. [145](https://monitorpolski.gov.pl/M1946143000001.pdf#page=6)
 
-**III 1947** — Młyny, mleczarnia i warsztaty na wykazach przedsiębiorstw, które przejmuje państwo. [414](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) [415](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up)
+**III 1947** — Młyny, mleczarnia i warsztaty na wykazach przedsiębiorstw, które przejmuje państwo. [413](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) [414](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up)
+
+**IX 1947** — W mieście zapisano trzynaście rodzin ukraińskich, przesiedlonych w akcji „Wisła”. [158](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
+**1952** — Parafię obejmują salezjanie. [162](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67386)
 
 **1952–1954** — Budowa lotniska. [137](https://dlapilota.pl/wiadomosci/dlapilota/lotniska-ga-warte-odwiedzenia-debrzno)
 
@@ -1754,23 +1746,25 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1970** — Pierwsze miejsce wśród małych miast województwa. [151](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70798)
 
-**24 VIII 1971** — W gazecie rozmowa z rodziną, która rozbiła namiot nad jeziorem. [423](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71142)
+**24 VIII 1971** — W gazecie rozmowa z rodziną, która rozbiła namiot nad jeziorem. [422](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71142)
 
-**19 X 1973** — Gazeta opisuje list o przecenach w sklepach. Kontrola nie potwierdziła zarzutów. [424](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73398)
+**19 X 1973** — Gazeta opisuje list o przecenach w sklepach. Kontrola nie potwierdziła zarzutów. [423](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73398)
 
-**IX 1976** — Na lotnisku wojska Układu Warszawskiego, ćwiczenia „Tarcza 76”. [430](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82041)
+**IX 1976** — Na lotnisku wojska Układu Warszawskiego, ćwiczenia „Tarcza 76”. [429](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82041)
 
-**1984** — Koło gospodyń zaprasza gospodynie z Parchowa. [425](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3513)
+**1984** — Koło gospodyń zaprasza gospodynie z Parchowa. [424](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3513)
 
 **31 I 1989** — Koniec pułku lotniczego. [138](https://pl.wikipedia.org/wiki/11_Pu%C5%82k_Lotnictwa_My%C5%9Bliwskiego_OPL)
 
-**VIII 2000** — Pierwszy zlot motocykli nad jeziorem Żuczek. [427](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59876)
+**VIII 2000** — Pierwszy zlot motocykli nad jeziorem Żuczek. [426](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59876)
 
 **28 VI 2002** — Zamknięto bramy jednostki. [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67403)
 
+**XII 2003** — Upada zakład „Demet”. [167](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78237) [168](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81766)
+
 **Wielkanoc 2006** — Nowe zegary na wieży kościoła. [172](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81579)
 
-**9 II 2007** — Gazeta: lotnisko pod Debrznem wśród miejsc na bazę amerykańskich rakiet. [431](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82039)
+**9 II 2007** — Gazeta: lotnisko pod Debrznem wśród miejsc na bazę amerykańskich rakiet. [430](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82039)
 
 **28 VI 2014** — Otwarcie odnowionej Baszty Czarownic. [189](https://stowdeb.pl/otwarcie/)
 
@@ -1895,7 +1889,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Friedrich Nitz** — murarz, potem szkolny woźny
 
-**Barkowski** — pastor
+**Barkowski** — pastor, superintendent
 
 **Reinhold Nickse** — inżynier w Brazylii, urodzony w Debrznie w 1846 roku
 
@@ -1929,7 +1923,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Lütkehaus** — nauczyciel szkoły średniej, 1927 rok
 
-**Stangneth** — burmistrz w kalendarzach na lata 1927–1932
+**Stangneth** — burmistrz w kalendarzach na lata 1928–1932
 
 **Heinrich Will** — pierwszy pastor, powołany w 1919 roku
 
@@ -1947,7 +1941,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Paweł Hundrieser** — proboszcz, zastrzelony w 1945 roku
 
-**Leon Redner** — biskup z Pelplina, poświęcił kościół w 1897 roku
+**Leon Redner** — biskup z Pelplina, w lipcu 1897 roku miał poświęcić kościół
 
 **Marta Urbańska** — burmistrz od 2024 roku
 
@@ -1981,7 +1975,7 @@ W 1340 roku miała już wolny targ, ale miasta tam nie założono. [1](https:/
 
 ### Boboszewo (Babusch)
 
-Las miejski. W 1413 roku wielki mistrz zwolnił miasto z czynszu za ten las, w nagrodę za wierność. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W XIX wieku powstał tu majątek z cegielnią. [374](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XE3Y65MAT6F4DQVPYXM767F354OCEWOO?issuepage=9) [375](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A6GV7WA4UYRDFEKHQKGSHOWGJ2WCMVNV?issuepage=9)
+Las miejski. W 1413 roku wielki mistrz zwolnił miasto z czynszu za ten las, w nagrodę za wierność. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W XIX wieku powstał tu majątek z cegielnią. [373](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XE3Y65MAT6F4DQVPYXM767F354OCEWOO?issuepage=9) [374](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A6GV7WA4UYRDFEKHQKGSHOWGJ2WCMVNV?issuepage=9)
 
 ### Myśligoszcz (Marienfelde)
 
@@ -2039,7 +2033,7 @@ Am 11. September 1697 brannte die Stadt bis auf drei Häuser ab. [18](https://ww
 
 Einwohner: 2981 im Jahr 1867, 3865 im Jahr 1910. [33](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) [37](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Seit 1946 heißt die Stadt Debrzno. [145](https://monitorpolski.gov.pl/M1946143000001.pdf#page=6)
 
-Über die Flucht der Einwohner 1945 und die 1940 verschleppten Juden wissen wir fast nichts. Aus der Stadt kennen wir nur das Tagebuch einer durchziehenden Frau, Anita M. [413](https://archive.org/details/courage_202505) Berichte, Fotos und Briefe sind willkommen.
+Über die Flucht der Einwohner 1945 und die 1940 verschleppten Juden wissen wir fast nichts. Aus der Stadt kennen wir nur das Tagebuch einer durchziehenden Frau, Anita M. [412](https://archive.org/details/courage_202505) Berichte, Fotos und Briefe sind willkommen.
 
 ## Źródła i opracowania
 
@@ -2775,7 +2769,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Wiadomość z Debrzna z 11 września: koncerty, manewry i wypadek z karabinem — Odczyt ze skanu · XII 2026
 
 244. [„Der Gesellige”, Grudziądz, nr 182, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_182_245752/page/n2) · DE  
-   Sprawozdanie z sądu: kupiec Burchardt i konduktor — Odczyt ze skanu · XII 2026
+   Sprawozdanie z sądu: kupiec Burchardt i kierownik pociągu — Odczyt ze skanu · XII 2026
 
 245. [„Der Gesellige”, Grudziądz, nr 21, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_021_245432/page/n1) · DE  
    Wiadomość z Debrzna z 23 stycznia: koncert i ceny jajek — Odczyt ze skanu · XII 2026
@@ -3095,262 +3089,259 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 350. [Reichs-Post-Reuter, Altona, 28 VII 1767](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WJZXT7M7ZNKC3J5J2A42SNJGVSL4P4NG?issuepage=2) · DE  
    akt mniejszych miast Prus, dokończenie i spis pieczęci — Odczyt ze skanu · XII 2026
 
-351. [Deutscher Reichsanzeiger, 12 V 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) · DE  
-   S. 7: ławnicy sądu do spraw rent w Człuchowie, wśród nich cieśla Johann Salchau z Debrzna. — Odczyt ze skanu · XII 2026
-
-352. [Deutscher Reichsanzeiger, 21 X 1942](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5ZUICO6BE7L6J4L5DPIJ4UIBYMER3HXN?issuepage=1) · DE  
+351. [Deutscher Reichsanzeiger, 21 X 1942](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5ZUICO6BE7L6J4L5DPIJ4UIBYMER3HXN?issuepage=1) · DE  
    S. 1–2: lista 82 Żydów, którym państwo zabiera majątek. Nr 25: Sara Borchardt, ur. 19 I 1863 w Debrznie. — Odczyt ze skanu · XII 2026
 
-353. [Holocaust.cz, baza ofiar, Sara Borchardt](https://www.holocaust.cz/en/database-of-victims/victim/6916-sara-borchardt/) · EN  
+352. [Holocaust.cz, baza ofiar, Sara Borchardt](https://www.holocaust.cz/en/database-of-victims/victim/6916-sara-borchardt/) · EN  
    ur. 19 I 1863, transport z Berlina do Terezina, zm. 17 X 1942; zachował się akt zgonu — Strona internetowa · XII 2026
 
-354. [Uniwersytet w Poczdamie, Żydzi w Beeskow](https://www.uni-potsdam.de/de/juedische-friedhoefe/beeskow/geschichte-der-gemeinde) · DE  
+353. [Uniwersytet w Poczdamie, Żydzi w Beeskow](https://www.uni-potsdam.de/de/juedische-friedhoefe/beeskow/geschichte-der-gemeinde) · DE  
    „żydowski dom pracy” w Radinkendorf, w którym gestapo od kwietnia 1940 roku przetrzymywało wypędzonych Żydów — Strona internetowa · XII 2026
 
-355. [„Die Presse”, Toruń, nr 45, 22 II 1903](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_045_164136/page/n1) · DE  
+354. [„Die Presse”, Toruń, nr 45, 22 II 1903](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_045_164136/page/n1) · DE  
    Wiadomość z Debrzna z 19 lutego: chorzy seminarzyści, zamknięta szkoła ćwiczeń — Odczyt ze skanu · XII 2026
 
-356. [„Die Presse”, Toruń, nr 48, 26 II 1903](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_048_164141/page/n1) · DE  
+355. [„Die Presse”, Toruń, nr 48, 26 II 1903](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_048_164141/page/n1) · DE  
    Wiadomość z Debrzna z 22 lutego: zamknięte seminarium — Odczyt ze skanu · XII 2026
 
-357. [„Die Presse”, Toruń, nr 135, 12 VI 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_135_163707/page/n4) · DE  
+356. [„Die Presse”, Toruń, nr 135, 12 VI 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_135_163707/page/n4) · DE  
    Wiadomość z 8 czerwca: pieniądze ministra i miasta na mur — Odczyt ze skanu · XII 2026
 
-358. [Statistik des Holocaust, rejencja pilska 1940](https://www.statistik-des-holocaust.de/list_ger_brb_schneidemuehl.html) · DE  
+357. [Statistik des Holocaust, rejencja pilska 1940](https://www.statistik-des-holocaust.de/list_ger_brb_schneidemuehl.html) · DE  
    zestawienie z 9 kwietnia 1940 roku o ludziach zebranych w Pile i listy wyjazdów z obozu Główna w Poznaniu — Odczyt ze skanu · XII 2026
 
-359. [Lista wywiezionych ze Szczecina pod Lublin, 1940–1942](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html) · DE  
+358. [Lista wywiezionych ze Szczecina pod Lublin, 1940–1942](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html) · DE  
    poz. 109, 245, 288 i 735: Valeria Borchardt, Hedwig Freud, Rosalia Goldemann, Lothar Nathan; spis zmarłych z listopada 1941 roku — Odczyt ze skanu · XII 2026
 
-360. [Urząd dzielnicy Charlottenburg-Wilmersdorf, Erich Gross](https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/stolpersteine/artikel.179613.php) · DE  
+359. [Urząd dzielnicy Charlottenburg-Wilmersdorf, Erich Gross](https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/geschichte/stolpersteine/artikel.179613.php) · DE  
    kupiec z Debrzna, ur. 1894; życie w ukryciu, Auschwitz, Sangershausen — Strona internetowa · XII 2026
 
-361. [Kamienie pamięci w Berlinie, Theodor Gross](https://www.stolpersteine-berlin.de/de/havelstrasse/1/theodor-gross) · DE  
+360. [Kamienie pamięci w Berlinie, Theodor Gross](https://www.stolpersteine-berlin.de/de/havelstrasse/1/theodor-gross) · DE  
    kupiec, ur. 1893 w Debrznie; Sachsenhausen, Łódź, Chełmno — Strona internetowa · XII 2026
 
-362. [Kamienie pamięci w Berlinie, Bertha Jonass](https://www.stolpersteine-berlin.de/de/dresdener-strasse/19/bertha-jonass) · DE  
+361. [Kamienie pamięci w Berlinie, Bertha Jonass](https://www.stolpersteine-berlin.de/de/dresdener-strasse/19/bertha-jonass) · DE  
    z domu Gross, ur. 1894 w Debrznie, wywieziona do Auschwitz — Strona internetowa · XII 2026
 
-363. [Kamienie pamięci w Berlinie, Rahel Segall](https://www.stolpersteine-berlin.de/de/sybelstr/35/rahel-segall) · DE  
+362. [Kamienie pamięci w Berlinie, Rahel Segall](https://www.stolpersteine-berlin.de/de/sybelstr/35/rahel-segall) · DE  
    z domu Neumann, ur. 1875 w Debrznie; Theresienstadt, Auschwitz — Strona internetowa · XII 2026
 
-364. [Deutscher Reichsanzeiger, 22 VII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1) · DE  
+363. [Deutscher Reichsanzeiger, 22 VII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1) · DE  
    S. 1: przebieg linii zamykającej celny pas graniczny. — Odczyt ze skanu · XII 2026
 
-365. [J. Voigt, Geschichte Preussens, t. 8, Królewiec 1838](https://archive.org/details/voigt-geschichte-preussens.-bd.-8-1838/page/n111/mode/1up) · DE  
+364. [J. Voigt, Geschichte Preussens, t. 8, Królewiec 1838](https://archive.org/details/voigt-geschichte-preussens.-bd.-8-1838/page/n111/mode/1up) · DE  
    S. 103 (obraz n111), przypis 1: według listów komtura z 1446 roku Człuchów, Debrzno i Czarne nie należały do Związku Pruskiego. — Odczyt ze skanu · XII 2026
 
-366. [Codex epistolaris saeculi decimi quinti, t. 1, Kraków 1876, nr 178](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=437) · ŁAC  
+365. [Codex epistolaris saeculi decimi quinti, t. 1, Kraków 1876, nr 178](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=437) · ŁAC  
    S. 199–200 (obrazy 437–438): 19 VII 1460 król zapisuje Włodkowi 12 000 florenów na Człuchowie, Chojnicach, „Fredlanth”, Czarnem, Białym Borze i wsiach; Chojnice, Czarne i Debrzno zajmuje wróg. — Odczyt ze skanu · XII 2026
 
-367. [Scriptores rerum Prussicarum, t. 4, Lipsk 1870: Johann Lindau, Geschichte des dreizehnjährigen Krieges](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=643) · DE  
+366. [Scriptores rerum Prussicarum, t. 4, Lipsk 1870: Johann Lindau, Geschichte des dreizehnjährigen Krieges](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=643) · DE  
    S. 629 (obraz 643): około marca 1466 roku zaciężni zakonu złupili i spalili Friedland „im nidderlande”; s. 628, przypis z Długosza (z tekstu maszynowego): pod koniec 1465 roku załoga z „Fridlanth” pod Starogardem. — Odczyt ze skanu · XII 2026
 
-368. [Benwitz, artykuł o Człuchowie, Preußische Provinzial-Blätter, t. 4, 1830](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=567) · DE  
+367. [Benwitz, artykuł o Człuchowie, Preußische Provinzial-Blätter, t. 4, 1830](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=567) · DE  
    S. 455–457 (obrazy 567–569): generał Horn w 1655 roku, przemarsz w 1659 roku, wojska w mieście w latach 1659–1666 według rękopisu z Debrzna. S. 457 na skanie, s. 455–456 z tekstu maszynowego. — Tekst rozpoznany maszynowo · XII 2026
 
-369. [Pałac w Boboszewie, strona turystyczna gminy Debrzno, 2021](https://turystyka.debrzno.pl/palac-w-boboszewie/) · PL  
+368. [Pałac w Boboszewie, strona turystyczna gminy Debrzno, 2021](https://turystyka.debrzno.pl/palac-w-boboszewie/) · PL  
    Boboszewo (Gut Babusch): folwark założony w 1861 roku na miejscu wykarczowanego lasu. — Opracowanie wtórne · XII 2026
 
-370. [Berlinische Nachrichten, 22 X 1867](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6VYVFCU7ZHNKIXFJQDLE42OPB3TXZIX2?issuepage=10) · DE  
+369. [Berlinische Nachrichten, 22 X 1867](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6VYVFCU7ZHNKIXFJQDLE42OPB3TXZIX2?issuepage=10) · DE  
    S. 10: rolnik z Babuscha ostrzega przed złymi nasionami buraków. Podpisu nie odczytaliśmy. — Odczyt ze skanu · XII 2026
 
-371. [National-Zeitung, 20 XI 1864](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q3F7TGRK2TITCQSNRMLBIKIGU6EVNKTW?issuepage=11) · DE  
+370. [National-Zeitung, 20 XI 1864](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q3F7TGRK2TITCQSNRMLBIKIGU6EVNKTW?issuepage=11) · DE  
    S. 11: magistrat zapowiada licytację około 500 dębów w lesie Babusch. — Odczyt ze skanu · XII 2026
 
-372. [National-Zeitung, 25 XII 1866](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4SSO5DZFCPMZW5SJOYDXXYNTFNSYMJWB?issuepage=7) · DE  
+371. [National-Zeitung, 25 XII 1866](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4SSO5DZFCPMZW5SJOYDXXYNTFNSYMJWB?issuepage=7) · DE  
    S. 7: licytacja około 3500 sosen i 300 dębów 15 stycznia 1867 roku. — Odczyt ze skanu · XII 2026
 
-373. [National-Zeitung, 5 I 1869](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SYQHDARNZUYP4TUO64EFJGSS5K53PJG6?issuepage=7) · DE  
+372. [National-Zeitung, 5 I 1869](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SYQHDARNZUYP4TUO64EFJGSS5K53PJG6?issuepage=7) · DE  
    S. 7: licytacja około 4000 sosen w lesie Babusch 25 stycznia. — Odczyt ze skanu · XII 2026
 
-374. [Deutscher Reichsanzeiger, 21 X 1879](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XE3Y65MAT6F4DQVPYXM767F354OCEWOO?issuepage=9) · DE  
+373. [Deutscher Reichsanzeiger, 21 X 1879](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XE3Y65MAT6F4DQVPYXM767F354OCEWOO?issuepage=9) · DE  
    S. 9: Ferdinand von Schuckmann, właściciel majątku w Babuschu. — Odczyt ze skanu · XII 2026
 
-375. [Deutsche Tageszeitung, 9 IV 1895](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A6GV7WA4UYRDFEKHQKGSHOWGJ2WCMVNV?issuepage=9) · DE  
+374. [Deutsche Tageszeitung, 9 IV 1895](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A6GV7WA4UYRDFEKHQKGSHOWGJ2WCMVNV?issuepage=9) · DE  
    S. 9: ogłoszenie cegielni parowej Babusch. — Odczyt ze skanu · XII 2026
 
-376. [Deutsche Tageszeitung, 25 VIII 1901](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4CVUUFSH5746UQSP2OQTRJRCTGACPKUZ?issuepage=11) · DE  
+375. [Deutsche Tageszeitung, 25 VIII 1901](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4CVUUFSH5746UQSP2OQTRJRCTGACPKUZ?issuepage=11) · DE  
    S. 11: majątek Babusch sprzedaje konie. — Odczyt ze skanu · XII 2026
 
-377. [Deutscher Reichsanzeiger, 4 XII 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CFROAM7G265HBPM5Y4LARLZZ5LZGZDFK?issuepage=31) · DE  
+376. [Deutscher Reichsanzeiger, 4 XII 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CFROAM7G265HBPM5Y4LARLZZ5LZGZDFK?issuepage=31) · DE  
    S. 31: wpis firmy „Dampfziegelei Babusch – W. Fengler”. — Odczyt ze skanu · XII 2026
 
-378. [Deutsche Tageszeitung, 31 XII 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4WBUW6NCOUT4AQNFW6BEZDKYT57W6ENW?issuepage=18) · DE  
+377. [Deutsche Tageszeitung, 31 XII 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4WBUW6NCOUT4AQNFW6BEZDKYT57W6ENW?issuepage=18) · DE  
    S. 18: majątek Babusch znowu sprzedaje konie. — Odczyt ze skanu · XII 2026
 
-379. [Deutsche Tageszeitung, 14 I 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/246BNXZO5MCFJPKPQB4C4JU24Q6UZKFA?issuepage=13) · DE  
+378. [Deutsche Tageszeitung, 14 I 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/246BNXZO5MCFJPKPQB4C4JU24Q6UZKFA?issuepage=13) · DE  
    S. 13: Fengler sprzedaje Babusch A. Zanderowi. — Odczyt ze skanu · XII 2026
 
-380. [Deutscher Reichsanzeiger, 9 VI 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K7GTX7LPRRMW5S5C3FKOUQFTVLN2L5DO?issuepage=19) · DE  
+379. [Deutscher Reichsanzeiger, 9 VI 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K7GTX7LPRRMW5S5C3FKOUQFTVLN2L5DO?issuepage=19) · DE  
    S. 19: wpis firmy „Dampfziegelei A. Zander” w Babuschu. — Odczyt ze skanu · XII 2026
 
-381. [Königsberger Hartungsche Zeitung, 26 III 1858](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MLSZPAFE7HYJ5ZIIH7F4VFINKFYXDY43?issuepage=4) · DE  
+380. [Königsberger Hartungsche Zeitung, 26 III 1858](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MLSZPAFE7HYJ5ZIIH7F4VFINKFYXDY43?issuepage=4) · DE  
    S. 4: sąd we Friedlandzie, 20 III 1858, zapowiada na 10 maja licytację zajętych rzeczy byłego burmistrza Schlegla. — Odczyt ze skanu · XII 2026
 
-382. [Die konstitutionelle Monarchie, 2 VII 1850](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZ7UT3OQVPFTKLGXVLU7BQYQX7X35YKP?issuepage=4) · DE  
+381. [Die konstitutionelle Monarchie, 2 VII 1850](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZ7UT3OQVPFTKLGXVLU7BQYQX7X35YKP?issuepage=4) · DE  
    S. 4: lista gości w hotelach Królewca, wśród nich „Bürgermeister Schlegel von Friedland”. — Odczyt ze skanu · XII 2026
 
-383. [„Der Gesellige”, Grudziądz, nr 166, 18 VII 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_166_264651/page/n1) · DE  
+382. [„Der Gesellige”, Grudziądz, nr 166, 18 VII 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_166_264651/page/n1) · DE  
    Wiadomość z Pelplina z 16 lipca: biskup Redner ma nazajutrz rano poświęcić kościół w Pr. Friedland, 18 lipca bierzmować, a 19 lipca jechać dalej do Zakrzewa. — Odczyt ze skanu · XII 2026
 
-384. [„Der Gesellige”, Grudziądz, nr 169, 22 VII 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_169_264654/page/n1) · DE  
+383. [„Der Gesellige”, Grudziądz, nr 169, 22 VII 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_169_264654/page/n1) · DE  
    Wiadomość z powiatu złotowskiego z 20 lipca: dzień wcześniej biskup przyjechał z Pr. Friedland. — Odczyt ze skanu · XII 2026
 
-385. [Das deutsche Blatt, Berlin, 29 VI 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XSW5CPFPWP4SQSYNG7YLSUZEA22AD7V4?issuepage=3) · DE  
+384. [Das deutsche Blatt, Berlin, 29 VI 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XSW5CPFPWP4SQSYNG7YLSUZEA22AD7V4?issuepage=3) · DE  
    S. 3, „Unbequeme Denkmalspflege”: miasto odwoływało się do wszystkich władz, minister spraw wewnętrznych kazał zachować mur, najpilniejsza naprawa ma kosztować prawie 1000 marek. — Odczyt ze skanu · XII 2026
 
-386. [Historia pruskiego pułku piechoty, rozdział „Geschichte des ersten Bataillons”](https://www.digitale-sammlungen.de/de/view/bsb10595465?page=9) · DE  
+385. [Historia pruskiego pułku piechoty, rozdział „Geschichte des ersten Bataillons”](https://www.digitale-sammlungen.de/de/view/bsb10595465?page=9) · DE  
    S. 5–6 (obrazy 9–10): batalion majora von Schuttera w Kamieniu Krajeńskim i nocleg w Pr. Friedland z 17 na 18 I 1813. — Tekst rozpoznany maszynowo · XII 2026
 
-387. [„Der Gesellige”, Grudziądz, nr 96, 26 IV 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_096_260195/page/n1) · DE  
+386. [„Der Gesellige”, Grudziądz, nr 96, 26 IV 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_096_260195/page/n1) · DE  
    Wiadomość z Debrzna z 23 kwietnia: rozruchy, wybite okna, uszkodzona synagoga, dwaj żandarmi. — Odczyt ze skanu · XII 2026
 
-388. [Norddeutsche Allgemeine Zeitung, 27 IV 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOO5BBMXA2U3MJA2EK7FFYVGXD42EFX?issuepage=7) · DE  
+387. [Norddeutsche Allgemeine Zeitung, 27 IV 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOO5BBMXA2U3MJA2EK7FFYVGXD42EFX?issuepage=7) · DE  
    S. 7: ta sama wiadomość w gazecie z Berlina. — Odczyt ze skanu · XII 2026
 
-389. [Rheinische Volksstimme, 28 IV 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6MIMQ4D64X5AOCUT6QCUASAEQNWM442C?issuepage=7) · DE  
+388. [Rheinische Volksstimme, 28 IV 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6MIMQ4D64X5AOCUT6QCUASAEQNWM442C?issuepage=7) · DE  
    S. 7: list z Debrzna z 25 kwietnia, za gazetą „Germania”. Autor pisze o Żydach wrogo. Podaje, że dwaj żandarmi mają zostać podobno cztery tygodnie. — Tekst rozpoznany maszynowo · XII 2026
 
-390. [Staatsbürger-Zeitung, gazeta antysemitów, 27 IV 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JXAB3HSOMRXA7J5HVRSPRHC4FSYVHLXC?issuepage=6) · DE  
+389. [Staatsbürger-Zeitung, gazeta antysemitów, 27 IV 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JXAB3HSOMRXA7J5HVRSPRHC4FSYVHLXC?issuepage=6) · DE  
    S. 6: spór z „Hammersteiner Anzeiger”, który wychodził w Pr. Friedland i winił za rozruchy podburzanie przez antysemitów. — Tekst rozpoznany maszynowo · XII 2026
 
-391. [Staatsbürger-Zeitung, gazeta antysemitów, 9 VII 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UTXJYT5LC7ZCXXBU26U5WIOJFDVBZYGK?issuepage=1) · DE  
+390. [Staatsbürger-Zeitung, gazeta antysemitów, 9 VII 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UTXJYT5LC7ZCXXBU26U5WIOJFDVBZYGK?issuepage=1) · DE  
    S. 1: władze odwołały jarmarki w Tucholi i Pr. Friedland, bo bały się rozruchów. — Odczyt ze skanu · XII 2026
 
-392. [Hamburger Fremdenblatt, 14 VI 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AOEFVK7VDD7EYMUERYHJZGHJWLV6FNNQ?issuepage=10) · DE  
+391. [Hamburger Fremdenblatt, 14 VI 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AOEFVK7VDD7EYMUERYHJZGHJWLV6FNNQ?issuepage=10) · DE  
    S. 10, „Sie wußten Nichts von ihrer goldenen Hochzeit”: wiadomość z Debrzna z 10 czerwca o małżeństwie Holznaglów. Początek na skanie, koniec z tekstu maszynowego. — Odczyt ze skanu · XII 2026
 
-393. [„Der Gesellige”, Grudziądz, nr 160, 12 VII 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_160_260836/page/n2) · DE  
+392. [„Der Gesellige”, Grudziądz, nr 160, 12 VII 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_160_260836/page/n2) · DE  
    Wiadomość z Debrzna z 10 lipca: 30 marek od cesarza na diamentowe wesele. — Odczyt ze skanu · XII 2026
 
-394. [Deutscher Reichsanzeiger, 17 XII 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SCJT5TF2ARGGLQ5Z6PVOAE5UTMLYULN3?issuepage=19) · DE  
+393. [Deutscher Reichsanzeiger, 17 XII 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SCJT5TF2ARGGLQ5Z6PVOAE5UTMLYULN3?issuepage=19) · DE  
    S. 19, sąd w Debrznie, 7 XII 1904: spółka „Gebrüder Bergmann”, mistrz budowlany Adolf i inżynier Otto. — Odczyt ze skanu · XII 2026
 
-395. [Deutscher Reichsanzeiger, 17 IX 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E6FV2P2IHM2B5ASKPGB2JBYKJ3NUNNZO?issuepage=16) · DE  
+394. [Deutscher Reichsanzeiger, 17 IX 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E6FV2P2IHM2B5ASKPGB2JBYKJ3NUNNZO?issuepage=16) · DE  
    S. 16, sąd w Debrznie, 7 IX 1907: spółka „Pr. Friedländer Maschinenbauanstalt, Eisengießerei und Kupferschmiede”, umowa z 7 VII 1907. — Odczyt ze skanu · XII 2026
 
-396. [Deutscher Reichsanzeiger, 11 VI 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FDCHTVQ2F3DHLUL3APPFCILJFYONNQII?issuepage=28) · DE  
+395. [Deutscher Reichsanzeiger, 11 VI 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FDCHTVQ2F3DHLUL3APPFCILJFYONNQII?issuepage=28) · DE  
    S. 28, sąd w Debrznie, 4 VI 1914: firma Max Joseph wykreślona. — Odczyt ze skanu · XII 2026
 
-397. [Deutscher Reichsanzeiger, 10 VIII 1916](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PJEGRZBXH4JRF36JAX5XTPM5EYMUDRGR?issuepage=13) · DE  
+396. [Deutscher Reichsanzeiger, 10 VIII 1916](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PJEGRZBXH4JRF36JAX5XTPM5EYMUDRGR?issuepage=13) · DE  
    S. 13, rejestr spółdzielni sądu w Debrznie, 4 VIII 1916: „Pr. Friedländer Schneidergenossenschaft”, statut z 28 VII 1916. — Odczyt ze skanu · XII 2026
 
-398. [Deutscher Reichsanzeiger, 4 IX 1916](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CRWM3366ZJJKJUMGCGOLQHBAXWLC4J7L?issuepage=17) · DE  
+397. [Deutscher Reichsanzeiger, 4 IX 1916](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CRWM3366ZJJKJUMGCGOLQHBAXWLC4J7L?issuepage=17) · DE  
    S. 17, rejestr spółdzielni sądu w Białym Borze: taka sama spółka krawców, statut z 7 VII 1916. — Odczyt ze skanu · XII 2026
 
-399. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 19 VIII 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CPXG5HXVDMBG4TO5SOYF6Y4ON6PF5G26?issuepage=17) · DE  
+398. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 19 VIII 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CPXG5HXVDMBG4TO5SOYF6Y4ON6PF5G26?issuepage=17) · DE  
    S. 17, rejestr spółdzielni sądu w Debrznie: oddział spółdzielni „Grenzmärkische Handelsgenossenschaft” z Człuchowa, statut z 19 III 1921. — Odczyt ze skanu · XII 2026
 
-400. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 1 VI 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IWKVWQBNNZV4OW6STM2EM2UPSIPOOJ6C?issuepage=35) · DE  
+399. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 1 VI 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IWKVWQBNNZV4OW6STM2EM2UPSIPOOJ6C?issuepage=35) · DE  
    S. 35, sąd w Człuchowie, 29 V 1926: nadzór nad spółdzielnią, żeby uniknąć upadłości. — Odczyt ze skanu · XII 2026
 
-401. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 6 IX 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3XMM5GWZW6ESWX766G5SXJYWL3W437GS?issuepage=16) · DE  
+400. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 6 IX 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3XMM5GWZW6ESWX766G5SXJYWL3W437GS?issuepage=16) · DE  
    S. 16, sąd w Człuchowie, 28 VIII 1926: nadzór uchylony na wniosek zarządu. — Odczyt ze skanu · XII 2026
 
-402. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 13 IX 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRCHNKO3YBHJE6UVKXXZPLMYBG35BXSE?issuepage=17) · DE  
+401. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 13 IX 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRCHNKO3YBHJE6UVKXXZPLMYBG35BXSE?issuepage=17) · DE  
    S. 17, sąd w Człuchowie: 2 IX 1926 upadłość spółdzielni. — Odczyt ze skanu · XII 2026
 
-403. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 26 XI 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HXSLQFGQF4RJEQXSCJRLQ5EA52G3RR27?issuepage=28) · DE  
+402. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 26 XI 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HXSLQFGQF4RJEQXSCJRLQ5EA52G3RR27?issuepage=28) · DE  
    S. 28, sąd w Debrznie: 21 XI 1929 upadłość wdowy, która handlowała butami. Wniosek złożyła fabryka wyrobów z filcu ze Szczecina. — Odczyt ze skanu · XII 2026
 
-404. [Tägliche Rundschau, 3 VIII 1887](https://www.deutsche-digitale-bibliothek.de/newspaper/item/URC2LRHN2KWOOOJPF6FX4TQNXG3Q2ZUX?issuepage=6) · DE  
+403. [Tägliche Rundschau, 3 VIII 1887](https://www.deutsche-digitale-bibliothek.de/newspaper/item/URC2LRHN2KWOOOJPF6FX4TQNXG3Q2ZUX?issuepage=6) · DE  
    S. 6: zaręczyny Hugona Zandera z Babuscha. — Odczyt ze skanu · XII 2026
 
-405. [Deutscher Reichsanzeiger, 27 XI 1895](https://www.deutsche-digitale-bibliothek.de/newspaper/item/36J4UM4F6RNSRFTQ7HGJL2AIJZFWO3DD?issuepage=14) · DE  
+404. [Deutscher Reichsanzeiger, 27 XI 1895](https://www.deutsche-digitale-bibliothek.de/newspaper/item/36J4UM4F6RNSRFTQ7HGJL2AIJZFWO3DD?issuepage=14) · DE  
    S. 14: zarząd kasy pożyczkowej w Grunau, wśród członków Fengler z Babuscha. — Odczyt ze skanu · XII 2026
 
-406. [Heimat- und Kreiskalender für den Kreis Schlochau, 1932](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/139/) · DE  
+405. [Heimat- und Kreiskalender für den Kreis Schlochau, 1932](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/139/) · DE  
    Obraz 139: skład wydziału powiatowego, wśród członków Zander z Babuscha. — Odczyt ze skanu · XII 2026
 
-407. [„Die Presse”, Toruń, nr 299, 21 XII 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_299_164282/page/n4) · DE  
+406. [„Die Presse”, Toruń, nr 299, 21 XII 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_299_164282/page/n4) · DE  
    Wiadomość z Debrzna z 17 grudnia: nowe pensje nauczycieli i szkoła poza miastem — Odczyt ze skanu · XII 2026
 
-408. [„Die Presse”, Toruń, nr 117, 22 V 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_117_163953/page/n4) · DE  
+407. [„Die Presse”, Toruń, nr 117, 22 V 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_117_163953/page/n4) · DE  
    Wiadomość z Debrzna z 20 maja: drugi egzamin nauczycielski w seminarium — Odczyt ze skanu · XII 2026
 
-409. [„Die Presse”, Toruń, nr 144, 22 VI 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_144_163995/page/n4) · DE  
+408. [„Die Presse”, Toruń, nr 144, 22 VI 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_144_163995/page/n4) · DE  
    Wiadomość z Debrzna z 17 czerwca: aptekę Böhmera kupił Mark — Odczyt ze skanu · XII 2026
 
-410. [Danziger Schulalmanach, 1914, s. XVIII–XIX](https://archive.org/details/pbc.gda.pl.Od_17240_8_1914/page/n21) · DE  
+409. [Danziger Schulalmanach, 1914, s. XVIII–XIX](https://archive.org/details/pbc.gda.pl.Od_17240_8_1914/page/n21) · DE  
    Życiorys Georga Gotthardta Seeligera, dyrektora seminarium w latach 1876–1882. Portret jest na osobnej karcie dalej. — Odczyt ze skanu · XII 2026
 
-411. [Danziger Schulalmanach, 1914, s. 96](https://archive.org/details/pbc.gda.pl.Od_17240_8_1914/page/n139) · DE  
+410. [Danziger Schulalmanach, 1914, s. 96](https://archive.org/details/pbc.gda.pl.Od_17240_8_1914/page/n139) · DE  
    „Verkehrsecke”, ogłoszenia czytelników: wiadomość do klasy 1880–1883 i zaproszenie na jubileusz seminarium. — Odczyt ze skanu · XII 2026
 
-412. [Informationsblätter, pismo niemieckich organizacji żydowskich, 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZJF3N7GT2GUSWHFOIAUD6HB2CQSVTZF?issuepage=22) · DE  
+411. [Informationsblätter, pismo niemieckich organizacji żydowskich, 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZJF3N7GT2GUSWHFOIAUD6HB2CQSVTZF?issuepage=22) · DE  
    S. 22: podział żydowskiego związku pomocy z siedzibą w Pile, ważny od 24 września 1937 roku. Pr. Friedland jest wśród gmin, które przechodzą do związku pomorskiego. — Odczyt ze skanu · XII 2026
 
-413. [„Courage. Aktuelle Frauenzeitung”, zeszyt specjalny 3, Alltag im 2. Weltkrieg, Berlin, około 1980 roku](https://archive.org/details/courage_202505) · DE  
+412. [„Courage. Aktuelle Frauenzeitung”, zeszyt specjalny 3, Alltag im 2. Weltkrieg, Berlin, około 1980 roku](https://archive.org/details/courage_202505) · DE  
    S. 34–38 (plik courage_sh03): dziennik podpisany Anita M., wpisy z Debrzna od 26 stycznia do 16 lutego 1945 roku. Strony 35–37 obejrzane na skanie, reszta z tekstu cyfrowego. — Odczyt ze skanu · XII 2026
 
-414. [Szczeciński Dziennik Wojewódzki, nr 5, 15 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) · PL  
+413. [Szczeciński Dziennik Wojewódzki, nr 5, 15 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) · PL  
    Poz. 33, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 158, nr 4150–4152: młyny „Frydland”, właściciele Edmann Gotlieb i Stolz Karl, niżej wiatrak w Koczale i „Majferd Ernst”; s. 146, nr 3731: piekarnia „Forman”. — Odczyt ze skanu · XII 2026
 
-415. [Szczeciński Dziennik Wojewódzki, nr 6, 29 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up) · PL  
+414. [Szczeciński Dziennik Wojewódzki, nr 6, 29 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up) · PL  
    Poz. 35, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 173: tytuł, wstęp i termin 30 dni; s. 176, nr 4582, 4584–4586, 4594 i 4595: warsztaty; s. 185, nr 4797: stacja benzynowa Zisemera; s. 222, nr 5819: mleczarnia, Weier Emil. — Odczyt ze skanu · XII 2026
 
-416. [Reichs-Telefonbuch 1942, t. 4 (Karbow–Quittainen)](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1363/mode/1up) · DE  
+415. [Reichs-Telefonbuch 1942, t. 4 (Karbow–Quittainen)](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1363/mode/1up) · DE  
    S. 1332, centrala Preuß. Friedland: Boldt, Erdmann, Fedtke, Fuhrmann, Glaeske, Lach, Lenz, Meiffert, Weyer. — Odczyt ze skanu · XII 2026
 
-417. [„Die Presse”, Toruń, nr 83, IV 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_083_169703/page/n2) · DE  
+416. [„Die Presse”, Toruń, nr 83, IV 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_083_169703/page/n2) · DE  
    Wiadomość z Debrzna z 4 kwietnia: w zeszłym tygodniu w Sopocie zmarł Berndt, burmistrz w latach 1894–1910, 55 lat. Za niego rzeźnia i park miejski. — Odczyt ze skanu · XII 2026
 
-418. [„Die Presse”, Toruń, nr 6, I 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_006_169485/page/n5) · DE  
+417. [„Die Presse”, Toruń, nr 6, I 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_006_169485/page/n5) · DE  
    Wiadomość z Debrzna z 5 stycznia: 50 lat pracy superintendenta Barkowskiego, przebieg święta i życiorys. — Odczyt ze skanu · XII 2026
 
-419. [„Die Presse”, Toruń, nr 155, VII 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_155_169790/page/n6) · DE  
+418. [„Die Presse”, Toruń, nr 155, VII 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_155_169790/page/n6) · DE  
    Wiadomość z Debrzna z 3 lipca: poprzedniego dnia złote wesele Barkowskich. — Odczyt ze skanu · XII 2026
 
-420. [„Die Presse”, Toruń, nr 100, IV 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_100_169735/page/n1) · DE  
+419. [„Die Presse”, Toruń, nr 100, IV 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_100_169735/page/n1) · DE  
    Wiadomość z Debrzna z 26 kwietnia: w sobotę wieczorem spłonęły domy Leo Picha i Hensla. — Odczyt ze skanu · XII 2026
 
-421. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 X 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67424) · PL  
+420. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 X 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67424) · PL  
    S. 10: zbiór filatelistyczny szkoły w Debrznie i wspomnienie pierwszego naczelnika poczty. — Tekst rozpoznany maszynowo · XII 2026
 
-422. [Głos Koszaliński, 26–27 VIII 1967, nr 205](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66717) · PL  
+421. [Głos Koszaliński, 26–27 VIII 1967, nr 205](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66717) · PL  
    S. 5: miasta województwa w liczbach, o telewizorach w Debrznie. — Tekst rozpoznany maszynowo · XII 2026
 
-423. [Głos Słupski, 24 VIII 1971, nr 236](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71142) · PL  
+422. [Głos Słupski, 24 VIII 1971, nr 236](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71142) · PL  
    S. 5: rozmowy z turystami, wśród nich z małżeństwem z Warszawy, spotkanym w Debrznie. — Tekst rozpoznany maszynowo · XII 2026
 
-424. [Głos Słupski, 19 X 1973, nr 292](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73398) · PL  
+423. [Głos Słupski, 19 X 1973, nr 292](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73398) · PL  
    S. 7: „»Zapobiegliwym« – ku przestrodze”, list z Debrzna i wynik kontroli. — Tekst rozpoznany maszynowo · XII 2026
 
-425. [Głos Pomorza, 3–4 VIII 1985, nr 179](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3513) · PL  
+424. [Głos Pomorza, 3–4 VIII 1985, nr 179](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3513) · PL  
    S. 11: „Wizyty i rewizyty”, o kołach gospodyń z Debrzna i Parchowa. — Tekst rozpoznany maszynowo · XII 2026
 
-426. [Głos Pomorza, 3 IV 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3356) · PL  
+425. [Głos Pomorza, 3 IV 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3356) · PL  
    S. 8: nowy zespół kobiet w Debrznie, jeszcze bez nazwy. — Tekst rozpoznany maszynowo · XII 2026
 
-427. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 18 VIII 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59876) · PL  
+426. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 18 VIII 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59876) · PL  
    S. 1: pierwszy zlot motocykli w Debrznie. — Tekst rozpoznany maszynowo · XII 2026
 
-428. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 10 VIII 2001, nr 32 (145)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67604) · PL  
+427. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 10 VIII 2001, nr 32 (145)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67604) · PL  
    S. 7: drugi zlot motocykli w Debrznie, konkurs wolnej jazdy. — Tekst rozpoznany maszynowo · XII 2026
 
-429. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 14 VIII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82451) · PL  
+428. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 14 VIII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82451) · PL  
    S. 8: dziesiąty zlot motocykli w Debrznie. — Tekst rozpoznany maszynowo · XII 2026
 
-430. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 23 II 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82041) · PL  
+429. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 23 II 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82041) · PL  
    S. 4: „Tarcza kartami pisana”, pamiątki z ćwiczeń „Tarcza 76”. — Tekst rozpoznany maszynowo · XII 2026
 
-431. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 II 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82039) · PL  
+430. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 II 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82039) · PL  
    S. 3: lotnisko pod Debrznem wśród miejsc na bazę rakiet. — Tekst rozpoznany maszynowo · XII 2026
 
-432. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 15 VI 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82057) · PL  
+431. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 15 VI 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82057) · PL  
    S. 7: „Tarcza nawet im nie w głowie”, wypowiedzi mieszkańców. — Tekst rozpoznany maszynowo · XII 2026
 
-433. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 28 XII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82276) · PL  
+432. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 28 XII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82276) · PL  
    S. 2: przegląd roku, o ekipach telewizyjnych w Debrznie. — Tekst rozpoznany maszynowo · XII 2026
 
-434. [„Die Presse”, Toruń, nr 10, I 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_010_169978/page/n1) · DE  
+433. [„Die Presse”, Toruń, nr 10, I 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_010_169978/page/n1) · DE  
    Sprawa Ericha Berndta przed sądem w Chojnicach. — Odczyt ze skanu · XII 2026
 
-435. [„Die Presse”, Toruń, nr 96, IV 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_096_170070/page/n5) · DE  
+434. [„Die Presse”, Toruń, nr 96, IV 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_096_170070/page/n5) · DE  
    Wiadomość z Chojnic z 24 kwietnia: Sąd Rzeszy odrzuca odwołanie Berndta. — Odczyt ze skanu · XII 2026
 
-436. [„Die Presse”, Toruń, nr 300, XII 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_300_170293/page/n1) · DE  
+435. [„Die Presse”, Toruń, nr 300, XII 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_300_170293/page/n1) · DE  
    Wiadomość z Debrzna z 20 grudnia: sprzedaż apteki Pod Orłem. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
