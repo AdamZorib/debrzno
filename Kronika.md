@@ -844,7 +844,7 @@ Obie sprawy o posadę trafiły do wyższego sądu w Berlinie. 6 lutego 1912 r
 
 Pod koniec marca 1912 roku słowami Jeschkego zajął się jeszcze sąd w Chojnicach. Były dwie sprawy o obrazę. W pierwszej chodziło o sekretarza miejskiego Patzwalda. Policjant mówił o nim, że wiele razy przysięgał fałszywie. Sąd uchylił wcześniejszy wyrok z Debrzna i uniewinnił Jeschkego. Czy zarzut był prawdziwy, gazeta nie napisała. Druga sprawa to najpewniej ta z sierpnia. Jeschke twierdził, że Patzwald i siedem innych osób wiedzieli o sprzeniewierzeniu burmistrza, a nie donieśli o tym, choć mieli taki obowiązek. Tu sąd zostawił karę z Debrzna: 150 marek. [277](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_078_166563/page/n4)
 
-O sprzeniewierzeniach mówili Jeschke i jeden z radnych. Czy to za nie Berndt stracił urząd, gazeta nie napisała. Wyroku karnego w jego sprawie nie znaleźliśmy.
+O sprzeniewierzeniach mówili Jeschke i jeden z radnych. Czy to za nie Berndt stracił urząd, gazeta nie napisała. Wyroku karnego w jego sprawie nie znaleźliśmy. Zmarł w Sopocie na przełomie marca i kwietnia 1916 roku, po długiej chorobie. Miał 55 lat. Gazeta przypomniała, że za jego czasów zbudowano rzeźnię i założono park miejski. O tym, że stracił urząd, nie napisała. [417](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_083_169703/page/n2)
 
 W styczniu 1914 roku sekretarz miejski Patzwald miał zeznawać w sądzie przeciw Kaatzowi, zawieszonemu burmistrzowi [Czarnego](https://adamzorib.github.io/czarne/miasto/#nastepca). [279](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_020_168572/page/n1) Gazeta nie napisała, z którego był miasta, więc nie wiemy, czy to ten sam człowiek.
 
@@ -868,7 +868,7 @@ We wrześniu 1912 roku Aeltermann został proboszczem w Mierzeszynie pod Gdań
 
 W piątek 13 września 1912 roku za [Uniechowem](https://adamzorib.github.io/uniechow/) skończyła się ćwiczebna bitwa. Zaraz potem do Debrzna przyjechał następca tronu Wilhelm. Nikt się go nie spodziewał. Zatrzymał się w hotelu „Preußischer Hof”, czyli „Dwór Pruski”. Ludzie wiwatowali tak burzliwie, że gazeta uznała to za trochę natrętne.
 
-Książę przyjął sędziwego superintendenta Barkowskiego, czyli pastora, który kierował całym okręgiem kościelnym. Żona pastora wręczyła mu bukiet róż. Wilhelm wypytywał o piękny kościół na rynku i o parafię. W sobotę o siódmej rano wyjechał. [268](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1) Barkowski był superintendentem od sierpnia 1894 roku, a już wcześniej był tu pastorem. Kiedy obejmował urząd, miasto ozdobiono flagami i kwiatami. [224](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_191_247443/page/n2) To najpewniej on w 1886 roku wygłosił ostatnie kazanie w starym kościele.
+Książę przyjął sędziwego superintendenta Barkowskiego, czyli pastora, który kierował całym okręgiem kościelnym. Żona pastora wręczyła mu bukiet róż. Wilhelm wypytywał o piękny kościół na rynku i o parafię. W sobotę o siódmej rano wyjechał. [268](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1) Barkowski był superintendentem od sierpnia 1894 roku, a już wcześniej był tu pastorem. Kiedy obejmował urząd, miasto ozdobiono flagami i kwiatami. [224](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_191_247443/page/n2) To on w 1886 roku wygłosił ostatnie kazanie w starym kościele. Pracował w Debrznie od 1882 roku. [418](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_006_169485/page/n5)
 
 ### Fajerwerki dla cesarza
 
@@ -953,6 +953,18 @@ Na pocztówce z 1917 roku miasto leży w śniegu, a jezioro zamarzło. Nad d
 ![Miasto w śniegu](assets/zima1917.webp)
 
 Pocztówka z 1917 roku. [201](https://commons.wikimedia.org/wiki/File:Friedland_postcard_1917.jpg)
+
+### Za słaby na polisę
+
+5 stycznia 1916 roku pastor Barkowski, superintendent, obchodził pięćdziesiąt lat pracy. Trwała wojna, więc święto było skromne. W kościele ewangelickim odprawiono nabożeństwo. Kazanie wygłosił Reinhard z Gdańska, generalny superintendent, czyli zwierzchnik pastorów w całej prowincji. Tego dnia wręczył też Barkowskiemu pruski Order Czerwonego Orła. [418](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_006_169485/page/n5)
+
+Gazeta opisała też jego życie. Urodził się w 1842 roku w Prusach Wschodnich. Kierował szkołami w dwóch miastach, potem był pastorem w powiecie złotowskim. Do Debrzna przyszedł w 1882 roku. Gazeta podaje, że superintendentem mianowano go w 1892 roku. Uroczyście wprowadzono go na ten urząd w sierpniu 1894 roku. [224](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_191_247443/page/n2) Gdy miał dwadzieścia kilka lat, nie dostał ubezpieczenia na życie. Uznano, że jest za słaby. W dniu jubileuszu miał 73 lata. [418](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_006_169485/page/n5)
+
+2 lipca tego samego roku Barkowscy świętowali złote wesele. Dostali medal, a z miasta i z okręgu kościelnego przyszło wiele życzeń. Gazeta chwaliła także żonę pastora. Od 34 lat pomagała w Debrznie potrzebującym. [419](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_155_169790/page/n6) Jej imienia nie podała.
+
+### Pożar przed Wielkanocą
+
+W sobotę 22 kwietnia 1916 roku wieczorem spłonęły dwa sąsiednie domy. Jeden należał do kupca Leo Picha, drugi do mistrza Hensla, który wyrabiał noże. Wiał silny wiatr i zajęły się już domy obok. Uratowała je ochotnicza straż pożarna. [420](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_100_169735/page/n1)
 
 ### Krawcy znowu razem
 
@@ -1235,6 +1247,14 @@ Niemieckie zakłady, które przejęło państwo. Dziennik wojewódzki z 29 marc
 ### Cztery stacje benzynowe
 
 Ten sam dziennik wydrukował listę niemieckich zakładów, które przejęło państwo. W Debrznie był browar, cztery warsztaty i cztery stacje benzynowe. Dwie z nich stały przy placu pocztowym. [153](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up) [155](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n50/mode/1up) [154](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up) To spis własności. Czy ktoś tam wtedy tankował, nie wiemy.
+
+### Do kogo należały warsztaty
+
+Ta lista to „wykaz przedsiębiorstw przechodzących na własność Państwa”. Właściciele mogli w ciągu trzydziestu dni zgłosić sprzeciw. [415](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up) Nazwiska właścicieli są często przekręcone. Wiele z nich da się sprawdzić w książce telefonicznej z 1942 roku. [416](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1363/mode/1up)
+
+Mleczarnia „Weiera” to mleczarnia parowa E. Weyera przy Schulstraße. „Bollt” to ślusarz Otto Boldt. Franz „Fertke” to może krewny J. Fedtkego, który naprawiał maszyny. Franz Lach sprzedawał rowery przy Hindenburgstraße 15. Paul Lenz, właściciel fabryki mebli i wozów, w książce jest mistrzem stolarskim. [415](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up) [416](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1363/mode/1up) Do czterech stacji benzynowych trzeba doliczyć piątą, Ottona Zisemera, w rynku. [415](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up)
+
+Wykaz z połowy marca podaje w mieście dwa młyny elektryczne, „Edmanna” i Karla Stolza. [414](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) Pierwszy to najpewniej Gottlieb Erdmann z młyna przy Steinborner Straße 2. W książce jest jeszcze Ernst Meiffert z młyna miejskiego. [416](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1363/mode/1up) W wykazie „Majferd Ernst” stoi wiersz niżej, przy wiatraku w [Koczale](https://adamzorib.github.io/koczala/#wykaz1947). [414](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) Może ktoś pomylił wiersze.
 
 ### Skąd przyjechali?
 
@@ -1614,6 +1634,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **II 1915** — Wypalają się trzy domy przy rynku. [281](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_048_168923/page/n1)
 
+**5 I 1916** — Pięćdziesiąt lat pracy pastora Barkowskiego. [418](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_006_169485/page/n5)
+
+**22 IV 1916** — Płoną domy Picha i Hensla. [420](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_100_169735/page/n1)
+
+**2 VII 1916** — Złote wesele Barkowskich. [419](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_155_169790/page/n6)
+
 **28 VII 1916** — Krawcy zakładają spółdzielnię. [397](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PJEGRZBXH4JRF36JAX5XTPM5EYMUDRGR?issuepage=13)
 
 **V–VI 1919** — Projekt pokoju oddaje miasto Polsce, traktat zostawia je Niemcom. [104](https://www.digitale-sammlungen.de/de/view/bsb00042820?page=162)
@@ -1659,6 +1685,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VI 1945** — Mieszkaniec numer osiemnaście. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65745)
 
 **12 XI 1946** — Rozporządzenie o nazwie Debrzno, ogłoszone w grudniu. [145](https://monitorpolski.gov.pl/M1946143000001.pdf#page=6)
+
+**III 1947** — Młyny, mleczarnia i warsztaty na wykazach przedsiębiorstw, które przejmuje państwo. [414](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) [415](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up)
 
 **1952–1954** — Budowa lotniska. [137](https://dlapilota.pl/wiadomosci/dlapilota/lotniska-ga-warte-odwiedzenia-debrzno)
 
@@ -3185,6 +3213,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 413. [„Courage. Aktuelle Frauenzeitung”, zeszyt specjalny 3, Alltag im 2. Weltkrieg, Berlin, około 1980 roku](https://archive.org/details/courage_202505) · DE  
    S. 34–38 (plik courage_sh03): dziennik podpisany Anita M., wpisy z Debrzna od 26 stycznia do 16 lutego 1945 roku. Strony 35–37 obejrzane na skanie, reszta z tekstu cyfrowego. — Odczyt ze skanu · XII 2026
+
+414. [Szczeciński Dziennik Wojewódzki, nr 5, 15 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) · PL  
+   Poz. 33, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 158, nr 4150–4152: młyny „Frydland”, właściciele Edmann Gotlieb i Stolz Karl, niżej wiatrak w Koczale i „Majferd Ernst”; s. 146, nr 3731: piekarnia „Forman”. — Odczyt ze skanu · XII 2026
+
+415. [Szczeciński Dziennik Wojewódzki, nr 6, 29 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up) · PL  
+   Poz. 35, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 173: tytuł, wstęp i termin 30 dni; s. 176, nr 4582, 4584–4586, 4594 i 4595: warsztaty; s. 185, nr 4797: stacja benzynowa Zisemera; s. 222, nr 5819: mleczarnia, Weier Emil. — Odczyt ze skanu · XII 2026
+
+416. [Reichs-Telefonbuch 1942, t. 4 (Karbow–Quittainen)](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1363/mode/1up) · DE  
+   S. 1332, centrala Preuß. Friedland: Boldt, Erdmann, Fedtke, Fuhrmann, Glaeske, Lach, Lenz, Meiffert, Weyer. — Odczyt ze skanu · XII 2026
+
+417. [„Die Presse”, Toruń, nr 83, IV 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_083_169703/page/n2) · DE  
+   Wiadomość z Debrzna z 4 kwietnia: w zeszłym tygodniu w Sopocie zmarł Berndt, burmistrz w latach 1894–1910, 55 lat. Za niego rzeźnia i park miejski. — Odczyt ze skanu · XII 2026
+
+418. [„Die Presse”, Toruń, nr 6, I 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_006_169485/page/n5) · DE  
+   Wiadomość z Debrzna z 5 stycznia: 50 lat pracy superintendenta Barkowskiego, przebieg święta i życiorys. — Odczyt ze skanu · XII 2026
+
+419. [„Die Presse”, Toruń, nr 155, VII 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_155_169790/page/n6) · DE  
+   Wiadomość z Debrzna z 3 lipca: poprzedniego dnia złote wesele Barkowskich. — Odczyt ze skanu · XII 2026
+
+420. [„Die Presse”, Toruń, nr 100, IV 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_100_169735/page/n1) · DE  
+   Wiadomość z Debrzna z 26 kwietnia: w sobotę wieczorem spłonęły domy Leo Picha i Hensla. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
