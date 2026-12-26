@@ -432,7 +432,7 @@ Szkoła zbierała też stare rzeczy. Rolnik Rieck przyniósł jej kulę armatni�
 
 W kwietniu 1885 roku, najpewniej trzynastego, o siódmej rano zapaliło się seminarium nauczycielskie. Szkodę oceniono na 45 tysięcy marek. Ucierpiało też wielu uczniów. [40](https://www.digitale-sammlungen.de/de/view/bsb11463860?page=136) Spłonął dach, a najwyższe piętro z sypialniami wypaliło się w środku. Przy odbudowie drewniane schody na strych zastąpiono murowanymi. Dach znów pokryto łupkiem. [41](https://www.digitale-sammlungen.de/de/view/bsb11452612?page=182)
 
-W grudniu 1891 roku szkołę zamknięto z powodu grypy. Zachorowało dziewięćdziesięciu uczniów i dyrektor. [95](https://www.digitale-sammlungen.de/de/view/bsb11785365?page=467) W czerwcu 1895 roku zaproszono nauczycieli z okolicy na zjazd. Po obiedzie uczniowie seminarium mieli pokazać, jak pływają, i ścigać się łodziami. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_141_257384/page/n1/mode/1up) W marcu 1897 roku znowu zamknięto szkołę z powodu grypy. Chorowało około pięćdziesięciu uczniów. [223](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_063_264065/page/n4) Chłopców do seminarium przygotowywała osobna szkoła, preparanda. [192](https://commons.wikimedia.org/wiki/File:Preu%C3%9Fisch_Friedland,_Westpreu%C3%9Fen_-_Ev._Pr%C3%A4parandenanstalt_(Zeno_Ansichtskarten).jpg) Na początku maja 1906 roku gazeta podała, że radni postanowili zbudować dla niej nowy dom za 57 000 marek. [215](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592159/page/n1) Najpewniej to ten budynek z pocztówki z 1909 roku. Wygląda na nowy, a ziemia przed nim jest jeszcze goła. [192](https://commons.wikimedia.org/wiki/File:Preu%C3%9Fisch_Friedland,_Westpreu%C3%9Fen_-_Ev._Pr%C3%A4parandenanstalt_(Zeno_Ansichtskarten).jpg)
+W grudniu 1891 roku szkołę zamknięto z powodu grypy. Zachorowało dziewięćdziesięciu uczniów i dyrektor. [95](https://www.digitale-sammlungen.de/de/view/bsb11785365?page=467) W czerwcu 1895 roku zaproszono nauczycieli z okolicy na zjazd. Po obiedzie uczniowie seminarium mieli pokazać, jak pływają, i ścigać się łodziami. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_141_257384/page/n1/mode/1up) W marcu 1897 roku znowu zamknięto szkołę z powodu grypy. Chorowało około pięćdziesięciu uczniów. [223](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_063_264065/page/n4) Chłopców do seminarium przygotowywała osobna szkoła, preparanda. [192](https://commons.wikimedia.org/wiki/File:Preu%C3%9Fisch_Friedland,_Westpreu%C3%9Fen_-_Ev._Pr%C3%A4parandenanstalt_(Zeno_Ansichtskarten).jpg) Na początku maja 1906 roku gazeta podała, że radni postanowili zbudować dla niej nowy dom za 57 000 marek. [215](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592159/page/n1) Najpewniej to ten budynek z pocztówki z 1909 roku. Wygląda na nowy, a ziemia przed nim jest jeszcze goła. [192](https://commons.wikimedia.org/wiki/File:Preu%C3%9Fisch_Friedland,_Westpreu%C3%9Fen_-_Ev._Pr%C3%A4parandenanstalt_(Zeno_Ansichtskarten).jpg)
 
 ![Preparanda](assets/preparanda1909.webp)
 
@@ -558,7 +558,7 @@ Tylko w progimnazjum uczono jak co dzień, rano i po południu. Zegar tykał t
 
 ### Kolej, której nie było
 
-Od grudnia 1861 roku codzienny dyliżans z Człuchowa jeździł nową szosą. [86](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=318) Pociągi miasto ominęły. Najbliższa stacja była w Lipce, wtedy Linde. [71](https://www.schlochau.de/kreis-schlochau/staedte/pr-friedland) W samym Debrznie działał tylko jej punkt towarowy, bez torów. Zamknięto go 15 maja 1896 roku, bo miał za mały ruch. [50](https://www.digitale-sammlungen.de/de/view/bsb11788168?page=171) W 1900 roku miasto poprosiło sejm o linię z Człuchowa przez Debrzno do Lipki. Sejm przekazał prośbę rządowi „jako materiał”. [49](https://archive.org/details/pbc.gda.pl.X_533_2_1900_nr97) Miasto próbowało jeszcze przez trzydzieści lat. W październiku 1906 roku radni złożyli obietnicę. Jeżeli powstanie kolej z Lipki przez Debrzno do Biskupnicy, miasto odda za darmo potrzebną ziemię w swoich granicach. Kupi też akcje, najwyżej za 60 000 marek. [216](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592420/page/n1)
+Od grudnia 1861 roku codzienny dyliżans z Człuchowa jeździł nową szosą. [86](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=318) Pociągi miasto ominęły. Najbliższa stacja była w Lipce, wtedy Linde. [71](https://www.schlochau.de/kreis-schlochau/staedte/pr-friedland) W samym Debrznie działał tylko jej punkt towarowy, bez torów. Zamknięto go 15 maja 1896 roku, bo miał za mały ruch. [50](https://www.digitale-sammlungen.de/de/view/bsb11788168?page=171) W 1900 roku miasto poprosiło sejm o linię z Człuchowa przez Debrzno do Lipki. Sejm przekazał prośbę rządowi „jako materiał”. [49](https://archive.org/details/pbc.gda.pl.X_533_2_1900_nr97) Miasto próbowało jeszcze przez trzydzieści lat. W październiku 1906 roku radni złożyli obietnicę. Jeżeli powstanie kolej z Lipki przez Debrzno do Biskupnicy, miasto odda za darmo potrzebną ziemię w swoich granicach. Kupi też akcje, najwyżej za 60 000 marek. [216](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592420/page/n1)
 
 ### Tytuł od rządu Brazylii
 
@@ -616,9 +616,17 @@ Zaraz potem w drogerii Heppnera wybuchły fajerwerki. Po chwili cały dom stał
 
 14 maja 1913 roku po południu ktoś wrzucił do skrzynki pocztowej kilka płonących zapałek. Listy się zapaliły i część mocno się zniszczyła. Gazeta nazwała to głupim wybrykiem chłopaków. Życzyła sprawcom porządnego lania. [263](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_114_168360/page/n8) Czy ich znaleziono, nie wiemy.
 
+![„Dummejungenstreich”](assets/u_skrzynka1913.webp)
+
+Po polsku: głupi szczeniacki wybryk. Tak gazeta nazwała ogień w skrzynce pocztowej. [263](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_114_168360/page/n8)
+
 ### Cesarzowa królem strzelców
 
 Latem 1913 roku bractwo strzeleckie wybierało króla. Kupiec Leibholz strzelał w imieniu cesarzowej i trafił najlepiej. Bractwo wysłało telegram z pytaniem, czy cesarzowa przyjmie tytuł. Odpowiedziała, że przyjmie go chętnie, a Leibholzowi pogratulowała. Obiecała też bractwu medal. [256](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_173_168419/page/n5) Słowa dotrzymała. Na początku listopada gazeta podała, że cesarzowa ufundowała bractwu srebrny medal na pamiątkę. [264](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_260_168506/page/n4) Czy Leibholz był krewnym Hansa i Liselott Leibholzów, których trzydzieści lat później wywieziono do Auschwitz, nie wiemy.
+
+![„Die Kaiserin”](assets/u_medal1913.webp)
+
+Wiadomość z 1 listopada 1913 roku: cesarzowa przyjęła tytuł i dała bractwu srebrny medal. [264](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_260_168506/page/n4)
 
 2 i 3 sierpnia 1913 roku Debrzno świętowało sześćsetlecie miasta. W Parku Schillera odsłonięto przy tej okazji nowy pomnik wojenny. [257](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_182_168428/page/n5) Skąd wzięto rok 1313, gazeta nie napisała. Najstarsza zachowana wiadomość o Debrznie pochodzi z 1346 roku.
 
@@ -778,7 +786,7 @@ Nie wiemy. Jest niemiecki meldunek wojskowy z 14 lutego 1945 roku. Według nie
 
 27 lutego 1945 roku radzieccy żołnierze zastrzelili bez powodu katolickiego proboszcza, księdza Pawła Hundriesera. Jego wikary, Herbert Michalik, zmarł 26 kwietnia w obozie pod Kopiejskiem na Uralu. [166](https://czasopisma.uksw.edu.pl/index.php/s/article/download/12376/10695/23338)
 
-Proboszcz był w Debrznie od dawna. Ksiądz Hundrieser uczył tu religii od 8 stycznia 1914 roku. [66](https://archive.org/details/kpbc.umk.pl.1786_Konigliches_Progymnasium_zu_1914_001_237042) Kiedy zaczęła się pierwsza wojna, zastąpił nauczycieli, którzy poszli na front. [67](https://archive.org/details/kpbc.umk.pl.1787_Konigliches_Progymnasium_zu_1915_001_237043) Jego nazwisko stoi też w kalendarzach na lata 1928 i 1931. [103](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/163/) [105](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/170/) Najpewniej to ciągle ten sam człowiek.
+Proboszcz był w Debrznie od dawna. Uczył tu religii od 8 stycznia 1914 roku. [66](https://archive.org/details/kpbc.umk.pl.1786_Konigliches_Progymnasium_zu_1914_001_237042) Wcześniej był proboszczem w [Polnicy](https://adamzorib.github.io/polnica/#wiec1911). Już wtedy, 28 grudnia 1911 roku, otwierał w Debrznie zebranie partii Centrum przed wyborami. [265](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_001_166469/page/n3) Kiedy zaczęła się pierwsza wojna, zastąpił nauczycieli, którzy poszli na front. [67](https://archive.org/details/kpbc.umk.pl.1787_Konigliches_Progymnasium_zu_1915_001_237043) Jego nazwisko stoi też w kalendarzach na lata 1928 i 1931. [103](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/163/) [105](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/170/) Najpewniej to ciągle ten sam człowiek.
 
 ### Koniec dużego kościoła
 
@@ -1469,10 +1477,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Notatka o pożarze Pr. Friedland w nocy 2 VI 1830. — Odczyt ze skanu · XII 2026
 
 40. [Czasopismo, nr 17 z 24 IV 1885](https://www.digitale-sammlungen.de/de/view/bsb11463860?page=136) · DE  
-   Notatka o pożarze seminarium „am 13. d. M.”, szkoda ok. 45 000 marek. — Odczyt ze skanu · XII 2026
+   Notatka o pożarze seminarium „am 13. d. M.”, szkoda ok. 45 000 marek. — Odczyt ze skanu · XII 2026
 
 41. [Zeitschrift für Bauwesen, rocznik 37, 1887](https://www.digitale-sammlungen.de/de/view/bsb11452612?page=182) · DE  
-   Odbudowa seminarium po pożarze, 29 900 marek. — Odczyt ze skanu · XII 2026
+   Odbudowa seminarium po pożarze, 29 900 marek. — Odczyt ze skanu · XII 2026
 
 42. [v. Manikowsky, Die neue evangelische Kirche in Pr. Friedland, Centralblatt der Bauverwaltung nr 25, 22 VI 1889](https://www.digitale-sammlungen.de/de/view/bsb11452377?page=229) · DE  
    S. 222–224: budowa nowego kościoła ewangelickiego 1886–1887, drzeworyt O. Ebla; s. 223 na skanie, s. 222 i 224 w tekście maszynowym. — Odczyt ze skanu · XII 2026
@@ -1676,7 +1684,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Zebranie miejscowej grupy 21 IV 1929 w nowej strzelnicy (Neues Schützenhaus): odczyt o Gdańsku i korytarzu, zarząd. — Odczyt ze skanu · XII 2026
 
 109. [Posener Tageblatt, 3 V 1923, nr 100](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71101672) · DE  
-   Wyrok w Pile z końca kwietnia 1923: 60 000 marek grzywny dla lekarza za obrazę burmistrza Pr. Friedland; spór o przydział mieszkania. — Odczyt ze skanu · XII 2026
+   Wyrok w Pile z końca kwietnia 1923: 60 000 marek grzywny dla lekarza za obrazę burmistrza Pr. Friedland; spór o przydział mieszkania. — Odczyt ze skanu · XII 2026
 
 110. [M. Rademacher, Deutsche Verwaltungsgeschichte, powiat Schlochau](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Ludność miasta: 1875, 1880, 1890, 1925 (3758), 1933 (3817), 1939 (3843). — Opracowanie wtórne · odczyt XII 2026
@@ -1892,7 +1900,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Dawne seminarium jako siedziba Młodzieżowego Ośrodka Wychowawczego, piętra baszty, wieża ciśnień, park, Rynek 8 — Opracowanie wtórne · odczyt XII 2026
 
 181. [Stowarzyszenie na Rzecz Rozwoju Miasta i Gminy Debrzno, „Renowacja” (Baszta Młyńska)](https://stowdeb.pl/renowacja/) · PL  
-   Umowa z 28 II 2013, dwa etapy VI 2013 – VI 2014, wartość 1 720 179,74 zł, źródła pieniędzy, zakres prac, odbiór 6 VI 2014 — Opracowanie wtórne · odczyt XII 2026
+   Umowa z 28 II 2013, dwa etapy VI 2013 – VI 2014, wartość 1 720 179,74 zł, źródła pieniędzy, zakres prac, odbiór 6 VI 2014 — Opracowanie wtórne · odczyt XII 2026
 
 182. [Stowarzyszenie na Rzecz Rozwoju Miasta i Gminy Debrzno, „Otwarcie” (Baszta Młyńska)](https://stowdeb.pl/otwarcie/) · PL  
    28 VI 2014, ponad tysiąc zwiedzających, piętra baszty — Opracowanie wtórne · odczyt XII 2026
@@ -1994,7 +2002,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Burmistrz Berndt zaczyna drugą kadencję. — Odczyt ze skanu · XII 2026
 
 215. [Thorner Zeitung, 3 V 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592159/page/n1) · DE  
-   Radni Debrzna postanowili zbudować nowy dom dla preparandy za 57 000 marek. — Odczyt ze skanu · XII 2026
+   Radni Debrzna postanowili zbudować nowy dom dla preparandy za 57 000 marek. — Odczyt ze skanu · XII 2026
 
 216. [Thorner Zeitung, 11 X 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592420/page/n1) · DE  
    Radni Debrzna chcą dać grunt pod kolej z Lipki do Biskupnicy. — Odczyt ze skanu · XII 2026
@@ -2142,6 +2150,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 264. [„Die Presse”, Toruń, nr 260, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_260_168506/page/n4) · DE  
    Wiadomość z Debrzna z 1 listopada: medal od cesarzowej — Odczyt ze skanu · XII 2026
+
+265. [„Die Presse”, Toruń, nr 1, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_001_166469/page/n3) · DE  
+   Wiadomość z Debrzna z 29 grudnia 1911: zebranie partii Centrum — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
