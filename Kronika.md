@@ -110,14 +110,6 @@ Jacob Hoppe kupił osiem włók ziemi za 240 grzywien. Sprzedał mu je Zygmunt C
 
 Georg Zabel był tu proboszczem od 1531 roku. W miejskiej księdze podpisywał się najpierw „pleban”. Później zaczął pisać „kaznodzieja słowa Bożego”. [16](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=3) Tak widać w jednej księdze, jak miasto przeszło na luteranizm. Dokładnej daty nie znamy. Król Zygmunt August dał potem luteranom list, który pozwalał im na nabożeństwa. [18](https://www.digitale-sammlungen.de/de/view/bsb10013932?page=393)
 
-### Pastor w cechu krawców
-
-W 1557 roku pastor Ambrosius Rosenow zapisał się do krawców. Cech nosił swoich zmarłych do grobu, a on chciał zapewnić pogrzeb sobie i rodzinie. Gdyby nie ten wpis, nikt by dziś nie znał jego imienia. [18](https://www.digitale-sammlungen.de/de/view/bsb10013932?page=393)
-
-![Pastor zapisany do krawców](assets/krawcy1557.webp)
-
-„O tym człowieku nic by nie wiedziano”, gdyby nie księga cechu. [18](https://www.digitale-sammlungen.de/de/view/bsb10013932?page=393)
-
 ### Klucz i łotr
 
 W 1554 roku spłonął kościół i duża część miasta. Burmistrz Maruffky stanął na rynku i przy wszystkich nazwał Georga Rosenowa łotrem. Rosenow miał trzymać klucz, gdy w ogniu ginęło mienie kościoła. [16](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=3)
@@ -127,6 +119,14 @@ Rosenow bronił się przed sądem. Klucz do drzwi, powiedział, miał nauczyciel
 ![Kto miał klucz](assets/klucz1554.webp)
 
 Rektor Brennecke streszcza spór burmistrza z Rosenowem. [16](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=3)
+
+### Pastor w cechu krawców
+
+W 1557 roku pastor Ambrosius Rosenow zapisał się do krawców. Cech nosił swoich zmarłych do grobu, a on chciał zapewnić pogrzeb sobie i rodzinie. Gdyby nie ten wpis, nikt by dziś nie znał jego imienia. [18](https://www.digitale-sammlungen.de/de/view/bsb10013932?page=393)
+
+![Pastor zapisany do krawców](assets/krawcy1557.webp)
+
+„O tym człowieku nic by nie wiedziano”, gdyby nie księga cechu. [18](https://www.digitale-sammlungen.de/de/view/bsb10013932?page=393)
 
 ### Sto dwadzieścia siedem domów
 
