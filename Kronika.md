@@ -1230,6 +1230,12 @@ Poczta miała pół budynku. Naczelnik Tadeusz Tyczyński odbudował resztę do 
 
 Dwaj listonosze jeździli na rowerach do Człuchowa i z powrotem, razem czterdzieści kilometrów. Telefon miało osiem osób i urzędów, między innymi burmistrz i ksiądz. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59939) Tyczyński był naczelnikiem do 1971 roku. W 2000 roku skończył 96 lat i opowiedział to wszystko gazecie. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59939)
 
+### Dziurki na maszynie do szycia
+
+Zaraz po wojnie nie wszystkie znaczki pocztowe miały ząbki i cięto je nożyczkami. Pierwszy naczelnik poczty w Debrznie, Tadeusz Tyczyński, opowiadał, że robił w arkuszu dziurki na maszynie do szycia. [421](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67424)
+
+W 2002 roku powtórzył to gazecie miejscowy zbieracz znaczków, który prowadził w szkole koło. Przez ponad dwadzieścia lat układał z uczniami zbiór o dawnej poczcie w okolicy, a niektóre rzeczy pochodziły z rozbieranych starych domów. Zbiór dostał medale w Wiedniu i Amsterdamie. Najmłodsza była w nim koperta z początku lat dziewięćdziesiątych. Ceny rosły wtedy tak szybko, że poczta nie nadążała z drukiem znaczków i opłatę dopisano słowami. [421](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67424)
+
 ### Cztery nazwy w jednym numerze
 
 Tuż po wojnie poczta używała nazwy „Frydląd koło Człuchowa”. Drugi Frydląd leżał koło Wałcza, a Frydlant koło Wałbrzycha. [147](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS059403_1945_001) W grudniu 1946 roku „Monitor Polski” ogłosił nazwę urzędową: Debrzno. [145](https://monitorpolski.gov.pl/M1946143000001.pdf#page=6) Najpewniej wzięto ją od sąsiedniej wsi.
@@ -1304,13 +1310,25 @@ Debrzno w liczbach, 1966–1970. W 1968 roku nagle maleje powierzchnia. [156]
 
 ### Mistrz gospodarności
 
-Za 1970 rok Debrzno wygrało wojewódzki konkurs na najlepiej prowadzone małe miasto. [151](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70798) Dostało sześćset tysięcy złotych. [152](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71011) W mieście było wtedy 3557 ludzi, 678 telewizorów, pięć taksówek i ani jednego mieszkania z gazem z sieci. [156](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
+Za 1970 rok Debrzno wygrało wojewódzki konkurs na najlepiej prowadzone małe miasto. [151](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70798) Dostało sześćset tysięcy złotych. [152](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71011) W mieście było wtedy 3557 ludzi, 678 telewizorów, pięć taksówek i ani jednego mieszkania z gazem z sieci. [156](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) Telewizorów było tu dużo już wcześniej. W 1967 roku gazeta podała, że w 1965 roku Debrzno miało ich najwięcej na tysiąc mieszkańców ze wszystkich miast województwa koszalińskiego. Dlaczego, nie próbowała zgadywać. [422](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66717)
 
 ### Wianek z lipowej dzieży
 
 W 1947 roku pewna rodzina kupiła piekarnię w Chojnicach. Sześć lat później ją straciła. Jak, tego opis nie wyjaśnia. W styczniu 1971 roku zaczęła piec w Debrznie. [205](https://www.gov.pl/web/rolnictwo/wianek-debrznenski)
 
 Jej specjalność to ciasto drożdżowe w kształcie wianka, z białym serem i lukrem. Ma osiemnaście centymetrów średnicy. Od początku wyrabia się je w tej samej dzieży z lipowego drewna. 18 maja 2007 roku wianek debrzneński trafił na polską listę produktów tradycyjnych. [205](https://www.gov.pl/web/rolnictwo/wianek-debrznenski)
+
+### Namiot nad jeziorem
+
+W sierpniu 1971 roku gazeta opisała małżeństwo z Warszawy, które rozbiło na kilka dni namiot nad jeziorem w Debrznie. Ich syn zaprzyjaźnił się z harcerzami z pobliskiej stanicy i nie chciał wyjeżdżać. Rodzice chwalili spokój, bo innych turystów prawie nie było. Nad wodą stały pomosty i skocznia, a w świetlicy można było kupić bułkę albo herbatę. [423](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71142)
+
+Narzekali na jarzyny i owoce. „Piła jest blisko Wałcza. Tam kupowałam jabłka ładniejsze i o kilka złotych tańsze. Dlaczego?”, pytała pani z Warszawy. [423](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71142)
+
+### Firanki spięte agrafkami
+
+W październiku 1973 roku gazeta opisała list z Debrzna o przecenach w sklepach gminnej spółdzielni. Czytelniczka pisała, że sklepy są wtedy zamknięte, a w środku „nasze panie, zatrudnione w biurach” przebierają odzież i „nawet firanki agrafkami spinają”. Do sprzedaży miało trafiać następnego dnia to, co było gorsze i droższe. [424](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73398)
+
+Inspekcja handlowa sprawdziła jeden sklep i niczego takiego nie stwierdziła. Znalazła tylko towary bez cen. Gazeta zauważyła, że podczas kontroli trudno zaprosić znajomych i spiąć firanki. Dodała jednak, że ma wiele takich sygnałów i nie chodzi o jeden sklep ani jedno miasto. [424](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73398)
 
 ### Osiemset hektarów
 
@@ -1319,6 +1337,12 @@ W 1981 roku rolnicy zażądali ziemi od miejscowego pegeeru. Najpierw ośmiuse
 ### Chleb za szybą
 
 W piątek 22 marca 1985 roku reporter szukał w Debrznie chleba. W sklepie na rynku skończył się około drugiej po południu. W następnym leżał na półce. Było go dobrze widać przez szybę, bo sklep był zamknięty. Trzeci sklep zamykano o pierwszej. Chleb był jeszcze w pawilonie na osiedlu, ale tego dnia skończono tam pracę wcześniej, bo zachorował personel. W drogerii stały na wiosnę kije do hokeja. Wódki było szesnaście gatunków. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3349)
+
+### Kołowrotki chodzą po domach
+
+W 1984 roku koło gospodyń z Debrzna zaprosiło na jeden dzień gospodynie z Parchowa, jako pierwsze w województwie, jak podała gazeta. Goście obejrzeli Izbę Pamiątek Gospodarskich z krosnami, żarnami, masielnicami i kołowrotkami. „Nasze kołowrotki z izby nie stoją bezczynnie. Jesienią krążą po domach z rąk do rąk”, mówiła przewodnicząca. Wiosną 1985 roku kobiety z Debrzna pojechały z rewizytą do Parchowa. [425](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3513)
+
+Na początku 1985 roku z pomysłu koła powstał też zespół, w którym kobiety śpiewały i grały. W kwietniu ćwiczył do pierwszego występu, ale nie miał jeszcze nazwy. Gazeta prosiła czytelników o propozycje. [426](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3356)
 
 ### Dwa kina
 
@@ -1348,6 +1372,12 @@ Od 1992 roku Debrzno przyjaźni się z niemieckim Weinbach. Zaczął to mieszk
 
 W 1352 roku rzeczka przy mieście nazywała się Dobernicz. [1](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10102_300.167990010/page/n13) Dziś to Debrzynka. W 2000 roku miejscowe stowarzyszenie dostało piętnaście tysięcy złotych na urządzenie jej doliny. Miały powstać szlaki, ławki i wiaty. [160](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59876) Z Austrii przyjechał młyn, w którym zboże mielą kamienie. [161](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67384) W 2005 roku stowarzyszenie dostało pierwszą nagrodę w Polsce za „zielone biuro”. [169](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81966)
 
+### Wygrywa ten, kto jedzie wolniej
+
+W sierpniu 2000 roku na pierwszy zlot motocykli nad jezioro Żuczek przyjechało stu sześćdziesięciu miłośników takich maszyn. Był tam też konkurs wolnej jazdy. [427](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59876) Wygrywa w nim ten, kto jedzie wolniej. Rok później w finale stara polska WFM pokonała japońską yamahę. Potem kierowcy zamienili się motocyklami i WFM znowu była lepsza. [428](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67604)
+
+W 2009 roku na dziesiąty zlot przyjechało około tysiąca stu motocykli i na kilkadziesiąt minut zablokowały ulice w środku miasta. Organizatorzy przyznali, że więcej ludzi nad jeziorem się nie zmieści. [429](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82451)
+
 ### Tysiąc osób na jednym zdjęciu
 
 9 czerwca 2002 roku mieszkańcy i goście ustawili się do wspólnej fotografii. Przyszło ponad tysiąc osób. [163](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67400)
@@ -1359,6 +1389,12 @@ Nie wszystkim się udało. W 2003 roku reporter pojechał do Boboszewa. Po upa
 ### Melodia zależy od pory roku
 
 Na Wielkanoc 2006 roku na wieży kościoła zagrały nowe zegary. Jeden podarowała niemiecka parafia, drugi kupiła gmina. Grają co pół godziny. Melodia zależy od pory dnia i roku. W południe jest to „Anioł Pański”, a na Boże Narodzenie kolędy. [172](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81579)
+
+### Dwie tarcze
+
+Na początku 2007 roku znawcy wojska mówili, że dawne lotnisko pod Debrznem najlepiej nadaje się na bazę amerykańskich rakiet, część tarczy antyrakietowej. Kilka miesięcy wcześniej Amerykanie prowadzili tam badania geologiczne. Burmistrz liczył na pracę i ruch w sklepach. Większość mieszkańców, którzy rozmawiali z telewizją TVN24, też widziała więcej zysków niż strat. [431](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82039) Przez kilka miesięcy przyjeżdżały tu ekipy telewizyjne z całego świata. [433](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82276) W czerwcu reporter nie znalazł już w Debrznie i okolicy ani jednego zwolennika tego planu, a ochroniarz z lotniska w bazę nie wierzył. „Fabryk to miało tu powstać już chyba z pięć”, powiedział. [432](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82057) Pod koniec roku gazeta podała, że baza ma stanąć w Redzikowie koło Słupska. [433](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82276)
+
+Gazeta przypomniała, że jedna „Tarcza” już tu była. Tak nazwano ćwiczenia wojsk Układu Warszawskiego w 1976 roku. W jednostce pod miastem byli wtedy żołnierze z Czechosłowacji i NRD. Miejscowy zbieracz znaczków miał po nich chustę z emblematami i kartę, którą poczta wojskowa ostemplowała we wrześniu 1976 roku. [430](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82041)
 
 ### Baszta Czarownic
 
@@ -1696,11 +1732,23 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1970** — Pierwsze miejsce wśród małych miast województwa. [151](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70798)
 
+**24 VIII 1971** — W gazecie rozmowa z rodziną, która rozbiła namiot nad jeziorem. [423](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71142)
+
+**19 X 1973** — Gazeta opisuje list o przecenach w sklepach. Kontrola nie potwierdziła zarzutów. [424](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73398)
+
+**IX 1976** — Na lotnisku wojska Układu Warszawskiego, ćwiczenia „Tarcza 76”. [430](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82041)
+
+**1984** — Koło gospodyń zaprasza gospodynie z Parchowa. [425](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3513)
+
 **31 I 1989** — Koniec pułku lotniczego. [138](https://pl.wikipedia.org/wiki/11_Pu%C5%82k_Lotnictwa_My%C5%9Bliwskiego_OPL)
+
+**VIII 2000** — Pierwszy zlot motocykli nad jeziorem Żuczek. [427](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59876)
 
 **28 VI 2002** — Zamknięto bramy jednostki. [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67403)
 
 **Wielkanoc 2006** — Nowe zegary na wieży kościoła. [172](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81579)
+
+**9 II 2007** — Gazeta: lotnisko pod Debrznem wśród miejsc na bazę amerykańskich rakiet. [431](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82039)
 
 **28 VI 2014** — Otwarcie odnowionej Baszty Czarownic. [189](https://stowdeb.pl/otwarcie/)
 
@@ -3234,6 +3282,45 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 420. [„Die Presse”, Toruń, nr 100, IV 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_100_169735/page/n1) · DE  
    Wiadomość z Debrzna z 26 kwietnia: w sobotę wieczorem spłonęły domy Leo Picha i Hensla. — Odczyt ze skanu · XII 2026
+
+421. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 X 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67424) · PL  
+   S. 10: zbiór filatelistyczny szkoły w Debrznie i wspomnienie pierwszego naczelnika poczty. — Tekst rozpoznany maszynowo · XII 2026
+
+422. [Głos Koszaliński, 26–27 VIII 1967, nr 205](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66717) · PL  
+   S. 5: miasta województwa w liczbach, o telewizorach w Debrznie. — Tekst rozpoznany maszynowo · XII 2026
+
+423. [Głos Słupski, 24 VIII 1971, nr 236](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71142) · PL  
+   S. 5: rozmowy z turystami, wśród nich z małżeństwem z Warszawy, spotkanym w Debrznie. — Tekst rozpoznany maszynowo · XII 2026
+
+424. [Głos Słupski, 19 X 1973, nr 292](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73398) · PL  
+   S. 7: „»Zapobiegliwym« – ku przestrodze”, list z Debrzna i wynik kontroli. — Tekst rozpoznany maszynowo · XII 2026
+
+425. [Głos Pomorza, 3–4 VIII 1985, nr 179](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3513) · PL  
+   S. 11: „Wizyty i rewizyty”, o kołach gospodyń z Debrzna i Parchowa. — Tekst rozpoznany maszynowo · XII 2026
+
+426. [Głos Pomorza, 3 IV 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3356) · PL  
+   S. 8: nowy zespół kobiet w Debrznie, jeszcze bez nazwy. — Tekst rozpoznany maszynowo · XII 2026
+
+427. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 18 VIII 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59876) · PL  
+   S. 1: pierwszy zlot motocykli w Debrznie. — Tekst rozpoznany maszynowo · XII 2026
+
+428. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 10 VIII 2001, nr 32 (145)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67604) · PL  
+   S. 7: drugi zlot motocykli w Debrznie, konkurs wolnej jazdy. — Tekst rozpoznany maszynowo · XII 2026
+
+429. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 14 VIII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82451) · PL  
+   S. 8: dziesiąty zlot motocykli w Debrznie. — Tekst rozpoznany maszynowo · XII 2026
+
+430. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 23 II 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82041) · PL  
+   S. 4: „Tarcza kartami pisana”, pamiątki z ćwiczeń „Tarcza 76”. — Tekst rozpoznany maszynowo · XII 2026
+
+431. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 II 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82039) · PL  
+   S. 3: lotnisko pod Debrznem wśród miejsc na bazę rakiet. — Tekst rozpoznany maszynowo · XII 2026
+
+432. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 15 VI 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82057) · PL  
+   S. 7: „Tarcza nawet im nie w głowie”, wypowiedzi mieszkańców. — Tekst rozpoznany maszynowo · XII 2026
+
+433. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 28 XII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82276) · PL  
+   S. 2: przegląd roku, o ekipach telewizyjnych w Debrznie. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
