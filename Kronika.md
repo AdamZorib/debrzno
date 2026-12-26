@@ -518,6 +518,12 @@ Latem 1898 roku staw młyński w Debrznie zamienił się w bagno. Woda w stu
 
 W maju 1895 roku rowerzyści z Debrzna zaprosili kolegów z sąsiednich miast. Chcieli założyć wspólny związek. Była brzydka pogoda i przyjechało mało ludzi. Wybrano więc tylko tymczasowy zarząd i umówiono się na czerwiec w Człuchowie. [234](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_124_257354/page/n4) Pod koniec sierpnia 1898 roku Debrzno miało już własne towarzystwo rowerzystów. Należało do niego piętnaście osób. Na czele stał doktor Swietlik, a kasy pilnował cukiernik Radtke. Przyjmowano też kobiety. [233](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_205_259263/page/n1)
 
+### Rozmowa zamiast telegramu
+
+We wrześniu 1898 roku gazeta z Grudziądza ogłosiła, że z telegrafu w Debrznie można już zadzwonić do Człuchowa, [Białego Boru](https://adamzorib.github.io/bialy-bor/) i ponad trzydziestu innych miejscowości. Trzy minuty na odległość do 50 kilometrów kosztowały 25 fenigów. Przywołanie rozmówcy kosztowało drugie tyle. [275](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
+
+Gazeta porównała ceny. Za 50 fenigów były pytanie i odpowiedź od razu. Telegram na dziesięć słów z opłaconą odpowiedzią kosztował markę, czasem jeszcze trzeba było dopłacić posłańcowi. [275](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
+
 ### Urna pod pługiem
 
 W październiku 1898 roku mieszczanin Behrendt orał swoje pole i trafił na urnę. Były w niej kości i popiół. Pękła, kiedy wyjmował ją z ziemi. [232](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) Z jakich czasów pochodziła, gazeta nie napisała.
@@ -1093,6 +1099,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1898** — Zepsuta woda zatrzymuje browar. [231](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_190_259248/page/n1)
 
 **31 VIII 1898** — Towarzystwo rowerzystów ma piętnastu członków. [233](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_205_259263/page/n1)
+
+**30 IX 1898** — Gazeta: z Debrzna można już zadzwonić do Człuchowa i Białego Boru. [275](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
 **X 1898** — Kupcy postanawiają nie dawać prezentów. [230](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_242_259303/page/n1)
 
@@ -2240,6 +2248,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 274. [„Die Presse”, Toruń, nr 48, 1915](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_048_168923/page/n1) · DE  
    Wiadomość z Debrzna z 23 lutego: pożar przy rynku — Odczyt ze skanu · XII 2026
+
+275. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
+   Wiadomość z 30 września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
