@@ -960,6 +960,8 @@ Gazeta opisała też jego życie. Urodził się w 1842 roku w Prusach Wschodn
 
 2 lipca 1916 roku Barkowscy świętowali złote wesele. Dostali medal, a z miasta i z okręgu kościelnego przyszło wiele życzeń. Gazeta chwaliła także żonę pastora. Od 34 lat pomagała w Debrznie potrzebującym. [418](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_155_169790/page/n6) Jej imienia nie podała.
 
+Pod koniec maja 1918 roku gazeta podała, że superintendentem został pastor Endemann z [Sąpolna](https://adamzorib.github.io/sapolno/#dom). [436](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_125_170422/page/n2) Kiedy i dlaczego Barkowski przestał nim być, nie napisała.
+
 ### Pożar przed Wielkanocą
 
 W sobotę 22 kwietnia 1916 roku wieczorem spłonęły dwa sąsiednie domy. Jeden należał do kupca Leo Picha, drugi do mistrza Hensla, który wyrabiał noże. Wiał silny wiatr i zajęły się już domy obok. Uratowała je ochotnicza straż pożarna. [419](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_100_169735/page/n1)
@@ -1687,6 +1689,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **9 I 1917** — Erich Berndt, dawny właściciel Wolfsgrube, dostaje rok więzienia za handel zajętym zbożem. [434](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_096_170070/page/n5)
 
 **XII 1917** — Gazeta podaje, że aptekę Pod Orłem kupił Karl Strecke z Kłodzka. [435](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_300_170293/page/n1)
+
+**V 1918** — Gazeta podaje, że superintendentem został pastor Endemann z Sąpolna. [436](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_125_170422/page/n2)
 
 **V–VI 1919** — Projekt pokoju oddaje miasto Polsce, traktat zostawia je Niemcom. [104](https://www.digitale-sammlungen.de/de/view/bsb00042820?page=162)
 
@@ -3343,6 +3347,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 435. [„Die Presse”, Toruń, nr 300, XII 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_300_170293/page/n1) · DE  
    Wiadomość z Debrzna z 20 grudnia: sprzedaż apteki Pod Orłem. — Odczyt ze skanu · XII 2026
+
+436. [„Die Presse”, Toruń, nr 125, maj 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_125_170422/page/n2) · DE  
+   Pastor Endemann z Sąpolna mianowany superintendentem okręgu Schlochau. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
