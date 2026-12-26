@@ -484,6 +484,20 @@ We wrześniu 1891 roku w Debrznie stały dwa bataliony piechoty. Jedzenie zdro
 
 Pewien uczeń seminarium poprosił żołnierza, żeby pokazał mu nowy karabin. Żołnierz pomylił naboje. Zamiast ćwiczebnego włożył ślepy, z prochem, i pociągnął za spust. Na lufie była jeszcze zatyczka. Rozleciała się na kawałki i uderzyła w ścianę. Po drodze rozdarła uczniowi surdut na ramieniu i zraniła w rękę jednego z żołnierzy. [236](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_214_245786/page/n1)
 
+### Zwinięte ręczniki
+
+Latem 1892 roku, tuż przed wakacjami, starsi uczniowie seminarium zbili młodszych w sypialni. Bili zwiniętymi ręcznikami. Chcieli, żeby młodsi przepisywali im teksty, a ci odmówili. Nie mieli takiego obowiązku, dodała gazeta. W sierpniu przyszła kara. Trzech starszych, którzy bili najwięcej, nie dopuszczono do egzaminu końcowego. [299](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_192_245944/page/n1)
+
+![Bójka w seminarium](assets/u_bojka1892.webp)
+
+W drugim i trzecim wierszu: starsi bili młodszych zwiniętymi ręcznikami. Pr. Friedland to Debrzno. [299](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_192_245944/page/n1)
+
+### Przedszkole
+
+Jesienią 1892 roku diakonisa, czyli ewangelicka siostra, otworzyła w Debrznie przedszkole. Dzieci uczyły się tam i bawiły. Przychodzić mogły także te z biednych rodzin. Mieszkańcom to się podobało, choć było nowością. [300](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_256_246012/page/n1)
+
+Tej samej jesieni kilku mieszkańców prosiło powiat o pieniądze na studnię na końcu miasta od strony [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/). Sejmik odmówił. [301](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4)
+
 ### Drugi nowy kościół
 
 Katolicy mieli kościół z drewna i gliny, z malowanym sufitem z desek. W 1883 roku jego stan był zły. W wieży tkwił kawałek średniowiecznego muru. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34961_300.67914581/page/n160/mode/1up) Parafia podaje, że stary kościół rozebrano w 1890 roku i modlono się w tymczasowej kaplicy, tam gdzie dziś stoi poczta. [188](https://debrzno-salezjanie.pl/historia-dziela/) Gazeta mówi co innego. W kwietniu 1891 roku budowniczy powiatowy obejrzał stary kościół. W piątek 24 kwietnia władze go zamknęły, a w niedzielę katolicy z Debrzna mieli mszę w [Strzeczonie](https://adamzorib.github.io/strzeczona/). [239](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_097_245541/page/n2) Rozebrano go więc najpewniej dopiero potem.
@@ -1173,6 +1187,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **24 IV 1891** — Władze zamykają stary kościół katolicki. [239](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_097_245541/page/n2)
 
 **IX 1891** — Dwa bataliony w mieście. Wypadek z karabinem. [236](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_214_245786/page/n1)
+
+**VIII 1892** — Trzech uczniów seminarium nie może zdawać egzaminu. [299](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_192_245944/page/n1)
+
+**X 1892** — Gazeta pisze o przedszkolu, które założyła diakonisa. [300](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_256_246012/page/n1)
 
 **29 VI 1895** — Burmistrz rozwiązuje zebranie po słowie o nafcie. [218](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_152_257415/page/n4)
 
@@ -2436,6 +2454,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 298. [„Die Presse”, Toruń, nr 294, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_294_165452/page/n1) · DE  
    Wiadomość z Debrzna z 12 grudnia: pierwszy wynik spisu ludności — Odczyt ze skanu · XII 2026
+
+299. [„Der Gesellige”, Grudziądz, nr 192, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_192_245944/page/n1) · DE  
+   Wiadomość z 16 sierpnia: kara za bicie młodszych uczniów seminarium — Odczyt ze skanu · XII 2026
+
+300. [„Der Gesellige”, Grudziądz, nr 256, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_256_246012/page/n1) · DE  
+   Wiadomość z 29 października: diakonisa zakłada przedszkole — Odczyt ze skanu · XII 2026
+
+301. [„Der Gesellige”, Grudziądz, nr 251, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) · DE  
+   Wiadomość z 23 października: sejmik odmawia pieniędzy na studnię w Debrznie — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
