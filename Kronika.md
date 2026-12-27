@@ -1534,7 +1534,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **30 XII 1375** — Mieszczanie fundują poranną mszę. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**26 II 1385** — Komtur prosi archidiakona, żeby wprowadził księdza do nowej kaplicy Świętego Ducha. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+**26 II 1385** — Komtur prosi archidiakona, żeby wprowadził księdza do kaplicy Świętego Ducha. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 **około 1412** — Komtur Johann Speth wydaje miastu dokument, którego tekstu nie znamy. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
