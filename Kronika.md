@@ -3198,7 +3198,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 3, „Unbequeme Denkmalspflege”: miasto odwoływało się do wszystkich władz, minister spraw wewnętrznych kazał zachować mur, najpilniejsza naprawa ma kosztować prawie 1000 marek. — Odczyt ze skanu · XII 2026
 
 385. [Historia pruskiego pułku piechoty, rozdział „Geschichte des ersten Bataillons”](https://www.digitale-sammlungen.de/de/view/bsb10595465?page=9) · DE  
-   S. 5–6 (obrazy 9–10): batalion majora von Schuttera w Kamieniu Krajeńskim i nocleg w Pr. Friedland z 17 na 18 I 1813. — Tekst rozpoznany maszynowo · XII 2026
+   S. 5–6 (obrazy 9–10): batalion majora von Schuttera w Kamieniu Krajeńskim i nocleg w Pr. Friedland z 17 na 18 I 1813. — Odczyt ze skanu · XII 2026
 
 386. [„Der Gesellige”, Grudziądz, nr 96, 26 IV 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_096_260195/page/n1) · DE  
    Wiadomość z Debrzna z 23 kwietnia: rozruchy, wybite okna, uszkodzona synagoga, dwaj żandarmi. — Odczyt ze skanu · XII 2026
