@@ -68,7 +68,7 @@ W 1446 roku miasto było w połowie puste. Krzyżacy policzyli 90 parceli. Mi
 
 ### Wojna trzynastoletnia
 
-W 1454 roku Prusy zbuntowały się przeciw Krzyżakom i oddały pod opiekę polskiego króla. W marcu Debrzno zaatakował były komtur z Człuchowa. Zaczynał z czterystu ludźmi. Miasto wpadło w jego ręce, gdy miał ich już około ośmiuset. [9](https://www.digitale-sammlungen.de/de/view/bsb11480763?page=34)
+W 1454 roku Prusy zbuntowały się przeciw Krzyżakom i oddały pod opiekę polskiego króla. W marcu Debrzno zaatakował były komtur z Człuchowa. Zaczynał z czterystu ludźmi. Miasto wpadło w jego ręce, gdy miał ich już około ośmiuset. Wezwał też do poddania Czarne i spalił [Lędyczek](https://adamzorib.github.io/ledyczek/#spalony). [9](https://www.digitale-sammlungen.de/de/view/bsb11480763?page=34)
 
 W czerwcu 1455 roku dowódca krzyżacki Kaspar von Nostitz zdobył Czarne. Dziesięciu jego ludzi przebrało się za kobiety z koszami jajek. Kiedy ruszył z Czarnego, Debrzno poddało mu się samo. [10](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=159)
 
@@ -384,7 +384,7 @@ W nocy z 26 na 27 listopada zabili ją na poczcie pod Augsburgiem ludzie, z k
 
 W styczniu 1813 roku resztki wojsk Napoleona uciekały z Rosji. Goniły je wojska rosyjskie. W tym samym czasie nowy pruski batalion szedł spod Grudziądza na Pomorze. Prowadził go major von Schutter. W Kamieniu Krajeńskim Prusacy spotkali marszałka Mortiera i kilkuset ludzi ze starej gwardii Napoleona. 17 stycznia o trzeciej nad ranem zaatakowali tam Kozacy, konni żołnierze rosyjskiego cara. [385](https://www.digitale-sammlungen.de/de/view/bsb10595465?page=9)
 
-Major chciał po prostu iść dalej, do Debrzna. Uciekający Francuzi przepchnęli się jednak przez jego oddział. Prusacy musieli więc osłaniać ich odwrót. Kozacy jechali za nimi godzinę, ale nie zaatakowali. Batalion przenocował w Debrznie i 18 stycznia ruszył w dalszą drogę. [385](https://www.digitale-sammlungen.de/de/view/bsb10595465?page=9) Jak zapamiętali tę noc mieszkańcy, nie wiemy.
+Major chciał po prostu iść dalej, do Debrzna. Uciekający Francuzi przepchnęli się jednak przez jego oddział. Prusacy musieli więc osłaniać ich odwrót. Kozacy jechali za nimi godzinę, ale nie zaatakowali. Batalion zebrał się najpewniej [pod Starym Gronowem](https://adamzorib.github.io/stare-gronowo/#odwrot), a Rosjanie pojechali za Francuzami. Batalion przenocował w Debrznie i 18 stycznia ruszył w dalszą drogę. [385](https://www.digitale-sammlungen.de/de/view/bsb10595465?page=9) Jak zapamiętali tę noc mieszkańcy, nie wiemy.
 
 ### Spinki księdza i medale żołnierzy
 
