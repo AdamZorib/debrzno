@@ -1134,7 +1134,7 @@ Seminarium dla nauczycieli zamknięto w 1924 roku. Zastąpiła je szkoła śre
 
 ### Jaskółki nad jeziorem
 
-W kalendarzu na 1927 rok nauczyciel szkoły średniej Lütkehaus zapraszał na spacer. Pokazywał jezioro, gliniaste skarpy z gniazdami jaskółek i wieżyczkę pałacu w Dobrinie. Zabytków, pisał, prawie nie ma, bo drewniane domy nie wytrzymały pożarów. Została ruina wieży przy bramie i mur z „Steinkloster”. To słowo znaczy „kamienny klasztor”. [107](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/89/)
+W kalendarzu na 1927 rok nauczyciel szkoły średniej Lütkehaus zapraszał na spacer. Pokazywał jezioro, gliniaste skarpy z gniazdami jaskółek i wieżyczkę pałacu w Dobrinie. Zabytków, pisał, prawie nie ma, bo drewniane domy nie wytrzymały pożarów. Została ruina wieży przy bramie i mur z „Steinkloster”. To słowo znaczy „kamienny klasztor”. [107](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/89/) Pałac z wieżyczką stoi do dziś. Zbudowano go w drugiej połowie XIX wieku. Po wojnie zarządzały nim PGR i stacja hodowli roślin. [439](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf) Artykuł z 2026 roku nazywa go zaniedbanym. [440](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-21-2026.pdf)
 
 ![„Steinkloster”](assets/steinkloster1927.webp)
 
@@ -3368,6 +3368,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 438. [„Dziennik Bałtycki”, nr 257 (17329), 3–4 XI 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71339) · PL  
    S. 8: Piotr Furtak, sylwetka księdza Marka Barejki z Debrzna. — Tekst rozpoznany maszynowo · XII 2026
+
+439. [„Osorya” nr 2 (17) 2025, o pałacu w Debrznie-Wsi](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-17-2025.pdf) · PL  
+   S. 7–8: budowa w drugiej połowie XIX wieku, zarządcy po 1945 roku. — Opracowanie wtórne · odczyt XII 2026
+
+440. [Jacek W. Włodarczyk, „Zapomniana katastrofa lotnicza”, „Osorya” nr 2 (21) 2026](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-21-2026.pdf) · PL  
+   S. 13: „zaniedbany pałac Wilckensów w Debrznie-Wsi”. — Opracowanie wtórne · odczyt XII 2026
 
 ## O opracowaniu
 
