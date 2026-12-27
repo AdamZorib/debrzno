@@ -8,7 +8,9 @@ Debrzno ma prawa miejskie od 1354 roku. Przez ponad sto lat należało do Krzy�
 
 ### Koń za trzy grzywny
 
-9 września 1346 roku komtur z [Człuchowa](https://adamzorib.github.io/czluchow/) dał swojemu wiernemu słudze Tylonowi cztery łany „na polu Fredeland”. Tylo miał za to służyć konno, na koniu wartym trzy grzywny. Miał też stawiać umocnienia i naprawiać stare. Raz w roku oddawał funt wosku. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+9 września 1346 roku komtur z [Człuchowa](https://adamzorib.github.io/czluchow/) dał swojemu wiernemu słudze Tylonowi cztery łany „na polu Fredeland”. Tylo miał za to służyć konno, na koniu wartym trzy grzywny. Miał też pomagać przy budowie nowych umocnień, a stare naprawiać albo burzyć. Raz w roku oddawał funt wosku i jeden denar koloński albo pięć chełmińskich. Ziemię dostał na prawie magdeburskim. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-19)
 
 Wśród świadków jest brat Leykot, „zarządca we Fredeland”. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) To najstarsza wiadomość o tym miejscu, jaką znamy. Osada z krzyżackim urzędnikiem istniała więc osiem lat przed miastem.
 
@@ -16,7 +18,9 @@ Wśród świadków jest brat Leykot, „zarządca we Fredeland”. [2](https://p
 
 Może miasto miało powstać gdzie indziej. Tak przypuszczał ksiądz Paul Panske, badacz tutejszych dokumentów. W 1340 roku Krzyżacy pozwolili na wolny targ w [Strzeczonie](https://adamzorib.github.io/strzeczona/), kilka kilometrów stąd. Miasta tam jednak nie było. [1](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10102_300.167990010/page/n13)
 
-22 listopada 1354 roku wielki mistrz Winrich von Kniprode nadał prawa miejskie Debrznu. Dał mu 150 włók ziemi z jeziorami i łąkami. Osiem dostał [sołtys](https://adamzorib.github.io/czarne/slownik.html#wojt), sześć proboszcz, a cztery Ludwik z Anklam, za służbę. Piętnaście było wspólnych. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-51)
+
+W listopadzie 1354 roku wielki mistrz Winrich von Kniprode nadał prawa miejskie Debrznu. Wydawca podał 22 listopada. W dokumencie stoi jednak „najbliższa sobota po świętym Marcinie”, czyli najpewniej 15 listopada. Dał mu 150 włók ziemi z jeziorami i łąkami. Osiem dostał [sołtys](https://adamzorib.github.io/czarne/slownik.html#wojt), sześć proboszcz, a cztery Ludwik z Anklam, za służbę. Piętnaście było wspólnych. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 Z każdej włoki czynszowej mieszczanie oddawali co roku dziesięć korców zboża i dwie kury. Czynsz z łaźni dzielono na trzy części: dla Krzyżaków, sołtysa i miasta. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W 1664 roku urzędnicy króla zapytali o to zboże. [26](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
@@ -28,13 +32,25 @@ Początek przywileju w druku z 1921 roku. Winrich von Kniprode daje miastu pr
 
 Miasto nazywało się Friedland, po polsku Frydląd. Debrzno to nazwa wsi za rzeczką, po niemiecku Dobrin. Jeszcze w XVII wieku pisano, że granica miasta biegnie „aż do ściany wsi Debrzno”, czyli do jej granicy. [17](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=3) Sama rzeczka już w 1352 roku nazywała się Dobernicz. [1](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10102_300.167990010/page/n13) Dopiero po 1945 roku miasto przejęło nazwę wsi. W tej kronice piszemy Debrzno także o dawnym Friedlandzie.
 
+### Pół młyna i ryby na obiad
+
+25 lutego 1361 roku Konrad Ludekonis dostał od komtura Heinricha de Thaba pół młyna w Debrznie. Mógł go zostawić dzieciom. Co roku na świętego Marcina, 11 listopada, miał odwozić na zamek w Człuchowie pięćdziesiąt dwie i pół miary żyta. Do tego tyle samo słodu, czyli skiełkowanego ziarna na piwo. [450](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-77)
+
+Wolno mu było łowić ryby w zamkowej części stawu przy młynie. Ale tylko małym sprzętem i tylko tyle, ile trzeba na własny stół. [450](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Czyja była druga połowa młyna, dokument nie mówi. W 1446 roku młyn w Debrznie płacił zamkowi najwięcej z dziewięciu młynów na liście, cztery i pół grzywny co kwartał. [8](https://doi.org/10.15762/ZH.2017.38)
+
 ### Poranna msza
 
-W 1375 roku mieszczanie złożyli się na poranną mszę. Zebrali pięćdziesiąt grzywien. Drugie tyle dołożył pleban z [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/). Pieniądze dla księdza wypłacano w ratuszu. Proboszcz dostawał co roku pół grzywny, bo przez nową mszę mogło mu ubyć ofiar. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+W 1375 roku mieszczanie złożyli się na poranną mszę. Zebrali pięćdziesiąt grzywien. Drugie tyle dołożył pleban z [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/). Nazywał się Heynrich i sam miał tę mszę odprawiać, do końca życia. Ratusz miał mu za to płacić dziesięć grzywien rocznie. Proboszcz w Debrznie dostawał co roku pół grzywny, bo przez nową mszę mogło mu ubyć ofiar. Po śmierci Heynricha dziesięć grzywien miał przejąć proboszcz i utrzymywać za nie kapelana. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-112)
 
 ### List do kronikarza
 
-Najpóźniej w 1385 roku pleban, burmistrz i rajcy ufundowali kaplicę Świętego Ducha. Komtur z Człuchowa poprosił archidiakona gnieźnieńskiego Jana, żeby wprowadził tam księdza Mikołaja. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Zdaniem Panskego był to Janko z Czarnkowa. To autor znanej kroniki Polski z XIV wieku.
+Najpóźniej w 1385 roku pleban, burmistrz i rajcy zapewnili kaplicy Świętego Ducha dziesięć grzywien rocznie. Wydawca uważał, że właśnie ją ufundowali. Komtur z Człuchowa poprosił archidiakona gnieźnieńskiego Jana, żeby wprowadził tam księdza Mikołaja. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Zdaniem Panskego był to Janko z Czarnkowa. To autor znanej kroniki Polski z XIV wieku.
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-145)
 
 Kaplica należała do szpitala, czyli przytułku dla ubogich i chorych. Działał on już w 1388 roku. [17](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=3) W 1668 roku już go nie było. [18](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=3) Gdzie stała kaplica? W 1755 roku nikt w mieście tego nie wiedział. [19](https://www.digitale-sammlungen.de/de/view/bsb10013932?page=393) „Słownik geograficzny” z 1881 roku podaje jednak miejsce: zaraz za miastem, przed złotowską bramą. Skąd to wiadomo, nie pisze. [30](https://www.digitale-sammlungen.de/de/view/bsb11523032?page=437)
 
@@ -50,21 +66,37 @@ Jest i taki wpis, z lat 1425–1431. Wójt kazał połamać kołem jakiegoś p
 
 25 czerwca 1410 roku komtur z Człuchowa pisał list z Debrzna. Stał z wojskiem na granicy. Trzy tygodnie później Krzyżacy przegrali pod Grunwaldem. [7](https://archive.org/details/voigt-geschichte-preussens.-bd.-7-1836)
 
-Debrzno zostało przy nich. W 1413 roku wielki mistrz Heinrich von Plauen podziękował miastu. Mieszczanie, napisał, „bronili się jak nieustraszeni, zacni ludzie”. Zwolnił ich „na wieczne dni” z czynszu za las Babusch, z którego już korzystali. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W XVII wieku miasto broniło tego lasu przed sąsiadem z Gronowa. [18](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=3)
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-166)
+
+Debrzno zostało przy nich. W 1413 roku wielki mistrz Heinrich von Plauen podziękował miastu. Mieszczanie, napisał, „bronili się jak nieustraszeni, zacni ludzie”. Zwolnił ich „na wieczne dni” z czynszu za las Babusch, z którego już korzystali. Do tej pory płacili za niego siedemnaście i pół grzywny rocznie. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W XVII wieku miasto broniło tego lasu przed sąsiadem z Gronowa. [18](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=3)
 
 ![Las Babusch „na wieczne dni”](assets/babusch1413.webp)
 
 Wielki mistrz zwalnia mieszczan z czynszu za las. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+Około 1412 roku miasto dostało jeszcze jeden dokument. Wydał go komtur Johann Speth, który rządził w Człuchowie od listopada 1411 co najmniej do lipca 1413 roku. Tekstu nie znamy. Wiemy o nim z lustracji, czyli królewskiej kontroli dóbr, z 1564 roku. Według niego starosta w Człuchowie dostawał wtedy opłatę od 93 placów pod domy. Od każdego należało się osiem i dwie trzecie grosza, razem 26 złotych i 26 groszy. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
 ### Wójtowa Anna upomina się o swoje
 
 Wójtostwo można było odziedziczyć i sprzedać. W 1444 roku połowa przypadła Krzyżakom po śmierci właściciela. O drugą upomniała się wójtowa Anna Lentze. Komtur zapłacił jej pięćdziesiąt grzywien, i to „lichych”. Rok później nowy wójt sprzedał urząd za dwieście dobrych. [17](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=3)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-184)
+
+Kupił go Hans Clausfeld. [17](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=3) Ale w księdze zakonu został brudnopis dokumentu z 9 grudnia 1446 roku. Wielki mistrz Konrad von Erlichshausen daje w nim to samo wójtostwo Paulowi Wolffowi, za wierną służbę. Do urzędu należało osiem łanów bez czynszu. Wolff miał też dostawać co trzeci fenig z sądu i z miejskiej łaźni. Za to na każde wezwanie miał ruszać na wojnę w zbroi, na koniu wartym sześć dobrych grzywien. [451](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Czy Wolff objął urząd, nie wiemy. Na liście wójtów, którą ułożył rektor Paul Brennecke, nie ma go wcale. Do około 1456 roku jest tam Clausfeld. W 1457 roku wójtową nazywano jego żonę Hedwig, najpewniej już wdowę. [17](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=3)
 
 W 1830 roku Benwitz z Chojnic napisał, że w Debrznie był też krzyżacki zamek. Jego zdaniem mieszkał w nim najpewniej wójt podległy komturowi z Człuchowa. Gdzie ten zamek stał, nikt już wtedy nie wiedział. [437](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=48) Czy naprawdę istniał, nie wiemy.
 
 ### Co druga parcela pusta
 
 W 1446 roku miasto było w połowie puste. Krzyżacy policzyli 90 parceli. Mieszkano na 46. [8](https://doi.org/10.15762/ZH.2017.38) Dlaczego, spis nie mówi. Może przez wojny. W tym samym roku komtur z Człuchowa pisał o Związku Pruskim, czyli przymierzu szlachty i miast, które bały się o swoje prawa pod rządami Krzyżaków. Zapewniał, że Debrzno, Człuchów i Czarne wcale do niego nie należały. [364](https://archive.org/details/voigt-geschichte-preussens.-bd.-8-1838/page/n111/mode/1up)
+
+Dwanaście lat wcześniej, we wrześniu 1434 roku, komtur z Człuchowa pisał do wielkiego komtura o umacnianiu miasta. W tym samym liście była mowa o pokoju z Polską i o cenach zboża. Tak streszcza jego list [katalog archiwum w Berlinie](https://adamzorib.github.io/czarne/listy-z-zamku.html#oba-6864). [456](https://www.deutsche-digitale-bibliothek.de/item/KTU5HARV5JBFXFIYUZUNTZ4M2VQP3FFN)
+
+### Bory, barcie i las Babusch
+
+W lipcu 1450 roku komtur z Człuchowa pisał do wielkiego mistrza o oględzinach lasu Babusch. To ten las, z którego miasto od 1413 roku korzystało bez czynszu. [457](https://www.deutsche-digitale-bibliothek.de/item/PNTBAUU3K42R3IMD6B3T6L7P5NPRQOGH) W lipcu 1451 roku komtur miał sprawę z mieszczaninem z Debrzna, synem sołtysa z [Cierzni](https://adamzorib.github.io/cierznie/). Chodziło o bory i barcie, czyli drzewa z dzikimi pszczołami, w [Prusinowie](https://adamzorib.github.io/prusinowo/) i Rozworach. [458](https://www.deutsche-digitale-bibliothek.de/item/53YN63VJCYXEQWCTXUV4FPSN3EE22VDI) Kto miał rację, [opisy listów w katalogu archiwum](https://adamzorib.github.io/czarne/listy-z-zamku.html#oba-10817) nie mówią.
 
 ### Wojna trzynastoletnia
 
@@ -184,7 +216,7 @@ W Debrznie było wielu sukienników. Stara księga ich czeladników wymienia mi
 
 ### Potop
 
-W 1655 roku Szwedzi wrócili. Generał Horn zajął Tucholę, Chojnice i Debrzno. W 1659 roku przez miasto szedł z wojskiem Adolf Jan, brat szwedzkiego króla. Ruszył z [Czarnego](https://adamzorib.github.io/czarne/miasto/) przez Debrzno do Człuchowa i Chojnic i zabrał stamtąd szwedzkie załogi. Stary rękopis z Debrzna dodaje, że od 1659 do 1666 roku miasto znosiło jeszcze polskie i inne wojska. Czasem stały tu długo. [367](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=567)
+W 1655 roku Szwedzi wrócili. Generał Horn zajął Tucholę, Chojnice i Debrzno. W 1659 roku przez miasto szedł z wojskiem Adolf Jan, brat szwedzkiego króla. Zdobył Chojnice, minął Człuchów i doszedł do [Czarnego](https://adamzorib.github.io/czarne/miasto/). Potem przez Debrzno wrócił do Chojnic i zabrał stamtąd swoją załogę. [443](https://www.digitale-sammlungen.de/de/view/bsb11157816?page=28) Z Człuchowa Szwedzi odeszli już w 1657 roku. [443](https://www.digitale-sammlungen.de/de/view/bsb11157816?page=28) Stary rękopis z Debrzna dodaje, że od 1659 do 1666 roku miasto znosiło jeszcze polskie i inne wojska. Czasem stały tu długo. [367](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=567)
 
 ### Kobieta, przy której zabrakło sędziów
 
@@ -230,7 +262,7 @@ Pisarz miejski żałuje dwóch łososi. Druk z 1886 roku. [18](https://www.dig
 
 ### Na klęczkach, z palcami w górze
 
-Granicę trzeba było jeszcze wytyczyć. 17 listopada 1681 roku stanęli przy niej królewscy komisarze. Strumień, który ją wyznaczał, wysechł. Burmistrz, ławnik i pięciu mieszczan uklękło, podniosło palce i przysięgło, którędy płynął. Na kamieniach wykuto krzyże. [17](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=3)
+Granicę trzeba było jeszcze wytyczyć. 17 listopada 1681 roku stanęli przy niej królewscy komisarze. Strumień, który ją wyznaczał, wysechł. Burmistrz Matthias Nitze, ławnik i pięciu mieszczan uklękło, podniosło palce i przysięgło, którędy płynął. Na kamieniach wykuto krzyże. [17](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=3)
 
 ### Skok do płonącej piwnicy
 
@@ -258,7 +290,7 @@ Miasto obiecało odbudować najpierw kościół katolicki, a potem ratusz. Lute
 
 W 1716 roku biskupi urzędnik pozwał za to miasto. Wygrał trzy razy. Budynek miał być zburzony siłą. Trzy razy przyjeżdżano wykonać wyrok i trzy razy nic z tego nie wyszło. W 1723 roku król August II zabronił burzenia. [19](https://www.digitale-sammlungen.de/de/view/bsb10013932?page=393) Miasto ocaliło kościół i zostało z długami.
 
-Tak opowiadał to Gödtke, burmistrz Chojnic i luteranin. Drugiej strony nie znamy. Wiadomo tylko, że w 1724 roku wezwano proboszcza Lakinskiego, bo sfałszował dwa rozkazy króla przeciw miastu. Proboszczem jednak został, dzięki „wstawiennictwu dobrych przyjaciół”. [18](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=3)
+Tak opowiadał to Gödtke, burmistrz Chojnic i luteranin. Drugiej strony nie znamy. Wiadomo tylko, że w 1724 roku wezwano proboszcza Lakinskiego, bo sfałszował dwa rozkazy króla przeciw miastu. Proboszczem jednak został, najpewniej dzięki „wstawiennictwu dobrych przyjaciół”. [18](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=3)
 
 ### Biedny chłopiec wraca z organami
 
@@ -452,7 +484,7 @@ W czerwcu 1857 roku gazeta z Berlina napisała o burmistrzu Schleglu z „P
 
 Sąd we Friedlandzie w Prusach Wschodnich sprzedaje rzeczy byłego burmistrza Schlegla. [380](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MLSZPAFE7HYJ5ZIIH7F4VFINKFYXDY43?issuepage=4)
 
-W Debrznie rządził kto inny. W 1846 roku burmistrzem był Kossak. [103](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=152) W 1856 roku wybrano na dwanaście lat Dannebauma, który studiował teologię. [102](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=150) Pomógł potem założyć miejską szkołę średnią. Burmistrzem był w końcu ponad trzydzieści lat. Na początku 1889 roku poprosił o zwolnienie, bo był już stary. Radni się zgodzili. Miał odejść 1 października. [443](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_049_154166/page/n1) Zmarł 13 kwietnia 1890 roku, już na emeryturze. [62](https://archive.org/details/kpbc.umk.pl.1764_Programm_des_vollberechtiger_1891_001_242977)
+W Debrznie rządził kto inny. W 1846 roku burmistrzem był Kossak. [103](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=152) W 1856 roku wybrano na dwanaście lat Dannebauma, który studiował teologię. [102](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=150) Pomógł potem założyć miejską szkołę średnią. Burmistrzem był w końcu ponad trzydzieści lat. Na początku 1889 roku poprosił o zwolnienie, bo był już stary. Radni się zgodzili. Miał odejść 1 października. [444](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_049_154166/page/n1) Zmarł 13 kwietnia 1890 roku, już na emeryturze. [62](https://archive.org/details/kpbc.umk.pl.1764_Programm_des_vollberechtiger_1891_001_242977)
 
 ### Dwudziestu baptystów
 
@@ -469,6 +501,10 @@ Pod koniec marca mówił o tym w pruskim sejmie poseł Diesterweg. Według nie
 W okolicy brakowało ewangelickich nauczycieli. Miasto dużo obiecało i dało lokal, więc szkoła, która ich kształciła, trafiła do Debrzna. [96](https://www.digitale-sammlungen.de/de/view/bsb10518015?page=267) Nazywała się seminarium. Otwarto ją 1 października 1864 roku. Pierwszym dyrektorem został pastor Schultz z Sypniewa. [97](https://www.digitale-sammlungen.de/de/view/bsb10014936?page=229) Własny gmach zbudowano w latach 1867–1870. [43](https://www.digitale-sammlungen.de/de/view/bsb11463860?page=136)
 
 Nauka trwała trzy lata. W pierwszym roku było trzydzieści dwie godziny lekcji w tygodniu i jeszcze trzy godziny pracy w ogrodzie. Uczono się religii, niemieckiego, śpiewu, gimnastyki i gry na skrzypcach. Starsi uczniowie nie mieli już lekcji fortepianu, więc raz na cztery tygodnie grali przed nauczycielem. [98](https://www.digitale-sammlungen.de/de/view/bsb10762459?page=503)
+
+### Sędzia właściwego wyznania
+
+W marcu 1870 roku w sądzie w Debrznie miało się wkrótce zwolnić miejsce sędziego. Już dwa razy dostał je katolik. Mieszczanie poprosili więc ministra sprawiedliwości, żeby tym razem przysłał ewangelika. Gazeta zakpiła: są już szkoły wyznaniowe, to może jeszcze „sądy wyznaniowe”? [455](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604405/page/n2) Co odpowiedział minister, nie wiemy.
 
 ## 1871–1918 · Miasto, które chciało mieć szkołę
 
@@ -538,6 +574,8 @@ Szkoła zbierała też stare rzeczy. Rolnik Rieck przyniósł jej kulę armatni�
 
 W kwietniu 1885 roku, najpewniej trzynastego, o siódmej rano zapaliło się seminarium nauczycielskie. Szkodę oceniono na 45 tysięcy marek. Ucierpiało też wielu uczniów. [43](https://www.digitale-sammlungen.de/de/view/bsb11463860?page=136) Spłonął dach, a najwyższe piętro z sypialniami wypaliło się w środku. Przy odbudowie drewniane schody na strych zastąpiono murowanymi. Dach znów pokryto łupkiem. [44](https://www.digitale-sammlungen.de/de/view/bsb11452612?page=182)
 
+Na początku września 1889 roku seminarium kończyło trzydziestu uczniów. Egzamin zdali wszyscy. Do seminarium chciało się wtedy dostać 54 chłopców, a zdało 43. W prowincji brakowało nauczycieli, więc od 1 listopada miał podobno ruszyć dodatkowy kurs. [449](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_213_154492/page/n1)
+
 W grudniu 1891 roku szkołę zamknięto z powodu grypy. Zachorowało dziewięćdziesięciu uczniów i dyrektor. [99](https://www.digitale-sammlungen.de/de/view/bsb11785365?page=467) W czerwcu 1895 roku zaproszono nauczycieli z okolicy na zjazd. Po obiedzie uczniowie seminarium mieli pokazać, jak pływają, i ścigać się łodziami. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_141_257384/page/n1/mode/1up) W marcu 1897 roku znowu zamknięto szkołę z powodu grypy. Chorowało około pięćdziesięciu uczniów. [230](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_063_264065/page/n4) Chłopców do seminarium przygotowywała osobna szkoła, preparanda. [199](https://commons.wikimedia.org/wiki/File:Preu%C3%9Fisch_Friedland,_Westpreu%C3%9Fen_-_Ev._Pr%C3%A4parandenanstalt_(Zeno_Ansichtskarten).jpg) Na początku maja 1906 roku gazeta podała, że radni postanowili zbudować dla niej nowy dom za 57 000 marek. [222](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592159/page/n1) Najpewniej to ten budynek z pocztówki z 1909 roku. Wygląda na nowy, a ziemia przed nim jest jeszcze goła. [199](https://commons.wikimedia.org/wiki/File:Preu%C3%9Fisch_Friedland,_Westpreu%C3%9Fen_-_Ev._Pr%C3%A4parandenanstalt_(Zeno_Ansichtskarten).jpg) W październiku 1910 roku do preparandy zgłosiło się 56 chłopców. Po egzaminie przyjęto 35. [303](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_246_165383/page/n1)
 
 ![Preparanda](assets/preparanda1909.webp)
@@ -566,7 +604,21 @@ Szkolny woźny Friedrich Nitz był z zawodu murarzem. Budował ten gmach i oka
 
 Większość dzieci chodziła do zwykłej miejskiej szkoły. W 1887 roku uczyło się w niej 465 dzieci. Uczyło ich pięciu mężczyzn, jedna kobieta, Marie Bonin, i rektor. Rektor Max Droysen był z nich najmłodszy. Gdy się rodził, Heinrich Eggert był już od siedemnastu lat po seminarium. [196](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n89/mode/1up) Eggert odszedł na emeryturę 1 października 1894 roku. Przepracował w tej szkole pięćdziesiąt jeden lat bez przerwy. [231](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_232_247771/page/n5) Miasto nadało mu honorowe obywatelstwo. Zmarł 16 grudnia 1899 roku. [249](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_298_259543/page/n4) W wykazie z listopada 1900 roku do miasta doliczono szkołę na wybudowaniach, czyli przy gospodarstwach za miastem. Razem było siedem posad nauczycieli. [293](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
 
+### Los na loterię dla starych mistrzów
+
+W niedzielę 12 sierpnia 1888 roku odbył się w Debrznie zjazd cechów rzemieślniczych. Zapowiadano gości z pięciu powiatów. [445](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_185_153772/page/n1) Przyjechali pociągami, najpewniej do Lipki, bo kolej omijała miasto. [75](https://www.schlochau.de/kreis-schlochau/staedte/pr-friedland) Około wpół do jedenastej miejscowi mistrzowie powitali ich w Dobrinie, za rzeczką. Potem wszyscy poszli za orkiestrą z Chojnic do hotelu Oloffa. [446](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_191_153781/page/n1) Burmistrz był na urlopie, więc przywitał ich jego zastępca Ferchland. Przypomniał, że poeta Hans Sachs był szewcem, a fabrykant Dreyse zaczynał jako zwykły czeladnik ślusarski. [446](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_191_153781/page/n1)
+
+O drugiej zaczęły się obrady. Przyszło około pięćdziesięciu delegatów. Adwokat Gebauer z Chojnic chciał, żeby związek założył zakład opieki dla mistrzów, którzy są za starzy albo zbyt chorzy, żeby pracować. Za wzór podał średniowieczne przytułki dla rzemieślników. Przez cały rok związek zebrał 264 marki, a wydał 202. Gebauer zaproponował, żeby podnieść roczną składkę z 20 do 30 fenigów i za różnicę kupić los na loterię. Gdyby wygrał, byłyby pierwsze pieniądze na taki zakład. Delegaci się zgodzili. [447](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_191_153781/page/n2) Czy los coś wygrał, nie wiemy.
+
+![Los na loterię](assets/u_cechy1888.webp)
+
+Adwokat chce podnieść składkę do 30 fenigów i kupić los. Ostatnie słowa znaczą: „Wniosek przyjęto”. [447](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_191_153781/page/n2)
+
+Mówiono też o uczniach. Przewodniczący wezwał zarządy cechów, żeby pilnowały chłopców także poza domem mistrza. Mieli nie chodzić do gospód, nie palić na ulicy, nie hałasować i grzecznie kłaniać się mieszczanom. Dzień zakończyły koncert i bal. [447](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_191_153781/page/n2)
+
 ### Święto śpiewaków
+
+Wschodnioniemieccy śpiewacy mieli przyjechać do Debrzna już w lipcu 1888 roku. Miejscowe towarzystwo nagle jednak odwołało święto. Złotów zapowiedział wtedy, że 8 lipca urządzi je u siebie. [448](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_133_153689/page/n2)
 
 Na 29 i 30 czerwca 1889 roku zapowiedziano w Debrznie ósme święto wschodnioniemieckich śpiewaków. Miało przyjechać około 120 mężczyzn z powiatów człuchowskiego, chojnickiego, złotowskiego i tucholskiego. Mieszkańcy już tydzień wcześniej szykowali się na przyjęcie gości. Z programu gazeta wyróżniła hymn na cześć cesarza. Mieli go zaśpiewać razem goście, miejscowi, uczniowie seminarium i chór chłopców, w sumie 350 osób. Zamówiono też wojskową orkiestrę ułanów z Torunia. [441](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_145_154359/page/n2)
 
@@ -712,7 +764,15 @@ Debrzno miało dostać park miejski. Plan zrobił Georg Schnibbe z Gdańska. Kt
 
 ### Dzwony bez głosu
 
-W maju 1900 roku parafia ewangelicka postanowiła kupić nowe dzwony. Stare były częściowo uszkodzone i źle brzmiały. Nowe miały kosztować od 2500 do 3000 marek. [254](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_117_260224/page/n8) Wilckens, właściciel majątku Dobrin, dał pięćset marek, a ktoś inny tysiąc. Dużo zebrano też w składkach. [255](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_255_260934/page/n5) Co się stało ze starym dzwonem, na którym zapisano trzy ocalałe domy, nie wiemy.
+W maju 1900 roku parafia ewangelicka postanowiła kupić nowe dzwony. Stare były częściowo uszkodzone i źle brzmiały. Nowe miały kosztować od 2500 do 3000 marek. [254](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_117_260224/page/n8) Wilckens, właściciel majątku Dobrin, dał pięćset marek, a ktoś inny tysiąc. Dużo zebrano też w składkach. [255](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_255_260934/page/n5)
+
+W niedzielę 14 października 1900 roku superintendent Barkowski, czyli zwierzchnik okolicznych pastorów, poświęcił trzy nowe dzwony. Potem pierwszy raz zadzwoniły razem na nabożeństwo. „Wydają przepiękny trójdźwięk”, napisała gazeta z Grudziądza. [452](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_244_260922/page/n4)
+
+![Trzy nowe dzwony](assets/u_dzwony1900.webp)
+
+Wiadomość z 15 października 1900 roku. Debrzno nazywa się tu Pr.-Friedland. [452](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_244_260922/page/n4)
+
+Latem 1901 roku gazeta z Torunia wyliczyła dary, które kościoły dostały od kwietnia do czerwca. Na dzwony w Debrznie Döhring ze Słupska dał tysiąc marek, pani Wilckens z Dobrina pięćset, a parafianie sześćset. [453](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_178_163750/page/n5) Czy część tych pieniędzy to dary znane już z jesieni 1900 roku, nie wiemy. Nie wiemy też, co się stało ze starym dzwonem, na którym zapisano trzy ocalałe domy.
 
 ### Przegapione złote wesele
 
@@ -868,7 +928,7 @@ We wrześniu 1912 roku Aeltermann został proboszczem w Mierzeszynie pod Gdań
 
 W piątek 13 września 1912 roku za [Uniechowem](https://adamzorib.github.io/uniechow/) skończyła się ćwiczebna bitwa. Zaraz potem do Debrzna przyjechał następca tronu Wilhelm. Nikt się go nie spodziewał. Zatrzymał się w hotelu „Preußischer Hof”, czyli „Dwór Pruski”. Ludzie wiwatowali tak burzliwie, że gazeta uznała to za trochę natrętne.
 
-Książę przyjął sędziwego superintendenta Barkowskiego, czyli pastora, który kierował całym okręgiem kościelnym. Żona pastora wręczyła mu bukiet róż. Wilhelm wypytywał o piękny kościół na rynku i o parafię. W sobotę o siódmej rano wyjechał. [268](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1) Barkowski był superintendentem od sierpnia 1894 roku. [224](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_191_247443/page/n2)
+Książę przyjął sędziwego superintendenta Barkowskiego. Żona pastora wręczyła mu bukiet róż. Wilhelm wypytywał o piękny kościół na rynku i o parafię. W sobotę o siódmej rano wyjechał. [268](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1) Barkowski był superintendentem od sierpnia 1894 roku. [224](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_191_247443/page/n2)
 
 ### Fajerwerki dla cesarza
 
@@ -1220,7 +1280,7 @@ Przez następne dwa tygodnie front stał blisko. Urząd wydawał zaświadczenia 
 
 20 lutego 1945 roku front stał już pod miastem. [73](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) [72](http://militera.lib.ru/h/zavialov_kalyadin/04.html) Po niemieckiej stronie walczyły między innymi dwie jednostki SS. [72](http://militera.lib.ru/h/zavialov_kalyadin/04.html) 24 lutego Rosjanie strzelali z dział przez czterdzieści minut. Potem ruszyli. Jednym z punktów, z których zaczęli, był folwark Babusch pod miastem. Wkrótce zajęli miasto. [72](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
 
-Niemiecka Wikipedia, za książką z 1974 roku, podaje inną datę, 20 lutego. Pisze też, że Rosjanie weszli tu już 29 stycznia i zostali odparci. [74](https://de.wikipedia.org/wiki/Debrzno) Trzymamy się 24 lutego. Tego dnia ruszyło radzieckie natarcie, a miasto zajęto wkrótce potem. [72](http://militera.lib.ru/h/zavialov_kalyadin/04.html) Ten sam dzień podaje polska gazeta z 1985 roku. [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3440) Opracowanie domu kultury pisze o 26 lutego. [186](https://stowdeb.pl/historia-debrzna/)
+Niemiecka Wikipedia, za książką z 1974 roku, podaje inną datę, 20 lutego. Pisze też, że Rosjanie weszli tu już 29 stycznia i zostali odparci. [74](https://de.wikipedia.org/wiki/Debrzno) Dzień 20 lutego nie pasuje do radzieckiego opisu bitwy. Natarcie ruszyło dopiero 24 lutego, a miasto zajęto wkrótce potem. [72](http://militera.lib.ru/h/zavialov_kalyadin/04.html) Dzień 24 lutego podaje polska gazeta z 1985 roku. [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3440) Opracowanie domu kultury pisze o 26 lutego. [186](https://stowdeb.pl/historia-debrzna/)
 
 Jest jeszcze depesza z Moskwy z 26 lutego. Podaje, że miasto zajęto „wczoraj”, czyli 25 lutego. [120](https://archive.org/details/sim_stars-and-stripes_1945-02-27_1_196) Miasto padło więc najpewniej 24 albo 25 lutego.
 
@@ -1243,6 +1303,8 @@ Proboszcz był w Debrznie od dawna. Uczył tu religii od 8 stycznia 1914 roku.
 ### Koniec dużego kościoła
 
 Kościół z cegły malborskiej stał na rynku niecałe sześćdziesiąt lat. Strona gminy podaje, że zniszczono go pod koniec wojny. Ocalała tylko część wieży i rozebrano ją po wojnie. [176](https://turystyka.debrzno.pl/__trashed-9/) Niemiecki opis mówi inaczej: zniszczono go dopiero po końcu wojny, jeszcze w 1945 roku. [75](https://www.schlochau.de/kreis-schlochau/staedte/pr-friedland) Ten autor myli jednak datę budowy kościoła.
+
+Trochę pomaga spis kościołów, który starosta z Człuchowa wysłał 31 października 1945 roku do Bydgoszczy. Przy kościele w Debrznie, wtedy Frydlądzie, zapisano, że jest spalony i opuszczony. Samego spisu nie widzieliśmy. Podaje go Atlas dziedzictwa Poewangelicku. Duży kościół zniszczono więc najpóźniej w październiku 1945 roku. Czy spłonął w czasie walk, czy po nich, dalej nie wiemy. Ostatni chrzest i ostatni pogrzeb wpisano do ksiąg parafii 11 lutego 1945 roku. Resztę wieży, według tego samego Atlasu, rozebrano w latach sześćdziesiątych. [454](https://poewangelicku.pl/przewodnik/dziedzictwo/debrzno.html)
 
 ## 1945–1989 · Frydląd, Dębno, Debrzno
 
@@ -1442,7 +1504,7 @@ Pieniądze się znalazły, w większości z Unii Europejskiej, z programu „
 
 ![Baszta Czarownic](assets/baszta2025.webp)
 
-Dawna baszta przy Bramie Młyńskiej. Przeszkloną koronę dobudowano w czasie remontu w latach 2013–2014. [202](https://commons.wikimedia.org/wiki/File:Debrzno,_mury_miejskie_2025_08_24_030.jpg) [188](https://stowdeb.pl/renowacja/)
+Dawna baszta przy Bramie Młyńskiej. Przeszkloną koronę dobudowano w czasie remontu w latach 2013–2014. Zdjęcie: Pko, 24 VIII 2025, CC BY-SA 4.0. [202](https://commons.wikimedia.org/wiki/File:Debrzno,_mury_miejskie_2025_08_24_030.jpg) [188](https://stowdeb.pl/renowacja/)
 
 ### Dwa miecze
 
@@ -1454,7 +1516,7 @@ Budynek, w którym kształcono pruskich nauczycieli, przetrwał. Od 1960 roku 
 
 ### Ilu nas jest
 
-W 2002 roku miasto miało 5335 mieszkańców. W 2025 roku było ich około 4763. [181](https://www.citypopulation.de/en/poland/pomorskie/powiat_cz%C5%82uchowski/2203044__debrzno/) Burmistrzem jest od 2024 roku Marta Urbańska. [139](https://pl.wikipedia.org/wiki/Debrzno)
+W 2002 roku miasto miało 5335 mieszkańców. W 2025 roku było ich około 4763. [181](https://www.citypopulation.de/en/poland/pomorskie/powiat_cz%C5%82uchowski/2203044__debrzno/) W 2002 roku burmistrzem wybrano Mirosława Buraka. Drugą turę wygrał przewagą 60 głosów. [164](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67440) Od 2024 roku burmistrzem jest Marta Urbańska. [139](https://pl.wikipedia.org/wiki/Debrzno)
 
 ### Dom przy Królewskiej
 
@@ -1466,15 +1528,25 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **9 IX 1346** — Cztery łany dla Tylona. Najstarsza wiadomość o Fredelandzie. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**22 XI 1354** — Prawa miejskie i 150 włók ziemi. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+**15 XI 1354** — Prawa miejskie i 150 włók ziemi. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**25 II 1361** — Konrad Ludekonis dostaje pół młyna. [450](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 **30 XII 1375** — Mieszczanie fundują poranną mszę. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**26 II 1385** — Kaplica Świętego Ducha. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+**26 II 1385** — Komtur prosi archidiakona, żeby wprowadził księdza do nowej kaplicy Świętego Ducha. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**około 1412** — Komtur Johann Speth wydaje miastu dokument, którego tekstu nie znamy. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 **2 VII 1413** — Las Babusch bez czynszu, za wierność. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+**8 IX 1434** — Komtur pisze o umacnianiu miasta. [456](https://www.deutsche-digitale-bibliothek.de/item/KTU5HARV5JBFXFIYUZUNTZ4M2VQP3FFN)
+
 **1446** — Z 90 parceli zajętych jest 46. [8](https://doi.org/10.15762/ZH.2017.38)
+
+**9 XII 1446** — Brudnopis dokumentu: wielki mistrz daje wójtostwo Paulowi Wolffowi. [451](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**14 VII 1451** — Sprawa komtura z mieszczaninem o bory i barcie. [458](https://www.deutsche-digitale-bibliothek.de/item/53YN63VJCYXEQWCTXUV4FPSN3EE22VDI)
 
 **19 VII 1460** — Król zapisuje miasto w zastaw Włodkowi, kasztelanowi z Nakła. [365](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=437)
 
@@ -1552,6 +1624,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **9 XII 1864** — Zapowiedziana licytacja około 500 dębów z lasu Babusch. [370](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q3F7TGRK2TITCQSNRMLBIKIGU6EVNKTW?issuepage=11)
 
+**III 1870** — Mieszczanie proszą ministra o sędziego ewangelika. [455](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604405/page/n2)
+
 **1 X 1872** — Miasto otwiera własną szkołę. [70](https://archive.org/details/kpbc.umk.pl.1786_Konigliches_Progymnasium_zu_1914_001_237042)
 
 **11 III 1873** — Gmina żydowska odpowiada w gazecie członkowi magistratu. [320](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YYN6DTRD3KNXZNDFWX5C63B4ACSHFHIO?issuepage=7)
@@ -1563,6 +1637,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **23 IV 1887** — Szkołę przejmuje państwo. [61](https://archive.org/details/kpbc.umk.pl.1761_Programm_des_vollberechtiger_1888_001_242966)
 
 **23 XI 1887** — Nowy kościół na rynku. [45](https://www.digitale-sammlungen.de/de/view/bsb11452377?page=229)
+
+**12 VIII 1888** — Zjazd cechów uchwala, że kupi los na loterię. [447](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_191_153781/page/n2)
 
 **29 VI 1889** — Na dwa dni zapowiedziano wielkie święto śpiewaków. [441](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_145_154359/page/n2)
 
@@ -1625,6 +1701,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **17 IX 1900** — Manewry pod miastem, szkoły mają wolne. [250](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_220_260897/page/n4)
 
 **20 IX 1900** — Nowa synagoga. [50](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513873)
+
+**14 X 1900** — Poświęcenie trzech nowych dzwonów ewangelickich. [452](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_244_260922/page/n4)
 
 **VI 1902** — Gazeta opisuje karę dla ucznia, który poszedł na nabożeństwo. [322](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7WU5E6B2PIX7Q2DMLXAT3KFG2SQYMCXY?issuepage=15)
 
@@ -1752,6 +1830,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1945** — Mieszkaniec numer osiemnaście. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65745)
 
+**31 X 1945** — Spis podaje, że duży kościół jest spalony. [454](https://poewangelicku.pl/przewodnik/dziedzictwo/debrzno.html)
+
 **12 XI 1946** — Rozporządzenie o nazwie Debrzno, ogłoszone w grudniu. [145](https://monitorpolski.gov.pl/M1946143000001.pdf#page=6)
 
 **III 1947** — Młyny, mleczarnia i warsztaty na wykazach przedsiębiorstw, które przejmuje państwo. [413](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) [414](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up)
@@ -1835,9 +1915,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Leykot** — brat zakonny, zarządca Fredelandu
 
+**Konrad Ludekonis** — miał pół młyna, 1361 rok
+
 **Janko z Czarnkowa** — kronikarz, najpewniej adresat listu
 
 **Anna Lentze** — wójtowa, 1444 rok
+
+**Paul Wolff** — miał dostać wójtostwo w 1446 roku
+
+**Hans Clausfeld** — kupił wójtostwo w 1445 roku
 
 **Gertruda Voith** — ufundowała wieczne światło, 1461 rok
 
@@ -2049,7 +2135,7 @@ Za wodą zaczynała się już wieś. [197](http://igrek.amzp.pl/TK25_2469)
 
 ## Preußisch Friedland, die Stadt hinter der Mauer
 
-Am 9. September 1346 wird Fredeland zum ersten Mal genannt. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Am 22. November 1354 gab Hochmeister Winrich von Kniprode der Stadt Kulmer Recht und 150 Hufen. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1413 erließ ihr der Hochmeister den Zins für den Wald Babusch, zum Dank für ihre Treue. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Am Dreikönigstag 1462 ließen die Bürger die Söldner des Ordens über die Mauer. [13](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=225)
+Am 9. September 1346 wird Fredeland zum ersten Mal genannt. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Im November 1354 gab Hochmeister Winrich von Kniprode der Stadt Kulmer Recht und 150 Hufen. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1413 erließ ihr der Hochmeister den Zins für den Wald Babusch, zum Dank für ihre Treue. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Am Dreikönigstag 1462 ließen die Bürger die Söldner des Ordens über die Mauer. [13](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=225)
 
 Am 11. September 1697 brannte die Stadt bis auf drei Häuser ab. [18](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=3) Von 1793 bis 1796 lebte hier der spätere Geograph Karl Friedrich Klöden. Seine Erinnerungen sind das schönste Zeugnis über die Stadt. [80](https://www.digitale-sammlungen.de/de/view/bsb11182382?page=62)
 
@@ -2070,7 +2156,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 32, nr 19 (obraz 54): 9 IX 1346, cztery łany na polu Fredeland, świadek Leykot. — Odczyt ze skanu · XII 2026
 
 3. [Handfesten der Komturei Schlochau, wyd. P. Panske, Gdańsk 1921](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
-   S. 66–67, nr 51 (obraz 88): przywilej miejski, Człuchów, 22 XI 1354. — Odczyt ze skanu · XII 2026
+   S. 66–67, nr 51 (obraz 88): przywilej miejski, Człuchów, najbliższa sobota po św. Marcinie 1354, czyli 15 XI (w nagłówku wydania 22 XI). — Odczyt ze skanu · XII 2026
 
 4. [Handfesten der Komturei Schlochau, wyd. P. Panske, Gdańsk 1921](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
    S. 126–127, nr 112 (obrazy 148–149): fundacja porannej mszy, 30 XII 1375, ratusz i pieczęć miasta. — Odczyt ze skanu · XII 2026
@@ -3389,9 +3475,54 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 442. [„Thorner Presse”, Toruń, nr 155, lipiec 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_155_154369/page/n1) · DE  
    Wiadomość z Człuchowa z 3 lipca: „Schlimmes Ende eines Streites”. — Odczyt ze skanu · XII 2026
 
-443. [„Thorner Presse”, Toruń, nr 49, luty 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_049_154166/page/n1) · DE  
+443. [August Uppenkamp, Geschichte der Stadt Konitz, 1873](https://www.digitale-sammlungen.de/de/view/bsb11157816?page=28) · DE  
+   S. 24–25 (obrazy 28–29): Szwedzi odchodzą w 1657 roku z Chojnic, Tucholi i Człuchowa, drugi najazd w lutym 1659 roku. — Odczyt ze skanu · XII 2026
+
+444. [„Thorner Presse”, Toruń, nr 49, luty 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_049_154166/page/n1) · DE  
    Wiadomość z Debrzna z 25 lutego: burmistrz Dannebaum odchodzi na emeryturę. — Odczyt ze skanu · XII 2026
+
+445. [„Thorner Presse”, nr 185, 1888](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_185_153772/page/n1) · DE  
+   S. 2, zapowiedź zjazdu cechów w Debrznie i program obrad. — Odczyt ze skanu · XII 2026
+
+446. [„Thorner Presse”, nr 191, 1888](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_191_153781/page/n1) · DE  
+   S. 2, wiadomość z Debrzna z 13 sierpnia: przyjazd delegatów i przemowa Ferchlanda. — Odczyt ze skanu · XII 2026
+
+447. [„Thorner Presse”, nr 191, 1888](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_191_153781/page/n2) · DE  
+   S. 3, dalszy ciąg: obrady, składka, los na loterię, uczniowie, koncert i bal. — Odczyt ze skanu · XII 2026
+
+448. [„Thorner Presse”, nr 133, 1888](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_133_153689/page/n2) · DE  
+   S. 3, wiadomość ze Złotowa z 7 czerwca: Debrzno odwołało święto śpiewaków. — Odczyt ze skanu · XII 2026
+
+449. [„Thorner Presse”, nr 213, 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_213_154492/page/n1) · DE  
+   S. 2, wiadomość z Debrzna z 9 września: egzaminy w seminarium nauczycielskim. — Odczyt ze skanu · XII 2026
+
+450. [Handfesten der Komturei Schlochau, wyd. P. Panske, Gdańsk 1921](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · ŁAC  
+   S. 91, nr 77 (obraz 113): komtur Heinrich de Thaba daje Konradowi Ludekonis pół młyna, Człuchów, 25 II 1361. W liczbie miar jeden znak jest przekreślony, najpewniej oznacza połowę. — Odczyt ze skanu · XII 2026
+
+451. [Handfesten der Komturei Schlochau, wyd. P. Panske, Gdańsk 1921](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 196–197, nr 184 (obrazy 218–219): wójtostwo dla Paula Wolffa, Człuchów, 9 XII 1446. Tekst z brudnopisu w księdze zakonu nr 97. — Odczyt ze skanu · XII 2026
+
+452. [„Der Gesellige”, Grudziądz, nr 244, 18 X 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_244_260922/page/n4) · DE  
+   Wiadomość z Debrzna z 15 października: poświęcenie trzech nowych dzwonów, „wunderschöner Dreiklang”. — Odczyt ze skanu · XII 2026
+
+453. [„Thorner Presse”, Toruń, nr 178, 1 VIII 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_178_163750/page/n5) · DE  
+   Lista darów dla kościołów z drugiego kwartału 1901 roku: Döhring ze Stolp 1000 marek na dzwony, pani Wilckens z Dobrina 500, parafianie 600. — Odczyt ze skanu · XII 2026
+
+454. [Łukasz Sikorra, Debrzno – dawny kościół ewangelicki](https://poewangelicku.pl/przewodnik/dziedzictwo/debrzno.html) · PL  
+   Atlas dziedzictwa Poewangelicku. Podaje za wykazem starosty z 31 X 1945: Archiwum Państwowe w Szczecinie, 65/317/0/5/1288, skany 33–34. Samego wykazu nie widzieliśmy. Podaje też ostatnie wpisy w księgach parafii i lata rozbiórki wieży. — Odczyt strony · XII 2026
+
+455. [„Danziger Zeitung”, nr 5983, 24 III 1870, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604405/page/n2) · DE  
+   S. 3, list z Człuchowa z 22 marca: prośba mieszczan z Debrzna do ministra sprawiedliwości — Odczyt ze skanu · XII 2026
+
+456. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 6864](https://www.deutsche-digitale-bibliothek.de/item/KTU5HARV5JBFXFIYUZUNTZ4M2VQP3FFN) · DE  
+   List komtura z Człuchowa do wielkiego komtura, 8 IX 1434: zjazd z Polakami, pokój, umacnianie „Friedlandu”, ceny zboża. — Opis w katalogu archiwum · XII 2026
+
+457. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 10273](https://www.deutsche-digitale-bibliothek.de/item/PNTBAUU3K42R3IMD6B3T6L7P5NPRQOGH) · DE  
+   List komtura z Człuchowa do wielkiego mistrza, 7 VII 1450. Mowa między innymi o oględzinach lasu Babusch. — Opis w katalogu archiwum · XII 2026
+
+458. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 10817](https://www.deutsche-digitale-bibliothek.de/item/53YN63VJCYXEQWCTXUV4FPSN3EE22VDI) · DE  
+   List komtura z Człuchowa do wielkiego mistrza, 14 VII 1451. Sprawa z synem sołtysa z Peterswalde, mieszczaninem z Debrzna, o bory i barcie w „Preußenwalde” i „Rosenfeld”. — Opis w katalogu archiwum · XII 2026
 
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 25 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku, a dawną polszczyznę w cytatach zapisano dzisiejszą pisownią. Najważniejsze dokumenty obejrzeliśmy na skanach. Gazety po 1945 roku i część starszych druków czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Przy każdym źródle zapisano, jak je czytano. Oskarżenia Żydów o zbrodnię z 1900 roku były fałszywe i tak je opisujemy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 25 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku, a dawną polszczyznę w cytatach zapisano dzisiejszą pisownią. Najważniejsze dokumenty obejrzeliśmy na skanach. Gazety po 1945 roku i część starszych druków czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Przy każdym źródle zapisano, jak je czytano. Oskarżenia Żydów o zbrodnię z 1900 roku były fałszywe i tak je opisujemy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Debrzna, w: Ziemia Czarne, https://adamzorib.github.io/debrzno/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
