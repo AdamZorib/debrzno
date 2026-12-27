@@ -620,7 +620,7 @@ Tej samej jesieni kilku mieszkańców prosiło powiat o pieniądze na studnię 
 
 Katolicy mieli kościół z drewna i gliny, z malowanym sufitem z desek. W 1883 roku jego stan był zły. W wieży tkwił kawałek średniowiecznego muru. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34961_300.67914581/page/n160/mode/1up) Parafia podaje, że stary kościół rozebrano w 1890 roku i modlono się w tymczasowej kaplicy, tam gdzie dziś stoi poczta. [195](https://debrzno-salezjanie.pl/historia-dziela/) Gazeta mówi co innego. W kwietniu 1891 roku budowniczy powiatowy obejrzał stary kościół. W piątek 24 kwietnia władze go zamknęły, a w niedzielę katolicy z Debrzna mieli mszę w [Strzeczonie](https://adamzorib.github.io/strzeczona/). [246](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_097_245541/page/n2) Rozebrano go więc najpewniej dopiero potem.
 
-O nowy parafia długo się spierała. Chciała dużego, a rząd się nie zgadzał. W kwietniu 1894 roku postanowił budować według własnego planu, bez oglądania się na protesty. [233](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_091_246863/page/n4) W maju, na trzeci dzień Zielonych Świąt, wikariusz generalny Lüdtke poświęcił kamień węgielny. Procesja szła z kaplicy na miejsce, gdzie stał stary kościół. Przyszli wierni z miasta i z pięciu wsi z kościołami filialnymi, a także urzędnicy i szkoły. [232](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_121_246893/page/n4) W sierpniu szukano już szklarza do okien. [47](https://www.digitale-sammlungen.de/de/view/bsb11452385?page=1014) Na sobotę 17 lipca 1897 roku zapowiedziano poświęcenie nowego kościoła. Przyjechał biskup Leon Redner z Pelplina. [382](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_166_264651/page/n1) 19 lipca pojechał z Debrzna dalej, do powiatu złotowskiego. [383](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_169_264654/page/n1) Parafia podaje 17 czerwca, [195](https://debrzno-salezjanie.pl/historia-dziela/) ale to najpewniej pomyłka o miesiąc. Ten kościół stoi do dziś. [139](https://pl.wikipedia.org/wiki/Debrzno)
+O nowy parafia długo się spierała. Chciała dużego, a rząd się nie zgadzał. W kwietniu 1894 roku postanowił budować według własnego planu, bez oglądania się na protesty. [233](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_091_246863/page/n4) W maju, na trzeci dzień Zielonych Świąt, wikariusz generalny Lüdtke poświęcił kamień węgielny. Procesja szła z kaplicy na miejsce, gdzie stał stary kościół. Przyszli wierni z miasta i z pięciu wsi z kościołami filialnymi, a także urzędnicy i szkoły. [232](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_121_246893/page/n4) W sierpniu szukano już szklarza do okien. [47](https://www.digitale-sammlungen.de/de/view/bsb11452385?page=1014) Parafia podaje, że kościół ukończono w 1894 albo 1895 roku. [195](https://debrzno-salezjanie.pl/historia-dziela/) Na poświęcenie przez biskupa czekał do 1897 roku. Zapowiedziano je na sobotę 17 lipca. Przyjechał biskup Leon Redner z Pelplina. [382](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_166_264651/page/n1) 19 lipca pojechał z Debrzna dalej, do powiatu złotowskiego. [383](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_169_264654/page/n1) Parafia podaje 17 czerwca, [195](https://debrzno-salezjanie.pl/historia-dziela/) ale to najpewniej pomyłka o miesiąc. Ten kościół stoi do dziś. [139](https://pl.wikipedia.org/wiki/Debrzno)
 
 ### Słowo o nafcie
 
@@ -1402,6 +1402,14 @@ W sierpniu 2000 roku na pierwszy zlot motocykli nad jezioro Żuczek przyjecha�
 
 W 2009 roku na dziesiąty zlot przyjechało około tysiąca stu motocykli i na kilkadziesiąt minut zablokowały ulice w środku miasta. Organizatorzy przyznali, że więcej ludzi nad jeziorem się nie zmieści. [428](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82451)
 
+### Kim jest Barejko
+
+Kiedy w Debrznie pojawił się salezjanin, ksiądz Marek Barejko, niektórzy pukali się w czoło. „Pobiega trochę po boiskach i odejdzie”, mówiono. Został na dłużej. Grał z młodymi w piłkę, kosza i siatkę, a na zajęcia przychodziły setki osób. W listopadzie 2001 roku reporter napisał, że w Debrznie mogą nie wiedzieć, kto jest premierem, ale kim jest Barejko, wiedzą. [438](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71339)
+
+Na początku czerwca ksiądz urządzał Dni Młodości. W 2001 roku lało w środę, w czwartek i w piątek rano. „Nie boi się ksiądz o pogodę?”, pytano. „Trzeba ufać”, odpowiedział. W sobotę, w dniu biegów, reporter jechał z Człuchowa w deszczu. W Debrznie świeciło słońce. [438](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71339)
+
+Kiedyś radni przez kilka tygodni nie umieli wybrać burmistrza. Byli tacy, którzy myśleli wtedy o księdzu Marku. Okazało się, że ksiądz nie może nim zostać. [438](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71339)
+
 ### Tysiąc osób na jednym zdjęciu
 
 9 czerwca 2002 roku mieszkańcy i goście ustawili się do wspólnej fotografii. Przyszło ponad tysiąc osób. [163](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67400)
@@ -1764,6 +1772,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VIII 2000** — Pierwszy zlot motocykli nad jeziorem Żuczek. [426](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59876)
 
+**VI 2001** — Dni Młodości. Trzy dni leje, w dniu biegów świeci słońce. [438](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71339)
+
 **28 VI 2002** — Zamknięto bramy jednostki. [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67403)
 
 **XII 2003** — Upada zakład „Demet”. [167](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78237) [168](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81766)
@@ -2015,7 +2025,7 @@ Stał tu ratusz, w którym modlili się luteranie, a od 1887 roku duży kośc
 
 ### Kościół katolicki (Katholische Kirche)
 
-Kościół Wniebowzięcia Najświętszej Marii Panny z lat 1894–1895. [139](https://pl.wikipedia.org/wiki/Debrzno)
+Kościół Wniebowzięcia Najświętszej Marii Panny. Zbudowano go w latach 1894–1895, a biskup poświęcił go w lipcu 1897 roku. [139](https://pl.wikipedia.org/wiki/Debrzno) [195](https://debrzno-salezjanie.pl/historia-dziela/) [382](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_166_264651/page/n1)
 
 ### Kąpielisko (Badeanstalt)
 
@@ -3355,6 +3365,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 437. [N. G. Benwitz, Die Komthureien Schlochau und Tuchel, „Preußische Provinzial-Blätter”, t. 3, 1830](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=48) · DE  
    S. 38 z przypisem 19: zamki w Hammersteinie i Friedlandzie, wójt w księdze rady z lat 1388–1540, miejsce zamku nieznane. — Odczyt ze skanu · XII 2026
+
+438. [„Dziennik Bałtycki”, nr 257 (17329), 3–4 XI 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71339) · PL  
+   S. 8: Piotr Furtak, sylwetka księdza Marka Barejki z Debrzna. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
