@@ -452,7 +452,7 @@ W czerwcu 1857 roku gazeta z Berlina napisała o burmistrzu Schleglu z „P
 
 Sąd we Friedlandzie w Prusach Wschodnich sprzedaje rzeczy byłego burmistrza Schlegla. [380](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MLSZPAFE7HYJ5ZIIH7F4VFINKFYXDY43?issuepage=4)
 
-W Debrznie rządził kto inny. W 1846 roku burmistrzem był Kossak. [103](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=152) W 1856 roku wybrano na dwanaście lat Dannebauma, który studiował teologię. [102](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=150) Pomógł potem założyć miejską szkołę średnią. Zmarł 13 kwietnia 1890 roku, już na emeryturze. [62](https://archive.org/details/kpbc.umk.pl.1764_Programm_des_vollberechtiger_1891_001_242977)
+W Debrznie rządził kto inny. W 1846 roku burmistrzem był Kossak. [103](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=152) W 1856 roku wybrano na dwanaście lat Dannebauma, który studiował teologię. [102](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=150) Pomógł potem założyć miejską szkołę średnią. Burmistrzem był w końcu ponad trzydzieści lat. Na początku 1889 roku poprosił o zwolnienie, bo był już stary. Radni się zgodzili. Miał odejść 1 października. [443](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_049_154166/page/n1) Zmarł 13 kwietnia 1890 roku, już na emeryturze. [62](https://archive.org/details/kpbc.umk.pl.1764_Programm_des_vollberechtiger_1891_001_242977)
 
 ### Dwudziestu baptystów
 
@@ -565,6 +565,12 @@ Szkolny woźny Friedrich Nitz był z zawodu murarzem. Budował ten gmach i oka
 ### Zwykła miejska szkoła
 
 Większość dzieci chodziła do zwykłej miejskiej szkoły. W 1887 roku uczyło się w niej 465 dzieci. Uczyło ich pięciu mężczyzn, jedna kobieta, Marie Bonin, i rektor. Rektor Max Droysen był z nich najmłodszy. Gdy się rodził, Heinrich Eggert był już od siedemnastu lat po seminarium. [196](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n89/mode/1up) Eggert odszedł na emeryturę 1 października 1894 roku. Przepracował w tej szkole pięćdziesiąt jeden lat bez przerwy. [231](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_232_247771/page/n5) Miasto nadało mu honorowe obywatelstwo. Zmarł 16 grudnia 1899 roku. [249](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_298_259543/page/n4) W wykazie z listopada 1900 roku do miasta doliczono szkołę na wybudowaniach, czyli przy gospodarstwach za miastem. Razem było siedem posad nauczycieli. [293](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
+
+### Święto śpiewaków
+
+Na 29 i 30 czerwca 1889 roku zapowiedziano w Debrznie ósme święto wschodnioniemieckich śpiewaków. Miało przyjechać około 120 mężczyzn z powiatów człuchowskiego, chojnickiego, złotowskiego i tucholskiego. Mieszkańcy już tydzień wcześniej szykowali się na przyjęcie gości. Z programu gazeta wyróżniła hymn na cześć cesarza. Mieli go zaśpiewać razem goście, miejscowi, uczniowie seminarium i chór chłopców, w sumie 350 osób. Zamówiono też wojskową orkiestrę ułanów z Torunia. [441](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_145_154359/page/n2)
+
+Śpiewacy przyjechali. Hotelarz Ahlert potrzebował ludzi do podawania. Barbier z [Człuchowa](https://adamzorib.github.io/czluchow/#noz1889) z uprzejmości przysłał mu swojego ucznia. Wieczorem chłopak pokłócił się o zapłatę z uczniem tutejszego seminarium. Seminarzysta wypił już kilka piw. Uczeń barbiera zranił go nożem tak ciężko, że życie rannego było zagrożone. Potem zniknął bez śladu. [442](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_155_154369/page/n1) Co było dalej z jednym i z drugim, nie wiemy.
 
 ### Dwieście litrów w dwie minuty
 
@@ -1557,6 +1563,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **23 IV 1887** — Szkołę przejmuje państwo. [61](https://archive.org/details/kpbc.umk.pl.1761_Programm_des_vollberechtiger_1888_001_242966)
 
 **23 XI 1887** — Nowy kościół na rynku. [45](https://www.digitale-sammlungen.de/de/view/bsb11452377?page=229)
+
+**29 VI 1889** — Na dwa dni zapowiedziano wielkie święto śpiewaków. [441](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_145_154359/page/n2)
 
 **23 VII 1890** — Ochotnicza straż próbuje własną sikawkę. [347](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_172_232215/page/n1)
 
@@ -3374,6 +3382,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 440. [Jacek W. Włodarczyk, „Zapomniana katastrofa lotnicza”, „Osorya” nr 2 (21) 2026](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-21-2026.pdf) · PL  
    S. 13: „zaniedbany pałac Wilckensów w Debrznie-Wsi”. — Opracowanie wtórne · odczyt XII 2026
+
+441. [„Thorner Presse”, Toruń, nr 145, czerwiec 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_145_154359/page/n2) · DE  
+   Wiadomość z Debrzna z 21 czerwca: „Ostdeutsches Sänger-Bundesfest”. — Odczyt ze skanu · XII 2026
+
+442. [„Thorner Presse”, Toruń, nr 155, lipiec 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_155_154369/page/n1) · DE  
+   Wiadomość z Człuchowa z 3 lipca: „Schlimmes Ende eines Streites”. — Odczyt ze skanu · XII 2026
+
+443. [„Thorner Presse”, Toruń, nr 49, luty 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_049_154166/page/n1) · DE  
+   Wiadomość z Debrzna z 25 lutego: burmistrz Dannebaum odchodzi na emeryturę. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
